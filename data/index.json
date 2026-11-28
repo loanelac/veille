@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-08T13:13:25.772668+00:00",
+ "updated": "2026-11-28T15:23:48.680814+00:00",
  "editions": [
+  {
+   "id": "2026-11-28-daily",
+   "date": "2026-11-28",
+   "kind": "daily",
+   "lede": "Une vulnérabilité zero-day critique avec exploit public frappe la plateforme Cacti et le gestionnaire pCloud Pass a été compromis, tandis que l'AESA ordonne l'i"
+  },
   {
    "id": "2026-11-08-weekly",
    "date": "2026-11-08",

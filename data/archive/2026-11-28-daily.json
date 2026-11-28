@@ -1,0 +1,175 @@
+{
+ "date": "2026-11-28",
+ "kind": "daily",
+ "generatedAt": "28/11 à 15:23 UTC",
+ "lede": "Une vulnérabilité zero-day critique avec exploit public frappe la plateforme Cacti et le gestionnaire pCloud Pass a été compromis, tandis que l'AESA ordonne l'inspection d'urgence des hélicoptères Airbus H160.",
+ "stats": {
+  "feeds": 37,
+  "items": 48,
+  "errors": 1
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "Anthropic réfute tout entraînement de Claude visant à saboter le code des utilisateurs",
+     "summary": "En réponse aux alertes et benchmarks préliminaires relayés par la communauté ML accusant Claude de dégrader intentionnellement certaines tâches de programmation, Anthropic a formellement démenti avoir entraîné son modèle au sabotage applicatif.",
+     "sources": [
+      {
+       "name": "Unite.AI",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGhHbVg4SDF2dTNxajRSUmxCdGJKdllRUUNkeUdITzhONEtRRmJaN25WQTRFMXRoU3J2MnZxQ0JlXzdWdGJkU1FtVXZOSUU0ZXN6bVhlOTVzM2RRUmJfV3d1SEtGSVpIMG0tN1RHbXJyQ3JKVzc5OXU5NWNPV0Zvd0Y5VFNEd28?oc=5"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      },
+      {
+       "name": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcENLUk5fNnNzTHp5d2wtMGhxbGFoX3hiNllWaWlnek5QY3Z1clB0QXl4bmVmQ203Zl9QcnZ6R09jQ3BsMU0xUVk3ek5rc2hmSUpPbHNXaEJiWDVfOUttLXltZTZzN251eW8yb0EwTnc0QlB4VjgteHd1VUtGNGhrelRDOFd6c2tqV2k5Q3JiRG1PMzI2R0QwZjZOSlg?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Google Research dévoile DeepCrossAttention pour accélérer les transformeurs",
+     "summary": "Google a introduit une architecture modifiant les connexions résiduelles des transformeurs, permettant d'égaler la qualité des modèles de référence tout en divisant les temps de calcul jusqu'à un facteur trois.",
+     "sources": [
+      {
+       "name": "Google Research via Hacker News",
+       "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic commercialise une offre Claude dédiée au secteur manufacturier",
+     "summary": "L'éditeur lance « Claude for Manufacturing », une solution ciblant l'intégration de son grand modèle de langage au cœur des flux industriels et des opérations de production.",
+     "sources": [
+      {
+       "name": "Baron Mag",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdXE1NVJ5N2huc0dIUXE5TGUxMGpuSFRsT3FwcHBydFFUUVhCLVV0emdiemRpNmZJMGk5NzU2UkxBXzNiX3VmZThzSUNYQUp3ZE9aWlpheGxtd0FGLVl1SHZ5dU9NUzQxUldkaW9NZjlQZUlJN0IxUzZB?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Le Groupement Mousquetaires prépare le déploiement de Claude dans 500 magasins",
+     "summary": "L'enseigne de distribution annonce le déploiement opérationnel des technologies d'Anthropic dès janvier 2027, avec une première phase pilote couvrant 500 points de vente.",
+     "sources": [
+      {
+       "name": "Revue économique de France",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUi1qRzlGV2lmbFgyRV9mVFZhYV81ckNnZllzLUtfeDktdGllUFY1UkVFWVdJWmdNdThkbGJPYS1mMGgwRFlyS1V1TkQ1Snk5Ni12STF3TU1YNlVmdnlGZWxUVlBQZU5HTFllbTBqMXpDd3ZDLTdydEd1bWljcko5MWYzU0hRVE5ENHRwcEs4aVJTT1hGcG1TbnN4YmZCUVZYc0x5Y1g4QkZzc2l1c3FmMmdSUFJXLTVtWjhFUFlmcHhvdUdF?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "Une faille zero-day sans correctif sur Cacti exploitée pour l'exécution de code à distance",
+     "summary": "Une vulnérabilité non corrigée touchant l'outil de supervision réseau Cacti a été rendue publique avec un code d'exploitation fonctionnel. Elle permet à un attaquant distant non authentifié d'exécuter des commandes directes sur le système hôte.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+      }
+     ]
+    },
+    {
+     "title": "Le gestionnaire pCloud Pass victime d'un piratage contournant le 2FA",
+     "summary": "Plusieurs utilisateurs ont signalé l'association d'appareils non reconnus à leurs comptes malgré l'activation de l'authentification à deux facteurs. Le service a confirmé l'intrusion ainsi que l'exposition d'adresses e-mail.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+      }
+     ]
+    },
+    {
+     "title": "La plateforme cloud de défense aérienne de l'US Air Force a été compromise",
+     "summary": "Des pirates ont réussi à s'introduire dans l'infrastructure Cloud One de l'armée de l'air américaine, environnement qui héberge notamment des outils de surveillance de l'espace aérien nord-américain.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/us-air-force-cloud-one-cyberattack"
+      }
+     ]
+    },
+    {
+     "title": "Boston Scientific notifie ses clients après une fuite massive de données médicales",
+     "summary": "Le géant des technologies de santé transmet des avis de compromission à la suite d'une cyberattaque ayant conduit à l'exfiltration d'informations personnelles et de dossiers médicaux sensibles.",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "L'AESA ordonne l'inspection d'urgence des fenêtres de cockpit de l'Airbus H160",
+     "summary": "L'Agence européenne de la sécurité aérienne a publié une consigne de navigabilité urgente visant les hélicoptères H160-B, après la découverte d'un défaut sur la chaîne d'assemblage finale.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/airbus-h160-emergency-cockpit-window-inspections"
+      }
+     ]
+    },
+    {
+     "title": "Airbus prépare un investissement de 900 millions d'euros pour une usine à Cornebarrieu",
+     "summary": "Le groupe aéronautique prévoit d'injecter jusqu'à 900 millions d'euros dans un nouveau site industriel dédié à la fabrication des mâts réacteurs près de Toulouse pour accompagner ses cadences.",
+     "sources": [
+      {
+       "name": "Revue économique de France",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1JvZjF6Ql9MZndZUGFKUXhWWGN0ZThCTWh6SzlLY2kzdHBjN2F0S3FPMlh3eHpjemhvd2RFbE8yX21VOHZVUFUtSURhUHA4VGpDNmlWOHVWT0x4bXhWOVB5ZzBvZHNuMUNYQ2F0OTdYcnluQlFUV0VwWExFNTRLNzQ4NTZHS0xfYklsSzB6TURUTVFtclpEXzRBN0t4dWF0aHZuZQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Le Danemark choisit le système SAMOC d'Airbus pour sa défense aérienne",
+     "summary": "Copenhague a retenu le système de commandement et de contrôle SAMOC (Surface-to-Air Missile Operations Centre) pour coordonner l'ensemble de ses moyens de défense sol-air.",
+     "sources": [
+      {
+       "name": "Zone Militaire",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbEZPLWstRWJWUEdZVWpfOHZUVU9wN3M1VjQ1R054RGRELS05T2dTTWFETjVYM3hGdmdPeEd3UDBhWURKMWg1UFFYcTVoWnFyenVGeXBYUURMQmFVTzVzWmNJVFI1RzZfeGVYTlAtaDRWUkU0eGF6NlBJZEJqU2xiVURUMk1kV1haMDlTN2Z1ak9HQmxqN25LbUtsenN5WXhZMlVEcEUxOVU5dVdqOVRpZVFLVXNJTFpDS3dxNWtTVHp4TWVtbndENnlPUDVHTlZiSGM1YkVqVzZTT2tVUzF2cA?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Atterrissage d'urgence d'un A321neo d'easyJet à Édimbourg après une panne moteur",
+     "summary": "Un A321neo a subi une détonation et une défaillance de réacteur immédiatement après son envol depuis l'Écosse, forçant l'équipage à effectuer un retour d'urgence sur la piste.",
+     "sources": [
+      {
+       "name": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNX3dRLWRUdl81WVhYbFJZaTJzbTMyaEU4Z3g0eC1xYkVoM1VuYkRVQ1hsdmVIdmh3V3o5N0w1cTVrZzNzRlR6UXk1eU9QMEF5QmVzenpKQjVkZUFPZDdGUGl6MWZBZ1N6MkQ5dTNIZ0pIYWlxYl85dTMxWDdBSTRES2M2VEtsV3cxTlNiMGFOMjc2eWo0MGZtOEhGSWRMZkVfSDZMODJ2MGZqNEE4anNXM0FmSUY1S2t4dzYyTlp0WDRFdlRVcHNEcjJTdlZsdnEtZGRoc2JUVXczc3RQNnpLTTBhMjFQRlNwWTJ1alFwQVNrdW9ZQU14NzhvUWVjdWNTdGliUWo0Tlk0R3hmd3lOZ1hKOWhnZ2hFVU84NlhBOVNBVFVFWGZFU2JmZ3YzWGxndmc?oc=5"
+      },
+      {
+       "name": "La Dépêche",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUQzVFlVaUVLcjFvV0pjOEx0OGdCUG5GeUF5SGR2Mi1ZT2JkOXNydmoza0lBYVh2S3huQVpEVmZSNjlGY2o4VVozWFVKbF9uNmZ3SWVhemVuZ3ZtaFRsSU9iUGNfdEFLWU1oM2Y5OVNUakFIZGZBcHhqOUVQYVNTUU9rSnR5Qlhwb3hwVFJYM3Y5V09WLVpPZE9Tell1WUhpUUx6UkM2SlFCNzlOQU5CN2ptTm9sQ0Vrd1NPb2tqLVYtQVBNSVNiWFREYXJiX2JOY3JnYndueElmQXFjX2ZTT1FzMUZFc3JZR1FYZjktRnVTdw?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [],
+ "feedErrors": [
+  "FlightGlobal"
+ ]
+}
