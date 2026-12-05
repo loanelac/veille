@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-05",
+ "kind": "daily",
+ "generatedAt": "05/12 à 15:28 UTC",
+ "lede": "L'actualité est marquée par l'exploitation active de vulnérabilités critiques affectant TeamCity, PingIDM et Azure API Management, tandis que Google Chrome annonce l'abandon des certificats ECDSA P-256 pour 2027.",
+ "stats": {
+  "feeds": 37,
+  "items": 53,
+  "errors": 3
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "Airbus s'associe à l'offensive européenne sur l'intelligence artificielle",
+     "summary": "L'avionneur européen affirme sa volonté de peser dans la compétition mondiale autour de l'intelligence artificielle en s'inscrivant au cœur des initiatives de souveraineté technologique de l'Union européenne.",
+     "sources": [
+      {
+       "name": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWXBmMWwyZFp6UVlNM20wODJ6c3NvQV9ZSVVULXl4ZjcweWZScHhXZDYwaV9mMVBqSUUxZ3BqM3NVMWF3c0RTSFdqUDZtckQwc29RU3NFZTE4MEVNc0ZhcDJjcjRzUG9XcnRaa2t6Sy0yYllJWF9QN3RwM1B4RUdGM0tvVDlTSG0wZXIzbkd6Y21WanV0UjUxUU5rM3c1U0lhY0VURjVGdEk4ZkpSUW9JWHVtM1F2VDRNeGd3cFNra0JBTy1Ya1ZMUDR2SGxibEU0ZnVIN0Y3dlJGMTRYRG80ajhaU1VLUkpNejZVc1VPUnVicWlGQTdRTFBvTktTeXlMWkNCY2hpd0JuenFWZG9KX1k1UUxpNlJY?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Le DoJ publie des directives encadrant l'IA en entreprise sans régulation sectorielle spécifique",
+     "summary": "Le ministère américain de la Justice a précisé les attentes de conformité légale applicables aux entreprises déployant l'IA. L'agence a réaffirmé qu'elle ne jouera pas le rôle d'un régulateur généraliste des modèles.",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/artificial-intelligence-doj-regulation"
+      }
+     ]
+    },
+    {
+     "title": "Des cyberattaques exploitant des outils d'IA ciblent l'American Bar Association et DoorDash",
+     "summary": "Le site de l'American Bar Association reste indisponible depuis dix jours sous une charge malveillante appuyée par l'IA. Parallèlement, DoorDash confirme un vol de coordonnées personnelles de clients mené à l'aide de technologies similaires.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
+      }
+     ]
+    },
+    {
+     "title": "La Californie contraint les entreprises automatisées à fournir un support client humain",
+     "summary": "Une nouvelle législation votée en Californie impose aux entreprises recourant aux agents conversationnels et automatisés de préserver un accès effectif à un interlocuteur humain pour leurs clients.",
+     "sources": [
+      {
+       "name": "Hacker News / CalMatters",
+       "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "JetBrains TeamCity ciblé par une faille critique de détournement d'agents",
+     "summary": "Une vulnérabilité critique activement exploitée (CVE-2026-136858) affecte JetBrains TeamCity On-Premises. Les attaquants exploitent le défaut pour compromettre et prendre le contrôle complet des agents de build CI/CD.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      }
+     ]
+    },
+    {
+     "title": "La CISA signale l'exploitation de trois failles critiques sur PingIDM et Azure API Management",
+     "summary": "L'agence américaine a ajouté trois vulnérabilités activement exploitées à son catalogue KEV. Les failles touchent le gestionnaire d'identités PingIDM ainsi que les services Microsoft Azure API Management.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+      }
+     ]
+    },
+    {
+     "title": "Google Chrome révoquera la confiance des autorités de certification en P-256 dès mars 2027",
+     "summary": "Dans le cadre de son plan de transition vers la cryptographie post-quantique, Chrome cessera d'accepter les certificats numériques émis par des AC reposant sur la courbe elliptique ECDSA P-256.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      }
+     ]
+    },
+    {
+     "title": "Des failles actives repérées sur les solutions Veeam et OpenEMR",
+     "summary": "Le Centre canadien pour la cybersécurité alerte sur l'exploitation dans la nature de correctifs antérieurs concernant la console Veeam Service Provider et les systèmes médicaux OpenEMR.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openEMR.html"
+      }
+     ]
+    },
+    {
+     "title": "Quarante vulnérabilités identifiées dans l'environnement CODESYS menacent des millions d'automates",
+     "summary": "De multiples failles logicielles affectent le runtime CODESYS présent dans des millions d'automates industriels programmables (PLC), exposant des équipements critiques à des risques de prise de contrôle à distance.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Airbus et Boeing entament un mois de décembre sous haute pression pour leurs livraisons 2026",
+     "summary": "Les deux constructeurs font face à un goulot d'étranglement industriel pour honorer leurs prévisions annuelles de livraisons d'avions commerciaux avant la clôture de l'exercice.",
+     "sources": [
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY2laNWxTdEhGNDlOejdDVlpBZ1JBeEpMUVo4cW1UYU50d1VLU2JWNElPN3gxbVloUUlXZW1pdVUwal9yRS1mdnhTREZsTzZLbmppQ0xab2s2YTNZNEx0M2VmMEt3TnEtMVduR0lCV0JrMkYzNmZwejZKMzVoVmsyai1SenFudGYyM0N5VHpPT1RMMmhIMy02NnhUVTFnd1RMeVdGLURha3NPa1ctNmFkbmxDMDhlRVhxSTBDRURlaUV4Q1RHVXpGYmtlUnc0ZTlGVlNjaW1RdXZOZHN5cEE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Rolls-Royce remplace des composants défectueux sur les moteurs Trent 7000 de l'Airbus A330neo",
+     "summary": "Le motoriste britannique a initié une campagne de remplacement préventif de pièces non conformes sur certains moteurs Trent 7000 équipant la flotte d'A330neo afin d'éviter tout incident en opération.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXQ4eDFBcXFLNU1EZXlzYkU0VENDcmpMSllsVXl2SVNvSGRmdzZLcXhjSWlvbUlXOVJVbE9sMHhyS3h0XzB1dFBTaFBMVnZhTTM3NUF1NGFud29zTVJnb3NJN2pJYk5OdlZ6SUtnN1VoeU1KN1o2Znp3aUJ1bll5UG95TkVjVi1zVXVYLTN2QjV5V0lGaGg4QWZOSEhmUW53QjFrT3JHLUM0djQ1RWhPQmVxVWFlS05FWjFtS2xCUk1EM21uUUZWczFfT0I2ODhWVmVRYTVuaTR1dw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Airbus prépare l'implantation d'un site industriel majeur à Cornebarrieu",
+     "summary": "Une procédure de concertation publique a été ouverte pour encadrer le projet d'usine géante d'Airbus à Cornebarrieu, près de Toulouse, visant à renforcer ses capacités de production.",
+     "sources": [
+      {
+       "name": "Presse Agence",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaERDa1VEOHVDMUVIVk1PWXJ6QTA5ZTJqUW9zRUpjZ016bUNtd1Y1ZkU2SlBxMXhhR0tldUNTQXd6cTBYU0lVbmlhQ045UkpLdnBJWXkxUUI0VXMzbWxJU09SMVAyTThHRzVvWGl1SHNPV1E4VjlTckdJU0RLYjJtVFN3bDEtVFlqVDNlcm44NmFSWTlyQmNpaFE4eF96TEloZlFz?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Le projet de renaissance de Pan Am s'appuie sur l'exploitation d'un Airbus A320",
+     "summary": "Les porteurs du projet de relance de la mythique marque Pan American World Airways prévoient de démarrer leurs opérations de vols charters en s'appuyant sur un premier monocouloir Airbus A320.",
+     "sources": [
+      {
+       "name": "Aerobuzz",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaFl2a0RtZ2dYNXVLdE9yQkVtaDZSTWtrUXRSLU15N3pySGZReDlZWnJINmFaV2ZLeGdnV0JGVndwbWNwM1ZZVG01OVVySndBTFZPZy14Sl90cWwySjR4Tnc3bHM1NThSa3BkVmtvVDR2b280TjZJVktWcFR1YzhyQnByX0c0Rm5vdWFFd2EyUWxVdU1ENVJxOGNPTy1xYnB2SVhINg?oc=5"
+      },
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/pan-am-revival-airbus-a320-charter-flights"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "CRITICAL",
+   "title": "Compromission d'agents de build JetBrains TeamCity On-Premises",
+   "body": "Une vulnérabilité critique activement exploitée permet l'exécution de commandes non autorisées et le détournement des serveurs et agents de build TeamCity. Appliquer d'urgence les correctifs fournis par l'éditeur.",
+   "refs": [
+    "CVE-2026-136858"
+   ]
+  },
+  {
+   "level": "CRITICAL",
+   "title": "Failles sous exploitation active sur PingIDM et Azure API Management",
+   "body": "La CISA a catalogué trois vulnérabilités affectant Ping Identity PingIDM et Microsoft Azure API Management soumises à exploitation en production. Isolement ou mise à niveau requise selon les directives de sécurité officielles.",
+   "refs": [
+    "PingIDM",
+    "Azure API Management"
+   ]
+  }
+ ],
+ "feedErrors": [
+  "Anthropic / Claude (via Google News)",
+  "arXiv cs.AI",
+  "FlightGlobal"
+ ]
+}

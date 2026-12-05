@@ -1,6 +1,12 @@
 {
- "updated": "2026-11-28T15:23:48.680814+00:00",
+ "updated": "2026-12-05T15:28:57.230640+00:00",
  "editions": [
+  {
+   "id": "2026-12-05-daily",
+   "date": "2026-12-05",
+   "kind": "daily",
+   "lede": "L'actualité est marquée par l'exploitation active de vulnérabilités critiques affectant TeamCity, PingIDM et Azure API Management, tandis que Google Chrome anno"
+  },
   {
    "id": "2026-11-28-daily",
    "date": "2026-11-28",

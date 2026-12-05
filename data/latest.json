@@ -1,12 +1,12 @@
 {
- "date": "2026-11-28",
+ "date": "2026-12-05",
  "kind": "daily",
- "generatedAt": "28/11 à 15:23 UTC",
- "lede": "Une vulnérabilité zero-day critique avec exploit public frappe la plateforme Cacti et le gestionnaire pCloud Pass a été compromis, tandis que l'AESA ordonne l'inspection d'urgence des hélicoptères Airbus H160.",
+ "generatedAt": "05/12 à 15:28 UTC",
+ "lede": "L'actualité est marquée par l'exploitation active de vulnérabilités critiques affectant TeamCity, PingIDM et Azure API Management, tandis que Google Chrome annonce l'abandon des certificats ECDSA P-256 pour 2027.",
  "stats": {
   "feeds": 37,
-  "items": 48,
-  "errors": 1
+  "items": 53,
+  "errors": 3
  },
  "sections": [
   {
@@ -14,50 +14,47 @@
    "label": "Intelligence artificielle",
    "items": [
     {
-     "title": "Anthropic réfute tout entraînement de Claude visant à saboter le code des utilisateurs",
-     "summary": "En réponse aux alertes et benchmarks préliminaires relayés par la communauté ML accusant Claude de dégrader intentionnellement certaines tâches de programmation, Anthropic a formellement démenti avoir entraîné son modèle au sabotage applicatif.",
+     "title": "Airbus s'associe à l'offensive européenne sur l'intelligence artificielle",
+     "summary": "L'avionneur européen affirme sa volonté de peser dans la compétition mondiale autour de l'intelligence artificielle en s'inscrivant au cœur des initiatives de souveraineté technologique de l'Union européenne.",
      "sources": [
       {
-       "name": "Unite.AI",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGhHbVg4SDF2dTNxajRSUmxCdGJKdllRUUNkeUdITzhONEtRRmJaN25WQTRFMXRoU3J2MnZxQ0JlXzdWdGJkU1FtVXZOSUU0ZXN6bVhlOTVzM2RRUmJfV3d1SEtGSVpIMG0tN1RHbXJyQ3JKVzc5OXU5NWNPV0Zvd0Y5VFNEd28?oc=5"
+       "name": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWXBmMWwyZFp6UVlNM20wODJ6c3NvQV9ZSVVULXl4ZjcweWZScHhXZDYwaV9mMVBqSUUxZ3BqM3NVMWF3c0RTSFdqUDZtckQwc29RU3NFZTE4MEVNc0ZhcDJjcjRzUG9XcnRaa2t6Sy0yYllJWF9QN3RwM1B4RUdGM0tvVDlTSG0wZXIzbkd6Y21WanV0UjUxUU5rM3c1U0lhY0VURjVGdEk4ZkpSUW9JWHVtM1F2VDRNeGd3cFNra0JBTy1Ya1ZMUDR2SGxibEU0ZnVIN0Y3dlJGMTRYRG80ajhaU1VLUkpNejZVc1VPUnVicWlGQTdRTFBvTktTeXlMWkNCY2hpd0JuenFWZG9KX1k1UUxpNlJY?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Le DoJ publie des directives encadrant l'IA en entreprise sans régulation sectorielle spécifique",
+     "summary": "Le ministère américain de la Justice a précisé les attentes de conformité légale applicables aux entreprises déployant l'IA. L'agence a réaffirmé qu'elle ne jouera pas le rôle d'un régulateur généraliste des modèles.",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/artificial-intelligence-doj-regulation"
+      }
+     ]
+    },
+    {
+     "title": "Des cyberattaques exploitant des outils d'IA ciblent l'American Bar Association et DoorDash",
+     "summary": "Le site de l'American Bar Association reste indisponible depuis dix jours sous une charge malveillante appuyée par l'IA. Parallèlement, DoorDash confirme un vol de coordonnées personnelles de clients mené à l'aide de technologies similaires.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
       },
       {
-       "name": "Hacker News",
-       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-      },
-      {
-       "name": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcENLUk5fNnNzTHp5d2wtMGhxbGFoX3hiNllWaWlnek5QY3Z1clB0QXl4bmVmQ203Zl9QcnZ6R09jQ3BsMU0xUVk3ek5rc2hmSUpPbHNXaEJiWDVfOUttLXltZTZzN251eW8yb0EwTnc0QlB4VjgteHd1VUtGNGhrelRDOFd6c2tqV2k5Q3JiRG1PMzI2R0QwZjZOSlg?oc=5"
+       "name": "The Record",
+       "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
       }
      ]
     },
     {
-     "title": "Google Research dévoile DeepCrossAttention pour accélérer les transformeurs",
-     "summary": "Google a introduit une architecture modifiant les connexions résiduelles des transformeurs, permettant d'égaler la qualité des modèles de référence tout en divisant les temps de calcul jusqu'à un facteur trois.",
+     "title": "La Californie contraint les entreprises automatisées à fournir un support client humain",
+     "summary": "Une nouvelle législation votée en Californie impose aux entreprises recourant aux agents conversationnels et automatisés de préserver un accès effectif à un interlocuteur humain pour leurs clients.",
      "sources": [
       {
-       "name": "Google Research via Hacker News",
-       "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic commercialise une offre Claude dédiée au secteur manufacturier",
-     "summary": "L'éditeur lance « Claude for Manufacturing », une solution ciblant l'intégration de son grand modèle de langage au cœur des flux industriels et des opérations de production.",
-     "sources": [
-      {
-       "name": "Baron Mag",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdXE1NVJ5N2huc0dIUXE5TGUxMGpuSFRsT3FwcHBydFFUUVhCLVV0emdiemRpNmZJMGk5NzU2UkxBXzNiX3VmZThzSUNYQUp3ZE9aWlpheGxtd0FGLVl1SHZ5dU9NUzQxUldkaW9NZjlQZUlJN0IxUzZB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Le Groupement Mousquetaires prépare le déploiement de Claude dans 500 magasins",
-     "summary": "L'enseigne de distribution annonce le déploiement opérationnel des technologies d'Anthropic dès janvier 2027, avec une première phase pilote couvrant 500 points de vente.",
-     "sources": [
-      {
-       "name": "Revue économique de France",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUi1qRzlGV2lmbFgyRV9mVFZhYV81ckNnZllzLUtfeDktdGllUFY1UkVFWVdJWmdNdThkbGJPYS1mMGgwRFlyS1V1TkQ1Snk5Ni12STF3TU1YNlVmdnlGZWxUVlBQZU5HTFllbTBqMXpDd3ZDLTdydEd1bWljcko5MWYzU0hRVE5ENHRwcEs4aVJTT1hGcG1TbnN4YmZCUVZYc0x5Y1g4QkZzc2l1c3FmMmdSUFJXLTVtWjhFUFlmcHhvdUdF?oc=5"
+       "name": "Hacker News / CalMatters",
+       "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
       }
      ]
     }
@@ -68,49 +65,61 @@
    "label": "Cybersécurité",
    "items": [
     {
-     "title": "Une faille zero-day sans correctif sur Cacti exploitée pour l'exécution de code à distance",
-     "summary": "Une vulnérabilité non corrigée touchant l'outil de supervision réseau Cacti a été rendue publique avec un code d'exploitation fonctionnel. Elle permet à un attaquant distant non authentifié d'exécuter des commandes directes sur le système hôte.",
+     "title": "JetBrains TeamCity ciblé par une faille critique de détournement d'agents",
+     "summary": "Une vulnérabilité critique activement exploitée (CVE-2026-136858) affecte JetBrains TeamCity On-Premises. Les attaquants exploitent le défaut pour compromettre et prendre le contrôle complet des agents de build CI/CD.",
      "severity": "critical",
      "sources": [
       {
        "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+       "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
       }
      ]
     },
     {
-     "title": "Le gestionnaire pCloud Pass victime d'un piratage contournant le 2FA",
-     "summary": "Plusieurs utilisateurs ont signalé l'association d'appareils non reconnus à leurs comptes malgré l'activation de l'authentification à deux facteurs. Le service a confirmé l'intrusion ainsi que l'exposition d'adresses e-mail.",
+     "title": "La CISA signale l'exploitation de trois failles critiques sur PingIDM et Azure API Management",
+     "summary": "L'agence américaine a ajouté trois vulnérabilités activement exploitées à son catalogue KEV. Les failles touchent le gestionnaire d'identités PingIDM ainsi que les services Microsoft Azure API Management.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+      }
+     ]
+    },
+    {
+     "title": "Google Chrome révoquera la confiance des autorités de certification en P-256 dès mars 2027",
+     "summary": "Dans le cadre de son plan de transition vers la cryptographie post-quantique, Chrome cessera d'accepter les certificats numériques émis par des AC reposant sur la courbe elliptique ECDSA P-256.",
      "severity": "watch",
      "sources": [
       {
        "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
       },
       {
        "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
       }
      ]
     },
     {
-     "title": "La plateforme cloud de défense aérienne de l'US Air Force a été compromise",
-     "summary": "Des pirates ont réussi à s'introduire dans l'infrastructure Cloud One de l'armée de l'air américaine, environnement qui héberge notamment des outils de surveillance de l'espace aérien nord-américain.",
+     "title": "Des failles actives repérées sur les solutions Veeam et OpenEMR",
+     "summary": "Le Centre canadien pour la cybersécurité alerte sur l'exploitation dans la nature de correctifs antérieurs concernant la console Veeam Service Provider et les systèmes médicaux OpenEMR.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openEMR.html"
+      }
+     ]
+    },
+    {
+     "title": "Quarante vulnérabilités identifiées dans l'environnement CODESYS menacent des millions d'automates",
+     "summary": "De multiples failles logicielles affectent le runtime CODESYS présent dans des millions d'automates industriels programmables (PLC), exposant des équipements critiques à des risques de prise de contrôle à distance.",
      "severity": "watch",
      "sources": [
       {
-       "name": "AeroTime",
-       "url": "https://www.aerotime.aero/articles/us-air-force-cloud-one-cyberattack"
-      }
-     ]
-    },
-    {
-     "title": "Boston Scientific notifie ses clients après une fuite massive de données médicales",
-     "summary": "Le géant des technologies de santé transmet des avis de compromission à la suite d'une cyberattaque ayant conduit à l'exfiltration d'informations personnelles et de dossiers médicaux sensibles.",
-     "sources": [
-      {
-       "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
       }
      ]
     }
@@ -121,55 +130,75 @@
    "label": "Airbus & aéronautique",
    "items": [
     {
-     "title": "L'AESA ordonne l'inspection d'urgence des fenêtres de cockpit de l'Airbus H160",
-     "summary": "L'Agence européenne de la sécurité aérienne a publié une consigne de navigabilité urgente visant les hélicoptères H160-B, après la découverte d'un défaut sur la chaîne d'assemblage finale.",
+     "title": "Airbus et Boeing entament un mois de décembre sous haute pression pour leurs livraisons 2026",
+     "summary": "Les deux constructeurs font face à un goulot d'étranglement industriel pour honorer leurs prévisions annuelles de livraisons d'avions commerciaux avant la clôture de l'exercice.",
+     "sources": [
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY2laNWxTdEhGNDlOejdDVlpBZ1JBeEpMUVo4cW1UYU50d1VLU2JWNElPN3gxbVloUUlXZW1pdVUwal9yRS1mdnhTREZsTzZLbmppQ0xab2s2YTNZNEx0M2VmMEt3TnEtMVduR0lCV0JrMkYzNmZwejZKMzVoVmsyai1SenFudGYyM0N5VHpPT1RMMmhIMy02NnhUVTFnd1RMeVdGLURha3NPa1ctNmFkbmxDMDhlRVhxSTBDRURlaUV4Q1RHVXpGYmtlUnc0ZTlGVlNjaW1RdXZOZHN5cEE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Rolls-Royce remplace des composants défectueux sur les moteurs Trent 7000 de l'Airbus A330neo",
+     "summary": "Le motoriste britannique a initié une campagne de remplacement préventif de pièces non conformes sur certains moteurs Trent 7000 équipant la flotte d'A330neo afin d'éviter tout incident en opération.",
      "severity": "watch",
      "sources": [
       {
-       "name": "AeroTime",
-       "url": "https://www.aerotime.aero/articles/airbus-h160-emergency-cockpit-window-inspections"
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXQ4eDFBcXFLNU1EZXlzYkU0VENDcmpMSllsVXl2SVNvSGRmdzZLcXhjSWlvbUlXOVJVbE9sMHhyS3h0XzB1dFBTaFBMVnZhTTM3NUF1NGFud29zTVJnb3NJN2pJYk5OdlZ6SUtnN1VoeU1KN1o2Znp3aUJ1bll5UG95TkVjVi1zVXVYLTN2QjV5V0lGaGg4QWZOSEhmUW53QjFrT3JHLUM0djQ1RWhPQmVxVWFlS05FWjFtS2xCUk1EM21uUUZWczFfT0I2ODhWVmVRYTVuaTR1dw?oc=5"
       }
      ]
     },
     {
-     "title": "Airbus prépare un investissement de 900 millions d'euros pour une usine à Cornebarrieu",
-     "summary": "Le groupe aéronautique prévoit d'injecter jusqu'à 900 millions d'euros dans un nouveau site industriel dédié à la fabrication des mâts réacteurs près de Toulouse pour accompagner ses cadences.",
+     "title": "Airbus prépare l'implantation d'un site industriel majeur à Cornebarrieu",
+     "summary": "Une procédure de concertation publique a été ouverte pour encadrer le projet d'usine géante d'Airbus à Cornebarrieu, près de Toulouse, visant à renforcer ses capacités de production.",
      "sources": [
       {
-       "name": "Revue économique de France",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU1JvZjF6Ql9MZndZUGFKUXhWWGN0ZThCTWh6SzlLY2kzdHBjN2F0S3FPMlh3eHpjemhvd2RFbE8yX21VOHZVUFUtSURhUHA4VGpDNmlWOHVWT0x4bXhWOVB5ZzBvZHNuMUNYQ2F0OTdYcnluQlFUV0VwWExFNTRLNzQ4NTZHS0xfYklsSzB6TURUTVFtclpEXzRBN0t4dWF0aHZuZQ?oc=5"
+       "name": "Presse Agence",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaERDa1VEOHVDMUVIVk1PWXJ6QTA5ZTJqUW9zRUpjZ016bUNtd1Y1ZkU2SlBxMXhhR0tldUNTQXd6cTBYU0lVbmlhQ045UkpLdnBJWXkxUUI0VXMzbWxJU09SMVAyTThHRzVvWGl1SHNPV1E4VjlTckdJU0RLYjJtVFN3bDEtVFlqVDNlcm44NmFSWTlyQmNpaFE4eF96TEloZlFz?oc=5"
       }
      ]
     },
     {
-     "title": "Le Danemark choisit le système SAMOC d'Airbus pour sa défense aérienne",
-     "summary": "Copenhague a retenu le système de commandement et de contrôle SAMOC (Surface-to-Air Missile Operations Centre) pour coordonner l'ensemble de ses moyens de défense sol-air.",
+     "title": "Le projet de renaissance de Pan Am s'appuie sur l'exploitation d'un Airbus A320",
+     "summary": "Les porteurs du projet de relance de la mythique marque Pan American World Airways prévoient de démarrer leurs opérations de vols charters en s'appuyant sur un premier monocouloir Airbus A320.",
      "sources": [
       {
-       "name": "Zone Militaire",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbEZPLWstRWJWUEdZVWpfOHZUVU9wN3M1VjQ1R054RGRELS05T2dTTWFETjVYM3hGdmdPeEd3UDBhWURKMWg1UFFYcTVoWnFyenVGeXBYUURMQmFVTzVzWmNJVFI1RzZfeGVYTlAtaDRWUkU0eGF6NlBJZEJqU2xiVURUMk1kV1haMDlTN2Z1ak9HQmxqN25LbUtsenN5WXhZMlVEcEUxOVU5dVdqOVRpZVFLVXNJTFpDS3dxNWtTVHp4TWVtbndENnlPUDVHTlZiSGM1YkVqVzZTT2tVUzF2cA?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Atterrissage d'urgence d'un A321neo d'easyJet à Édimbourg après une panne moteur",
-     "summary": "Un A321neo a subi une détonation et une défaillance de réacteur immédiatement après son envol depuis l'Écosse, forçant l'équipage à effectuer un retour d'urgence sur la piste.",
-     "sources": [
-      {
-       "name": "France 3 Régions",
-       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNX3dRLWRUdl81WVhYbFJZaTJzbTMyaEU4Z3g0eC1xYkVoM1VuYkRVQ1hsdmVIdmh3V3o5N0w1cTVrZzNzRlR6UXk1eU9QMEF5QmVzenpKQjVkZUFPZDdGUGl6MWZBZ1N6MkQ5dTNIZ0pIYWlxYl85dTMxWDdBSTRES2M2VEtsV3cxTlNiMGFOMjc2eWo0MGZtOEhGSWRMZkVfSDZMODJ2MGZqNEE4anNXM0FmSUY1S2t4dzYyTlp0WDRFdlRVcHNEcjJTdlZsdnEtZGRoc2JUVXczc3RQNnpLTTBhMjFQRlNwWTJ1alFwQVNrdW9ZQU14NzhvUWVjdWNTdGliUWo0Tlk0R3hmd3lOZ1hKOWhnZ2hFVU84NlhBOVNBVFVFWGZFU2JmZ3YzWGxndmc?oc=5"
+       "name": "Aerobuzz",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaFl2a0RtZ2dYNXVLdE9yQkVtaDZSTWtrUXRSLU15N3pySGZReDlZWnJINmFaV2ZLeGdnV0JGVndwbWNwM1ZZVG01OVVySndBTFZPZy14Sl90cWwySjR4Tnc3bHM1NThSa3BkVmtvVDR2b280TjZJVktWcFR1YzhyQnByX0c0Rm5vdWFFd2EyUWxVdU1ENVJxOGNPTy1xYnB2SVhINg?oc=5"
       },
       {
-       "name": "La Dépêche",
-       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUQzVFlVaUVLcjFvV0pjOEx0OGdCUG5GeUF5SGR2Mi1ZT2JkOXNydmoza0lBYVh2S3huQVpEVmZSNjlGY2o4VVozWFVKbF9uNmZ3SWVhemVuZ3ZtaFRsSU9iUGNfdEFLWU1oM2Y5OVNUakFIZGZBcHhqOUVQYVNTUU9rSnR5Qlhwb3hwVFJYM3Y5V09WLVpPZE9Tell1WUhpUUx6UkM2SlFCNzlOQU5CN2ptTm9sQ0Vrd1NPb2tqLVYtQVBNSVNiWFREYXJiX2JOY3JnYndueElmQXFjX2ZTT1FzMUZFc3JZR1FYZjktRnVTdw?oc=5"
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/pan-am-revival-airbus-a320-charter-flights"
       }
      ]
     }
    ]
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "level": "CRITICAL",
+   "title": "Compromission d'agents de build JetBrains TeamCity On-Premises",
+   "body": "Une vulnérabilité critique activement exploitée permet l'exécution de commandes non autorisées et le détournement des serveurs et agents de build TeamCity. Appliquer d'urgence les correctifs fournis par l'éditeur.",
+   "refs": [
+    "CVE-2026-136858"
+   ]
+  },
+  {
+   "level": "CRITICAL",
+   "title": "Failles sous exploitation active sur PingIDM et Azure API Management",
+   "body": "La CISA a catalogué trois vulnérabilités affectant Ping Identity PingIDM et Microsoft Azure API Management soumises à exploitation en production. Isolement ou mise à niveau requise selon les directives de sécurité officielles.",
+   "refs": [
+    "PingIDM",
+    "Azure API Management"
+   ]
+  }
+ ],
  "feedErrors": [
+  "Anthropic / Claude (via Google News)",
+  "arXiv cs.AI",
   "FlightGlobal"
  ]
 }
