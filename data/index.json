@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-05T15:28:57.230640+00:00",
+ "updated": "2026-12-06T15:35:39.414514+00:00",
  "editions": [
+  {
+   "id": "2026-12-06-weekly",
+   "date": "2026-12-06",
+   "kind": "weekly",
+   "lede": "La semaine est marquée par la secousse cryptographique provoquée par les découvertes théoriques des laboratoires d'IA, contraignant l'écosystème à hâter sa tran"
+  },
+  {
+   "id": "2026-12-06-daily",
+   "date": "2026-12-06",
+   "kind": "daily",
+   "lede": "L'actualité est dominée par la révélation conjointe d'OpenAI et d'Anthropic quant à des faiblesses cryptographiques fondamentales découvertes par leurs modèles,"
+  },
   {
    "id": "2026-12-05-daily",
    "date": "2026-12-05",

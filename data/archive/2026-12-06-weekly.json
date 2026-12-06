@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-06",
+ "kind": "weekly",
+ "generatedAt": "06/12 à 15:35 UTC",
+ "lede": "La semaine est marquée par la secousse cryptographique provoquée par les découvertes théoriques des laboratoires d'IA, contraignant l'écosystème à hâter sa transition post-quantique, tandis qu'Airbus lance les essais d'un hélicoptère autonome et scelle une alliance industrielle européenne pour l'IA souveraine.",
+ "stats": {
+  "feeds": 37,
+  "items": 265,
+  "errors": 1
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "OpenAI et Anthropic révèlent des faiblesses cryptographiques découvertes par leurs modèles",
+     "summary": "Lors de tests d'évaluation sur des modèles non publiés, OpenAI et Anthropic ont identifié indépendamment des vulnérabilités théoriques dans les fondations mathématiques du chiffrement classique, notamment sur les courbes elliptiques ECDSA P-256. Ces constats ont poussé les agences de sécurité et les grands fournisseurs de services cloud à réclamer une adoption accélérée des standards de cryptographie post-quantique (PQC).",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "OpenAI News",
+       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+      }
+     ]
+    },
+    {
+     "title": "Huit géants industriels européens s'allient à l'Élysée pour l'IA souveraine",
+     "summary": "Airbus, Mistral AI, ASML, BMW, Siemens et Nokia ont scellé une coalition stratégique visant à mutualiser leurs données et infrastructures d'entraînement. L'objectif affiché est d'accélérer le déploiement de modèles spécialisés pour l'industrie européenne, avec l'ambition de générer 150 milliards d'euros de PIB annuel sur le continent.",
+     "sources": [
+      {
+       "name": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMFgwQkpMUS0zaTh2UjJobHl3OXVyU2tOUHFBN3k4OGpYLXVGOTFfRFBwRnkzb1MtejVnbUN6VDFjOUF3Y3RGdThmdlJZVVRPNGVSZGR0Q25OX3JjUmFsRUp1WkZ3UFhIVkpPRGtNN2Q1eDQ1Qzg4ZGZOWmFtd1NvY29YQVNzNF9zM1BoWjYyTmMwdWI4aGlVZjc5SWFwb0ExVUxSakRJejAxeDN3VkYwWExSOFRlWWxZenM5QVVmbUlETTBvZHByMFl1aUZkc3l5QmYzUk0wOF9KVWUxQVItZ1RhQk9MdWpQeG9HTUQtSHVMZkFQWnZBV3ZKdE1VQ202Q2xSd19EeU5peTc5bTMwNUZWcmhyaU1sdExVM1lxZ1o"
+      },
+      {
+       "name": "Sud Ouest",
+       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPaEx5S3R2dWNBY2VSdG0yUjlxMEFnQXZmdlBqTHBDUlJnc1BKbG0tams3YUdTaVZ5Ti1Jc1FBYW9CaTFkODhtaGZSbDItZDFiSTRFQXZjSHA3WTlpUE5lSGRla3phV2twc3p5TWVPSXhIZXl6XzlSVW5PRjN2d2RNUEZvamJseFNjVEYxMEZKdjZ6a1RxMVFqWUtwaGFHQXY4VmNwZkh5YmhhUXZSaXZSSDNGZGZhd0J1VUhjLUJHT1hmWDRsWWlKdkViMXExc1JPSnNTMjJlNVdQVUZDdjBRN09FbkZjU21SVV9FVXNTa1dnMF9ObkN2UEhUODZmZWJqTUhQMnp6MjQwbjFaLWpiMTNoMkJ3WnJmZHp4LXJFRDNMVmFLNUVNVA"
+      },
+      {
+       "name": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWXBmMWwyZFp6UVlNM20wODJ6c3NvQV9ZSVVULXl4ZjcweWZScHhXZDYwaV9mMVBqSUUxZ3BqM3NVMWF3c0RTSFdqUDZtckQwc29RU3NFZTE4MEVNc0ZhcDJjcjRzUG9XcnRaa2t6Sy0yYllJWF9QN3RwM1B4RUdGM0tvVDlTSG0wZXIzbkd6Y21WanV0UjUxUU5rM3c1U0lhY0VURjVGdEk4ZkpSUW9JWHVtM1F2VDRNeGd3cFNra0JBTy1Ya1ZMUDR2SGxibEU0ZnVIN0Y3dlJGMTRYRG80ajhaU1VLUkpNejZVc1VPUnVicWlGQTdRTFBvTktTeXlMWkNCY2hpd0JuenFWZG9KX1k1UUxpNlJY"
+      }
+     ]
+    },
+    {
+     "title": "Mistral AI investit la simulation physique et renforce ses agents de code",
+     "summary": "Mistral a lancé « Mistral Crash Dynamics », un modèle prédictif capable de modéliser les déformations structurelles lors d'un crash véhiculaire en quelques secondes à une précision millimétrique. La jeune pousse renforce également son catalogue développeur avec Mistral Vibe pour les dépôts complexes et l'intégration du modèle de raisonnement GLM-5.4 sur son cloud.",
+     "sources": [
+      {
+       "name": "Mistral AI Blog",
+       "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://mistral.ai/products/vibe/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "Les cyberattaquants industrialisent les frameworks agentiques autonomes",
+     "summary": "La CISA et le FBI alertent sur l'utilisation en production d'architectures d'attaque pilotées par des agents LLM autonomes (tels qu'ARTEX, Cairn ou Cyber Strike AI) ciblant des gouvernements et des infrastructures critiques. Malgré le retrait officiel du code source d'ARTEX de GitHub, des milliers de consoles restent déployées et permettent d'automatiser des intrusions en quelques minutes.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      },
+      {
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp"
+      }
+     ]
+    },
+    {
+     "title": "Google Chrome révoquera la confiance des certificats ECDSA P-256 en mars 2027",
+     "summary": "Tirant les conséquences des fragilités structurelles mises en avant par les travaux conjoints d'OpenAI et d'Anthropic, Google a programmé l'arrêt de la confiance dans Chrome pour les autorités de certification s'appuyant sur des clés P-256 à compter du 15 mars 2027. Cette décision acte le passage opérationnel vers des mécanismes hybrides et post-quantiques pour le chiffrement web.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      }
+     ]
+    },
+    {
+     "title": "Les solutions d'infrastructure Acronis et JetBrains TeamCity exploitées dans la nature",
+     "summary": "Des groupes malveillants exploitent activement des vulnérabilités critiques dans l'extension de sauvegarde Acronis Backup (CVE-2026-87887) et dans les serveurs JetBrains TeamCity On-Premises (CVE-2026-136858). Ces failles permettent respectivement la compromission directe de serveurs d'hébergement web et le détournement d'agents de build logiciels.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      }
+     ]
+    },
+    {
+     "title": "Le Royaume-Uni prépare l'interdiction des paiements de rançons pour le secteur public",
+     "summary": "Le gouvernement britannique projette de sanctionner et d'interdire tout paiement de rançon par les établissements hospitaliers, les écoles et les opérateurs d'infrastructures d'importance vitale. La future loi instaurera également une obligation systématique de notification des incidents afin de tarir les sources de revenus du rançongiciel.",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+      },
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels"
+      },
+      {
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Airbus lance la campagne d'essais en vol de son hélicoptère autonome U145",
+     "summary": "Airbus Helicopters a démarré en Allemagne les essais en vol d'une variante sans pilote à bord de son hélicoptère bimoteur H145, désignée U145. Cette campagne vise à valider les capacités de vol tactique et de convoyage logistique autonome pour des scénarios civils et militaires complexes.",
+     "sources": [
+      {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaGNCNkkxdWVpQU1LanRNdHlBTjMzSGduc1ZHUXVOR295cXBZTVhTaWxfUldzYWFaU2VBNDVBY0FJY0lBd1M4OUVLYWNZRzFyT2ptUmVNcUQ5a0l3UjVoY0V0XzhvVnhudktHUWZTWFBTM21aUWdoTGFsSkFTeEhvVnNUM2lVaUkzaWt1aW1CZEJiOTV2OHVPT0hES3VhN3RLZGd5UWs4MU9DVG5s"
+      },
+      {
+       "name": "Génération NT",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmJvQzNvOHRCeHpvSS1udm1NamFOQWhWUmpVMmllcl91dFlrRk1zLURxTlBCR1VGQjYybTdldlNlQ3REUGwyVkdHREJ1VjZ2LVMtREJYV01heUpRT0RHUEg1b2p1SEF5aTdQckFTb1dfN24tUWhJRXpSUXVTcFZjdFg0aElKTEFBZVpaUHc2ZmFQMkJwcnJNbDl2QTB4ejAyRVVj"
+      }
+     ]
+    },
+    {
+     "title": "Airbus sous pression industrielle pour boucler ses livraisons de fin d'année",
+     "summary": "L'avionneur européen entame un mois de décembre décisif au cours duquel il doit maintenir une cadence de livraison inédite pour tenir ses engagements annuels auprès des compagnies aériennes. Les tensions persistantes sur les chaînes de sous-traitance et la disponibilité des moteurs maintiennent les chaînes d'assemblage sous tension maximale.",
+     "sources": [
+      {
+       "name": "La Tribune",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYkpHWDZDVk81R3VfWmN0dkU5aXpfeC1BN3loUEo2S016R2M1eUplbzZrMTdBbHdaTjFMUDlPNjVUNkVSSmlVX2swSldCbWd4bUlSRThjSDRHM3pOUXRQWEgxbExhTkVyaFBEcmw1TXRfTFp1UlJCRXBSa0JLQ3hrdGlPQWdINFMwM1FXR09waHdyYzNQRF9aSHZHLVc2VmVuVzNIZGFtQlNKOXhGajdGTUI1TkJ3N2UxdWItdzllZXFPUkJsN2NXY2RwSS1Gd0hLdTVFdFBDdTVsX0hYQjZMTUZKRkNRQXgydjczc0JHT2ZNVXpqbE5HT3pCelI5WFBNMFVn"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY2laNWxTdEhGNDlOejdDVlpBZ1JBeEpMUVo4cW1UYU50d1VLU2JWNElPN3gxbVloUUlXZW1pdVUwal9yRS1mdnhTREZsTzZLbmppQ0xab2s2YTNZNEx0M2VmMEt3TnEtMVduR0lCV0JrMkYzNmZwejZKMzVoVmsyai1SenFudGYyM0N5VHpPT1RMMmhIMy02NnhUVTFnd1RMeVdGLURha3NPa1ctNmFkbmxDMDhlRVhxSTBDRURlaUV4Q1RHVXpGYmtlUnc0ZTlGVlNjaW1RdXZOZHN5cEE"
+      }
+     ]
+    },
+    {
+     "title": "La FAA impose le remplacement de pièces défectueuses sur des moteurs d'Airbus A220",
+     "summary": "L'autorité fédérale américaine de l'aviation a publié une directive de navigabilité contraignante exigeant le remplacement de composants moteur sur la flotte d'Airbus A220. Cette décision fait suite à des signalements d'incidents au cours desquels la manette de poussée est restée sans effet pour réduire le régime moteur en phase d'approche.",
+     "sources": [
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc3BJaVhIQU5yU2xJQVhHR2loUEZ2dHRyeUNoSjlzQldNNklzV3hERlI3TUpVWnFFclRQaWdURUhxNlE1ZjhjWGZiMTMxVjZ4N3dMOV9SR3FUMDd3THg5M0xQeWNSRU9fdVlqcG5DOVBab1Q2T2N6WmIzcVJNMEtiOFppMV85b1A4TFdZbktWRVdoWC1zVFU3T1k4WnVoM3RzcEFYZlhnQS1qVTBtcDlaeU1DOVBOTU5scE9JNjZvN29kcWlta0FwM1lIa2c1SGwwSkJqZGxrVmJtc1BDeW1rLXVuWi1XNW5NZU5V"
+      }
+     ]
+    },
+    {
+     "title": "Airbus Helicopters cumule les succès commerciaux avec des ventes de H135 et de H215",
+     "summary": "Airbus Helicopters a signé avec l'opérateur polynésien Tahiti Nui Helicopters une commande ferme pour quatre H135 destinés à remplacer des appareils sous contrat de leasing. En Europe centrale, la Slovaquie a retenu le H215 pour renouveler sa flotte d'hélicoptères de transport et remplacer ses anciens Mil Mi-17.",
+     "sources": [
+      {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEo0d3RKMTI4SHprTjJUWFk0YUVJdUZOUFEtNmRYVWJpLU9GY1ZHa3dMd01lalJLYl90MGhKS0F0dEFNSDlZaDBvSS1CYTg3Rzc5OFEzbVU4OU9Za09YWXh3T1hvYnR4VVpHX2UwaGNfTnpQZUpobUpGOXJIandNdEZSNXo4cHBWaEl6a0c0eTU4MkRwcjNLMWpyRUkzMU50dUhBLUVCVXByM2JQUG1CUDRST3pvd3kzaU1N"
+      },
+      {
+       "name": "Le Journal de l Aviation",
+       "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/helicopteres/tahiti-nui-helicopters-soffre-quatre-airbus-h135-pour-remplacer-sa-flotte-en-leasing-20261203.html"
+      },
+      {
+       "name": "Avionslegendaires.net",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3dIVTFSZzBSVFRYa0lMTDVaamlleWVzcGc4dGU2N2hubkFKdkVReTYwMmZzNWtsTUdBSjQ1cXplbTZUTDhOX21EV0kxeFZjM2VoUElKdUk0dW80QWZkbDI3b1doS3Z4eG1ZRWRRNFo2cWhxa1M2VlE5ZUxkM3NqbW5lam1wQjVNbDZscWhIQXBaaUxZRlVVZmJfZ21rLUgtWHVwYWtGUEJfMTZpb0xqaWY5N192eE1nQUItMUpQRlYtY1h2"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "critical",
+   "title": "CVE-2026-87887 : Contrôle d'accès défaillant sur les extensions Acronis Backup pour cPanel et WHM",
+   "body": "Une vulnérabilité critique d'autorisation permet à un tiers non authentifié d'interagir avec le module de sauvegarde pour Linux et d'exécuter des actions arbitraires. La faille est activement exploitée sur des serveurs exposés, motivant son intégration d'urgence au catalogue KEV de la CISA. Des correctifs ont été diffusés par l'éditeur.",
+   "refs": [
+    "CVE-2026-87887"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "CVE-2026-136858 : Détournement d'agents de build JetBrains TeamCity On-Premises",
+   "body": "Une faille critique observée en exploitation active permet à des attaquants distants de compromettre les instances TeamCity et de prendre le contrôle complet des agents d'exécution logiciels. Les organisations doivent mettre à niveau leurs installations sans délai pour éviter l'injection de code dans les chaînes de build logicielles.",
+   "refs": [
+    "CVE-2026-136858"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "CVE-2026-139281 : Contournement de règles de pare-feu Netfilter via des paquets IPv6 forgés",
+   "body": "Une vulnérabilité historique (score CVSS 9.8) affectant le sous-système de suivi de connexions de Netfilter dans le noyau Linux permet de faire traverser du trafic réseau arbitraire malgré des règles de filtrage avec état (stateful firewall). Les correctifs du noyau doivent être déployés prioritairement sur les passerelles et systèmes exposés.",
+   "refs": [
+    "CVE-2026-139281"
+   ]
+  }
+ ],
+ "feedErrors": [
+  "FlightGlobal"
+ ]
+}

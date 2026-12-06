@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-06",
+ "kind": "daily",
+ "generatedAt": "06/12 à 15:32 UTC",
+ "lede": "L'actualité est dominée par la révélation conjointe d'OpenAI et d'Anthropic quant à des faiblesses cryptographiques fondamentales découvertes par leurs modèles, alors que le FBI met en garde contre l'usage offensif d'IA autonomes ciblant des infrastructures critiques.",
+ "stats": {
+  "feeds": 37,
+  "items": 36,
+  "errors": 1
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "La Commission européenne prépare deux enquêtes ciblant le secteur de l'IA",
+     "summary": "L'exécutif européen affine son cadre réglementaire et prépare deux enquêtes distinctes visant les pratiques concurrentielles et le développement de l'intelligence artificielle.",
+     "sources": [
+      {
+       "name": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdzhTcmhCNkZ3YmVVUnllSzN4a3V3ZHRXakh0NFdNVU94TW4wUmFkN0gzUHNlOW15SU10OG9NUUoxdVpyektLeE1rUGFuekNDbnBJUE16MUVVeWt6bGxJS1VVUEJwdXFOLTBwUHBpaFNod0ZRMUM5VVEzUHY0SGRUUzUtbzU2RFdSUkIyZmNQVQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Mistral dévoile Vibe, son agent de programmation dédié aux larges bases de code",
+     "summary": "Mistral AI officialise Vibe, une solution conçue pour explorer, comprendre et éditer efficacement des bases de code volumineuses de manière autonome.",
+     "sources": [
+      {
+       "name": "Hacker News / Mistral",
+       "url": "https://mistral.ai/products/vibe/"
+      }
+     ]
+    },
+    {
+     "title": "HPE s'associe à AMD pour concurrencer Dell et Nvidia sur l'IA agentique",
+     "summary": "HPE assemble et commercialise les clusters Helios et Helion motorisés par des processeurs AMD. Ces solutions ciblent l'inférence et les charges agentiques pour proposer une alternative directe aux baies Dell sous composants Nvidia.",
+     "sources": [
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic entraîne ses modèles de pointe sous le seuil des 1e26 FLOPs",
+     "summary": "Les architectures frontières de la famille Claude ont été entraînées sous un palier de calcul inférieur à 1e26 FLOPs, confirmant que des performances avancées demeurent accessibles avec une dépense computationnelle contenue.",
+     "sources": [
+      {
+       "name": "TIKR.com",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOekhqVEhWLWtDenlfV0xad3FZUURnNjh5dFV2eUJBRkhzaEQ4Sl9hQ2xKZkpoa01Tai0xbEw5X09mRW1BTC1ZWWNMTlJjLXlMV1ljWWlfWDN5czJKVThOdHB3elNGQVFkYS1pb3llcXFlU0c4NkxyQXNCaGd5N3dBcXFXa3J3YURLd3JPQUVIYWZWSFdFaDVibGpPWlNYUk4zTUpQTS1tT3Nja1d4NEZCTFJ3RVoyZ0xhaHZ6Sk51SUlrUkQ4WWEwYmV5QkNabWNfZTdTcS1wbW5vYzA?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "OpenAI et Anthropic confirment des vulnérabilités dans la cryptographie d'Internet",
+     "summary": "Lors de tests réalisés sur des modèles non publiés, des chercheurs des deux entreprises ont découvert indépendamment des faiblesses mathématiques dans des algorithmes de chiffrement largement utilisés. Ces constats corroborent de récentes alertes émises par les autorités américaines.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      },
+      {
+       "name": "Anthropic / OpenAI Statement",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+       "name": "Presse-citron",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PeVpZXy1Cb05kX01WelNBMXhuSmJKQ1ZYb3hTSmEyTUNFeUpwOVZEMjJYUmtaZVZZVDhTcThweFQ0ajU0OXZPN0k5TmZuajZxYkZkWEhwaHJVYlB2YXIxOG52Z3U3NzZhTEE?oc=5"
+      },
+      {
+       "name": "Journal du Geek",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFRUczlvUnVmb3ZtQnE1dVpkSVlfQXdlRlhRbGw0UkN6OWdGRXY2ZTF1R3dxc1poeUV0SGFmRzc5ckFjSlNHTlZYU0kyVnNkdE42WFRHY2M3UGwxdU5ZdmNHZEU2b1A0eGVTUmtVOWhXVGpaN0tVSHdyVXJza0VWTVUtOVNWRGxCUVJxZkg0WlpoTjNfSEsxeGl3WVZORVZtOU9N?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Le FBI alerte sur des cyberattaques menées via des agents IA autonomes",
+     "summary": "Des acteurs malveillants exploitent des frameworks d'intelligence artificielle autonomes pour lancer des attaques contre des agences gouvernementales, les forces de l'ordre et des infrastructures critiques à l'échelle internationale.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      }
+     ]
+    },
+    {
+     "title": "Mixpanel victime d'un accès non autorisé via un composant tiers",
+     "summary": "La plateforme d'analytique Mixpanel a signalé un incident de sécurité après l'exploitation d'une vulnérabilité dans un logiciel tiers ayant permis d'accéder sans autorisation à ses systèmes.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+      }
+     ]
+    },
+    {
+     "title": "Monash IVF subit un vol de données cliniques et de fertilité",
+     "summary": "Le groupe australien de soins de santé Monash IVF a subi une intrusion sur son réseau, entraînant l'exfiltration de données sensibles relatives aux traitements de fertilité de ses patients.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/ "
+      }
+     ]
+    },
+    {
+     "title": "OpenSSH intègre le support post-quantique composite ML-DSA 87 et ECDSA p384",
+     "summary": "Une nouvelle modification dans le dépôt d'OpenSSH introduit le support d'algorithmes composites post-quantiques associant ML-DSA 87 et ECDSA p384 pour renforcer l'authentification face aux futures menaces de déchiffrement.",
+     "sources": [
+      {
+       "name": "GitHub / OpenSSH",
+       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Airbus débute les essais en vol de l'hélicoptère autonome U145 en Allemagne",
+     "summary": "Airbus a officiellement débuté la phase de tests en vol de son appareil autonome U145 en Allemagne, validant ses technologies de navigation et de pilotage automatisées sur voilure tournante.",
+     "sources": [
+      {
+       "name": "Génération NT",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmJvQzNvOHRCeHpvSS1udm1NamFOQWhWUmpVMmllcl91dFlrRk1zLURxTlBCR1VGQjYybTdldlNlQ3REUGwyVkdHREJ1VjZ2LVMtREJYV01heUpRT0RHUEg1b2p1SEF5aTdQckFTb1dfN24tUWhJRXpSUXVTcFZjdFg0aElKTEFBZVpaUHc2ZmFQMkJwcnJNbDl2QTB4ejAyRVVj0gGoAUFVX3lxTE1ISmN4T0VOR0g1MjhtMkpYeTRNVy1zSHR5Vms3cFZiVW5aclpvMzBpbEhwdWtsYWtlMjhFSUpuYWs4SXFVb0VWLW82M2k2QURDMnFFZWhQZThmeVZMYk9GYkNvVDdNOGRYbEZNMERoU0tkNWFUbkRhUnhvU0x3Y0NCNXU4NVpGdklDV2Q5Q0NoZy13ei1rNlJxOEljbFVacUJEMlFBZ3ZMXw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "La Slovaquie sélectionne l'Airbus H215 pour remplacer ses hélicoptères Mil Mi-17",
+     "summary": "Airbus Helicopters remporte un contrat en Slovaquie avec le H215, qui écarte définitivement les anciens hélicoptères de transport militaire Mil Mi-17 de conception soviétique.",
+     "sources": [
+      {
+       "name": "Avionslegendaires.net",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb3dIVTFSZzBSVFRYa0lMTDVaamlleWVzcGc4dGU2N2hubkFKdkVReTYwMmZzNWtsTUdBSjQ1cXplbTZUTDhOX21EV0kxeFZjM2VoUElKdUk0dW80QWZkbDI3b1doS3Z4eG1ZRWRRNFo2cWhxa1M2VlE5ZUxkM3NqbW5lam1wQjVNbDZscWhIQXBaaUxZRlVVZmJfZ21rLUgtWHVwYWtGUEJfMTZpb0xqaWY5N192eE1nQUItMUpQRlYtY1h2?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Transavia remplace le Boeing 737 par l'Airbus A320neo sur Toulouse-Orly",
+     "summary": "La compagnie aérienne Transavia opère désormais la liaison reliant Toulouse à Paris-Orly en Airbus A320neo, marquant le retrait du Boeing 737 sur cet itinéraire.",
+     "sources": [
+      {
+       "name": "La Dépêche",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX19yNXE4WUZ4dmQzOHRfYWNPZ3piUVExaGtVV1k2N1g2a0diSGlmSWxjd0UxRXBhTmpBSjZad0JlNEwxN25tYWZiaHR5QXEtak9ndW5HQURUbkZkdThsOVQycnhteUhJeEg5U05sQ2poWkxRT2NOZW1XMklFbVVoTVVaUFZld2UtVGJHcS00OVd6QTMxaUNJT2VLcW5Icmo4RGFZQ00tamdIb3RnN0owSmNSRHNuVU00b01VUXMxakZMTUlYaTFzZ3c4SjRmWWRWWWNha3FTZmppLUR0QkE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "La faillite de l'opérateur Eliance paralyse les secours héliportés en Espagne",
+     "summary": "L'opérateur espagnol Eliance Helicopter Global Services a perdu sa licence d'exploitation suite à sa faillite, clouant au sol une partie essentielle des hélicoptères de services d'urgence du pays.",
+     "sources": [
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/eliances-bankruptcy-grounds-emergency-services-helicopter-fleets-across-spain"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [],
+ "feedErrors": [
+  "FlightGlobal"
+ ]
+}
