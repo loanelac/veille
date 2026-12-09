@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-09",
+ "kind": "daily",
+ "generatedAt": "09/12 à 20:29 UTC",
+ "lede": "L'actualité est marquée par la découverte de la faille critique NemesIIS affectant massivement les serveurs web Microsoft IIS et déjà ciblée par des attaques, tandis qu'en aéronautique Airbus réalise une percée historique en arrachant à Boeing la flotte de flydubai avec une commande de 150 A321neo.",
+ "stats": {
+  "feeds": 37,
+  "items": 161,
+  "errors": 1
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "Anthropic interdit l'usage de Claude pour casser les algorithmes cryptographiques",
+     "summary": "Anthropic a mis à jour sa politique d'utilisation et déployé des garde-fous pour empêcher ses modèles de concevoir de nouvelles attaques contre le chiffrement, notamment face aux craintes pesant sur la cryptographie sur les courbes elliptiques (ECC). Bruce Schneier souligne que ces capacités d'analyse automatisée bousculent l'équilibre entre attaque et défense mathématique.",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+      },
+      {
+       "name": "Schneier on Security",
+       "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"
+      },
+      {
+       "name": "01net",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXpiM2NQc29BYVAtUFpoQlE2ZE0xNm9JLUJIYUl6cFVmbUE2bXRSaFZmSjhQYWs5UTdmNXdTelUtak1nQ1hINzE5SlRQX2ZZMmZrdnFaR1Q5VE01TU1ydEU1dnY5LXFzLVU4RUpBUlVCTWxKdVFnZkRyeFo3LWtrdFNwU3BMbUR2bWdKbGM2Vk5zMVhlY2dadUx3ZEp0cjJtc19rcThQdU5oM184RElB?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Un modèle IA chinois en poids ouverts rivalise avec Mythos d'Anthropic en cyberoffensive",
+     "summary": "Selon les tests conduits par l'organisme britannique de sécurité de l'IA (UK AISI), un modèle d'IA chinois en poids ouverts téléchargeable a démontré des capacités d'intrusion sur des réseaux d'entreprises simulés équivalentes à celles du système propriétaire hautement restreint Mythos développé par Anthropic.",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/china-anthropic-mythos-kimi"
+      }
+     ]
+    },
+    {
+     "title": "La sécurité des agents IA fragilisée par les attaques Dolos et les serveurs MCP non protégés",
+     "summary": "Les chercheurs mettent en garde contre l'attaque Dolos, qui dissimule des instructions de prompt injection par stéganographie dans des images pour détourner les agents IA. En parallèle, plus d'une centaine de vulnérabilités ont été identifiées dans des serveurs Model Context Protocol (MCP) mal sécurisés exposant les réseaux d'entreprises.",
+     "sources": [
+      {
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
+      },
+      {
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
+      }
+     ]
+    },
+    {
+     "title": "Air France et Renault dressent un bilan d'étape sur la rentabilité opérationnelle de l'IA",
+     "summary": "Air France annonce que la moitié de sa centaine de cas d'usage de l'IA génère dix euros pour chaque euro investi, sous condition d'un pilotage strict des coûts d'inférence. Renault déploie l'IA dans ses usines et véhicules mais prévient que la modélisation financière impose de multiplier artificiellement par dix le coût facial des jetons pour anticiper les dérives de scalabilité.",
+     "sources": [
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/dessin/IA-chez-Air-France-dix-euros-par-euro-investi"
+      },
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366655812/Pour-evaluer-les-ROI-de-lIA-Renault-multiplie-le-cout-du-token-par-10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "NemesIIS : exploitation active d'une faille critique d'exécution de code à distance sur IIS et ASP.NET",
+     "summary": "Identifiée sous la référence CVE-2026-142748 (CVSS 9.8), la faille NemesIIS permet à un attaquant distant non authentifié d'exécuter du code arbitraire via une simple requête HTTP non sollicitée sur les serveurs Windows IIS exécutant du code ASP.NET classique. Le CERT-FR alerte sur des tentatives d'exploitation massives observées quelques heures seulement après la publication du correctif.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      },
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse"
+      }
+     ]
+    },
+    {
+     "title": "Microsoft clôture l'année avec un Patch Tuesday historique de 1 329 vulnérabilités",
+     "summary": "Redmond a publié un volume record de correctifs mensuels couvrant 1 329 failles dans l'ensemble de son écosystème, dont Windows, Azure et Office. En complément de NemesIIS, des chercheurs ont dévoilé la faille IIS2Bleed (CVE-2026-145705) dans HTTP.sys qui autorise la lecture de la mémoire serveur et le vol de clés ASP.NET.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+      },
+      {
+       "name": "Krebs on Security",
+       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+      }
+     ]
+    },
+    {
+     "title": "Ivanti, SAP et WatchGuard corrigent des vulnérabilités de sévérité maximale",
+     "summary": "Ivanti a publié un correctif urgent pour une faille RCE sans authentification touchant ses plateformes ITSM (CVSS 10.0). SAP a quant à lui colmaté 24 vulnérabilités dont deux de sévérité maximale impactant Commerce Cloud et Kyma API Gateway.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+      },
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/"
+      }
+     ]
+    },
+    {
+     "title": "Le groupe cyberespion Caspian Raven cible le secteur aéronautique et énergétique en Eurasie",
+     "summary": "Check Point Research a documenté une campagne d'espionnage attribuée à Caspian Raven liée à la Russie, ayant compromis 36 entités gouvernementales, militaires, énergétiques et de l'aviation civile dans le Caucase et en Asie centrale.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "flydubai rompt son exclusivité avec Boeing et commande 150 Airbus A321neo",
+     "summary": "Dans le cadre d'un contrat évalué à 24 milliards de dollars, la compagnie émiratie flydubai, historiquement opératrice intégrale de Boeing 737, a signé une commande ferme de 150 Airbus A321neo. Cette transaction historique permet à l'avionneur européen de briser l'un des bastions majeurs de son rival américain.",
+     "sources": [
+      {
+       "name": "BFM",
+       "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPbnFCWHFxNlI3SXIxcHRtNms1bTVTYnlxeUFZR18ydDFlVEQ5WS1OZ245bV9WWXRCRnQ4OUE2TXR6ek5pb2JSSWk5ZHlNNl9fZ1ZPbEdIX3d0ZG55OUZNNWQzMFNwMkN2MGpOenY3SVV1d2N4eHBRRlBfTlhKSXN3UGtQQ0c3ZVo4UENZOWJONGtfMThPTmtlOW96bzF2RFZmaVNwVl8tZDVET3R4dDBPSlFmQUJMekZOR1FKcmJneTl5MFBYQVhLVWZwUlJqSjFWV053aEN4YmIwa1kyRXBZWEFsdVVmb1dodEVNQ19INEVDTGM3NndXRHdrdklsbEZzVzFPWGJ4QjJNaEp0N1FYODRRM2NfYS1pMGFYY20ycUxYc2lhYVlzY1BJVlRwcnBZY1NCcTNQQ3cyODZJVy0xVXBFbGh3bGgyZUVnSXRyVXNjeWNSSXNNUmNaNkhQUk0?oc=5"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTDF4bzg1X1E3R3VzenZXaG1NcDR1eVdlVFVfYU9VQkE1cjZscjZ5dlJBdkpoS1NuY0Z4ZDZwM0c5WHhobVYxdnlsTmRFNFFLLUVRQnlYVjhTXzl5cFRJQUNfM3FtN0prOW5LZlg5MXFHOHkxaVRJS0d4OXRzWk1TOUZ1NnN4cUlPTlUxSVFROW5xNVN6NkQ2WTlHNE03X256WUphWXltdUg5OC1MUi1OV3hJc3VtY0w3WG96bXlaUmt6d0VQQnBObW9NMjZQd21NV2FOM0QxQUx5aDBQVXlB?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Airbus livre son premier A350-1000 à Air India sur fond de fortes projections en Inde",
+     "summary": "Airbus a remis à Air India le premier exemplaire d'une commande de 25 A350-1000 gros-porteurs. Dans le même temps, les prévisions de marché publiées par le constructeur estiment que l'Inde aura besoin de 3 480 nouveaux appareils et de 160 000 professionnels de l'aviation d'ici vingt ans.",
+     "sources": [
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft"
+      },
+      {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdlZIc3BUZkZYeWYzUC1STXdLdWN0UUdLVkl6UWltSWJuTFBvcFNzeE5PazZKV2NQODBvZ2VreGV0bHltODQ4Z3RSenNNeWJQYVotOFNqZFJjVnNyTWllX3pBODQ3UFYyb2dpQmVSMEV6NkJGcHhWNkI5emNWQWNEdzZiTDhTdmg2aEZqUEFtQXp2dFFlcGhJc2dmbUpkUjVDTVM2dFo4Vm1fTDU4S2hEbkRjOU1RXzhHV1NsR2h4bzZvdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Vérifications de sécurité sur les interrupteurs moteurs et immobilisation persistante d'A320neo",
+     "summary": "Une enquête révèle que des interrupteurs d'arrêt moteur potentiellement défectueux nécessitent une surveillance sur des milliers d'appareils Airbus en service. Parallèlement, plus de 500 monocouloirs de la famille A320neo demeurent cloués au sol à l'échelle mondiale en raison des difficultés persistantes de maintenance sur les moteurs Pratt & Whitney.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWW02S1diMnZjekxucWlLTzRrS0ZKNlplTWs5ajNQTjFDQmJsUmtiLVJ2dUpabzE3bmsxa3I2ZGRabE5pWVFYQmFlYUtLTmF3WGJQbU4xbHlhMFBublNpVDQ2cldWT2NjejJCRGJFTE5ERTJtcXc2WU41QmJJcGxzRmVhVkRpajI1T3F0TVlEdE9qOG43d0ZfcjRqckNGc0JTMGgyVnFmSlhQajZ2OTVwX1lveTgzVmJDaENXZF9xcDZRZzg?oc=5"
+      },
+      {
+       "name": "La Tribune",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTE1hbHdSNVNGeGFNdEZSUGlBZjVMTWtmZnBvNjkxenZKR2NJMGJ4blpncU91SVE3bkEyQzNYeTNWakJOSGFUdkRhZldQV3JCWXIyZjE4ajJLYUtYSUs4TkJhalIzcHRWUTJQMWs1Z284c09kcjg3YWUwYmV6Z1pnaktMZkdVbU15SlVtUGRkcWtkWG54WjQzOGpfLTY2ZzV0XzQyNzB0ekVIRklGUlNlcGdGT0txajZQNk9qMlBMYWdBRER0MkhlZ19KbWFDMjFDZjRkV2FaNmVtMGRqZ1dwZVRDeXg4MGtWckZuSFBFdUpwSlFH?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Airbus renforce ses partenariats industriels et de connectivité en Chine",
+     "summary": "Lors du salon de Zhuhai, Airbus a décroché trois nouveaux contrats d'équipement pour sa solution de connectivité satellite haut débit HBCplus auprès de compagnies chinoises, tout en engageant la construction d'un nouveau complexe industriel de 17 000 m2.",
+     "sources": [
+      {
+       "name": "Le Journal de l'Aviation",
+       "url": "https://www.journal-aviation.com/actualites-transport-aerien/connectivite-et-ife/airbus-enregistre-trois-nouveaux-contrats-pour-son-systeme-de-connectivite-hbcplus-en-chine-20261209.html"
+      },
+      {
+       "name": "L'Opinion Indépendante",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFZlbFB1NlUxRkp4NjJVbzc3akRCaTRTU00zUlVNT0I0RG1yMFdUM0daTm94UVA4eE9SdFlZZ1pHTHFDT2hYQTFqNkw2SEVySkI1dXhCb1M1SEw1RWVydmg4QVFLQkJoT2FtMjVnZi1JUEotY05JbGo3b1hpNTJ5SEloZWNiVnc4NXJHYXVpbkYwZ9IBlwFBVV95cUxObEdVd20yUjUzMFU0c2g1M2FyMEN0bVk0SThCV3I5RTB3V2pfQXpyWHNqNkVoYzNwVmJ2cW1rRkZFMV9CdXRqczl0VURtLXdtblhCUzdZXzNrMldIRFpZR0Y0cTVxckpnY3ZIQ3otSXBBQUEwUjNfRGU2QlV2R0NrYU0xNFFQb09TbUNXRHRGZ0RTTDFCcDE4?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "critical",
+   "title": "Exploitation active de NemesIIS (CVE-2026-142748) sur IIS / ASP.NET",
+   "body": "Vulnérabilité critique pré-authentification affectant les serveurs Microsoft IIS exécutant ASP.NET (.NET Framework). Exploitable par une unique requête HTTP spécialement forgée pour obtenir une exécution de code à distance avec les privilèges du processus serveur. Des scans et exploitations actives sont constatés par le CERT-FR et les éditeurs de sécurité. Appliquer immédiatement les correctifs du Patch Tuesday de décembre 2026.",
+   "refs": [
+    "CVE-2026-142748",
+    "CERTFR-2026-ALE-020"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "Exécution de code à distance pré-authentification sur Ivanti ITSM",
+   "body": "Une faille de sévérité maximale (CVSS 10.0) a été corrigée dans les solutions Ivanti IT Service Management (ITSM). Elle permet à un attaquant distant non authentifié d'exécuter du code arbitraire sur l'hôte sous-jacent. Le déploiement sans délai des correctifs fournis par l'éditeur est requis.",
+   "refs": [
+    "CERTFR-2026-AVI-1704"
+   ]
+  }
+ ],
+ "feedErrors": [
+  "FlightGlobal"
+ ]
+}

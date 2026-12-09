@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-06T15:35:39.414514+00:00",
+ "updated": "2026-12-09T20:29:31.261592+00:00",
  "editions": [
+  {
+   "id": "2026-12-09-daily",
+   "date": "2026-12-09",
+   "kind": "daily",
+   "lede": "L'actualité est marquée par la découverte de la faille critique NemesIIS affectant massivement les serveurs web Microsoft IIS et déjà ciblée par des attaques, t"
+  },
   {
    "id": "2026-12-06-weekly",
    "date": "2026-12-06",
