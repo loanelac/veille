@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-09T20:29:31.261592+00:00",
+ "updated": "2026-12-10T22:19:43.639446+00:00",
  "editions": [
+  {
+   "id": "2026-12-10-daily",
+   "date": "2026-12-10",
+   "kind": "daily",
+   "lede": "L'actualité est marquée par une vague d'exploitations massives ciblant les infrastructures Microsoft IIS (NemesIIS) et les passerelles réseau, tandis qu'Airbus "
+  },
   {
    "id": "2026-12-09-daily",
    "date": "2026-12-09",

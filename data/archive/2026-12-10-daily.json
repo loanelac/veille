@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-10",
+ "kind": "daily",
+ "generatedAt": "10/12 à 22:19 UTC",
+ "lede": "L'actualité est marquée par une vague d'exploitations massives ciblant les infrastructures Microsoft IIS (NemesIIS) et les passerelles réseau, tandis qu'Airbus doit composer avec des alertes de sécurité sur les interrupteurs coupe-feu de milliers d'appareils et de fortes tensions industrielles de fin d'année.",
+ "stats": {
+  "feeds": 37,
+  "items": 176,
+  "errors": 2
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "Anthropic déploie Claude Duet et restreint son modèle face aux risques de cryptanalyse",
+     "summary": "Anthropic a étendu la disponibilité de Claude Duet à plus de 150 pays et lancé la galerie de partage collaboratif Explore. En parallèle, l'éditeur a introduit des restrictions strictes pour empêcher son modèle de développer des attaques visant à compromettre les chiffrements web existants.",
+     "sources": [
+      {
+       "name": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3ZHa08yMHp5SlhhYWpVeUlpRUg4Qkg5OWZVcXVFQlVyVk1OaGlOQ050ODVWMkExNlhtakRKanhaZEJzUlFrR2R5X3M2Z1htMGZyUzBEM3hVTlRXRmlsRDcyYm9naTZtWldYSFdIaDREZHIxWUw3T0pwak9uNHNBRkJycDVDREE?oc=5"
+      },
+      {
+       "name": "Numerama",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOTB1TW1TU3ppUDEyVzByVjFrcElGd0FYcXotSVdKVFhUOFlaQVNuWUJwS2ZTVGhTY0h4b2dCeHMtN1dLci02SEUtck1wbmlPRy1pNjkzNmdra05WcC1FLWRscGx3MW53eEE3bEVMQUloU2I5WTAxWkNQWVNfYkpaN2JOQjNjcDV2NE5EWjFFeGpaVHJCbk95S29keEM0T2RTMzdGTTFHZXN5OE1iSVhyaTVVNXFSdkd5THN0aHNDdUpWZUJEMWtMNWkxNDMwWklxR2FPOG9yNA?oc=5"
+      },
+      {
+       "name": "Le Café du Geek",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYU8yMEJlWG9SSUxZQWZ6Q1lfa201di1kSGRQbm0xd0o4Q3FyYnFJOTBybEo2SjM0aTBRYTVZR2J3YjJLSlZQdEhLNDB5TTZMLW5pR3NtM2NvOG9uUXFsallvU09fUG95ajdrdlNOVDIybGt1bnFjYm5JY1BNWU43WVp5RGk5QzZtbFozTEdDcEhfazJXamNiSlZsd21lbE1vZXNEY2R6Vzc3QUpOSll1ZHFR?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "DeepSeek envisagerait une entrée en Bourse de 250 milliards de dollars à Shanghai",
+     "summary": "Selon plusieurs sources de marché, l'entreprise chinoise DeepSeek préparerait une introduction en Bourse sur la place de Shanghai sur la base d'une valorisation de 250 milliards de dollars. La manœuvre accentue la pression déflationniste sur le secteur, portée par des coûts de traitement jusqu'à 40 fois inférieurs à ceux des acteurs occidentaux.",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+      },
+      {
+       "name": "BFM",
+       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPSFFnSlYtWmRfQkZucFVDc21INlhRbVNjaFlOa3BxVXlWMEZHQmhlaS0wM2tPY0phblV3ZGY4VE5Vc1NWS29BSzNFejQyMzlySlRXSjVfQnJEQWcwRHhaWVV4VmNQZFRhNU9ra25pUklyVXVUeUt2MlZzaGV0N0lNVFNjLVVjdDFzcFgyLXRWTDRzZS1oeWVQeHBiY2pxWm5YV2N0X0tzRFJDWEZCbjloTDJNM0VBekZIWXExOHpmb3A3UHRjeGVaWGk5VlpNek43dkJWREk2ZUZDa3l3b2FJUlp3dFVkX3cwWVRQcVdMMEQzUFRnWnBMTDNNUHQybXotaXN0SnpUWWExcHhmbVc3cDZlMkNZcnhON1RERjg2czR5WWFhS09hVjQyci0tMXIyYmduSk5XdDg3dnJrS2gwT1FyV2xlU282RTBWSDRR?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Détournement d'agents de codage et injections de prompts à grande échelle",
+     "summary": "Microsoft a alerté sur une campagne exploitant de faux CAPTCHAs (ClickFix) pour inciter des utilisateurs à manipuler l'agent OpenCode et déployer des extensions malveillantes. Parallèlement, des chercheurs ont mis en évidence la diffusion d'une injection de prompt silencieuse impactant potentiellement toutes les instances GitLab.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      }
+     ]
+    },
+    {
+     "title": "Google et DeepMind avancent sur les modèles spécialisés en transcription et biologie",
+     "summary": "Google a lancé Gemini Transcribe 1 pour la reconnaissance vocale et a complété sa suite scientifique avec AlphaFold Kinome, un modèle dédié à la cartographie des interactions de signalisation cellulaire.",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      {
+       "name": "DeepMind",
+       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "Exploitation massive de la faille critique NemesIIS dans ASP.NET et IIS",
+     "summary": "Identifiée sous la référence CVE-2026-142748, cette vulnérabilité d'injection de code sans authentification sur ASP.NET (.NET Framework) hébergé sur Microsoft IIS fait l'objet d'attaques massives touchant des milliers de serveurs quelques heures après sa divulgation. Microsoft a émis une mise à jour d'urgence hors cycle tandis que la CISA exige un correctif immédiat.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+      },
+      {
+       "name": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+      },
+      {
+       "name": "Ars Technica",
+       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+      }
+     ]
+    },
+    {
+     "title": "Zéro-day exploité sur les passerelles Cisco Secure Email Gateway",
+     "summary": "Cisco et le CERT-FR ont lancé une alerte urgente suite à l'exploitation active de la vulnérabilité CVE-2026-131530 affectant AsyncOS. Elle permet à des attaquants distants non authentifiés d'exécuter du code arbitraire avec les privilèges root sur les passerelles de messagerie.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+      }
+     ]
+    },
+    {
+     "title": "Failles critiques activement exploitées chez Fortinet et Palo Alto Networks",
+     "summary": "Fortinet a confirmé l'exploitation de la CVE-2026-147577 (score CVSS 9.6), un contournement d'authentification sur FortiManager et FortiAnalyzer. De son côté, la CISA a intégré au catalogue KEV la CVE-2026-0342 relative à un défaut de vérification de signature SAML sur PAN-OS de Palo Alto Networks.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+      },
+      {
+       "name": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      }
+     ]
+    },
+    {
+     "title": "Le malware industriel TurnTag cible les automates du secteur de l'eau",
+     "summary": "Un nouveau malware pour systèmes de contrôle industriel (ICS), baptisé TurnTag, a été repéré lors d'attaques contre des distributeurs d'eau aux États-Unis. Il modifie les paramètres de fonctionnement des contrôleurs Rockwell Automation CompactLogix et ControlLogix.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+      }
+     ]
+    },
+    {
+     "title": "Compromissions majeures chez HashiCorp, Nestlé et au sein de l'aéroport de Singapour",
+     "summary": "HashiCorp a suspendu ses services cloud HCP Terraform après une intrusion non autorisée, tandis que Nestlé confirme un vol de données partenaires et clients. Parallèlement, une cyberattaque visant le gestionnaire de l'aéroport Changi a exposé les données de passeport de 1,7 million de passagers.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack"
+      },
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/changi-airport-cyber-attack-passport-details-passengers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Plus de 13 000 avions Airbus sous surveillance pour un risque d'arrêt moteur en vol",
+     "summary": "L'organisme néo-zélandais d'enquête sur les accidents (TAIC) a recommandé à Airbus et à l'AESA de vérifier de toute urgence l'interrupteur coupe-feu moteur équipant plus de 13 000 appareils, dont la flotte A320. L'alerte fait suite à l'extinction accidentelle d'un réacteur d'un appareil Air New Zealand il y a deux ans.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BFM",
+       "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNQVdpS1l1Y1NDbmlxN2Ixbkp1VmgxTGt6TkJQUUNSTVMwZVlTVmRRM2t1S1JqWDZxNDRkRU12Sy1ZOE1WTER1aWMwREE0NXNnNnhZNHlLR0VMbWJtMFdmYmZ0Q0NsVXhzcUgxR1NTMDlaT2dFRjRoWWtLV2hreEZlaGRwbWJCdlZSSVQxMXVEQk9tNnFKelgxR085eGJBX3RVWURzaGRGV3BSb3dKbi1BMWNPcm16QzBMOWRlUm5fQjJfWUx5aXFWVzZWb01wRWxYR0psX01fOEl0QlphT2RuNlk4Rkp3Z1lBZ2FiQTd4d0JIX3lyTldsOGd3Y3NYM09fTEdDcVpjWHgzMU9rdFRQcXN6VHF4Vk9tYjVCbkkyaVBFNjVib1NGbTlULVViZUFGY1dvYy1DQ3BOWTVvZF9LSzhaNFQ5WVpXZkdfeklsSWhBV2ZBQjZOSElISG15STJTVm1scXIwT0FEVXB2T0NoMXRzY18zMHZ4TW9iQnBxLVhiSU5tekhneQ?oc=5"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdURFX2ZDWkFBT2c0ejNRTmtzX3pYMGY1TlJOakoxNk9uazZmUlhsRENPQVlBbk9lWVJERWhlTGF2WXFkX2YxZHJqZE1RVDNfX1lWaTRTNVFNbWJFaU1PQTlqcmxTVGJyRXJ3b2VhaEZhNXJMOHhFZW81WnlvUGt2YWxpT2FOQ0NGRFhyeE5pNFpwR3RhalNCN1Juc1U1V3Myek1hS3VsYzN4VEV6aDZyQ0M4MnE4NnJUQl9tTC1MNG1aQ1BtRHZMaDRtbmdLbllVYUgtRlVVSDlpQmRDejlsQkh0RkFVcFBkSi1zU1NWMy1JeDhMcHJLdUhjaUNfZDFYMGVHTQ?oc=5"
+      },
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/switch-on-13000-airbus-jets-could-cause-accidental-engine-shutdown-says-taic"
+      }
+     ]
+    },
+    {
+     "title": "Course aux livraisons de fin d'année sur fond de pénurie de sous-traitants",
+     "summary": "Airbus intensifie ses cadences industrielles pour sécuriser ses objectifs de livraisons annuels. La montée en puissance reste toutefois bridée par les sous-traitants de la filière, confrontés à une pénurie critique de main-d'œuvre qualifiée.",
+     "sources": [
+      {
+       "name": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkpmZExoaHhYMHRfZzlXQTJNVjhQdVcyLUJyZV9XWDJPWDZ2RDhRdEw2SzREMGFkOGxRRGpJUWV6ckNxeVpjZEFWU2NGNG9vQmxVSWNNU3ZYWm13RWh4amlQWlotMXprM1gyOE80YXVaTE9oVnRad3J6T3pTZkhxODFMV0hodHRvZmtoS1dPTHNOcEhJSzdPelB5akhpanFfVlJmQ013T1BobWs4Nmk3LXY5aERpdHN3bl9vaDV1dkw4ZHFfZHlNeDZucjhWSndCRmxFbFgzOWRublF0TUx4YjBn?oc=5"
+      },
+      {
+       "name": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSlVYRDVIYWJFcVA4S3ZDT1VIUW9jdWhWNzREMUZ2a3IwSXRkMGJZNUFnVnJmZ0tZLUFTMGhqajVkeGxKRVYyN0FDSTFDc0txUktBTnNOVlFEX3g2d2VBMllfR2RCZ0Zkc3NRbGV3ZDBWZXpRY3pCalNOR01iWms1TVkxOFNZenFaQjFyOXNIcnJhUHdvSk5MOW1zaWJ6QmNkMV9LaXllZnpYUE0wbFdyblFXQTc2MmRVY0xpcTdLSnZYRjBRbkRWdUFzVFZveWVYSUF4TURRYk9EQVExdlBUS0JVNnI2ZTEtN283eU5KNmpnRU9lRVhpdm5GQUJta2Vqb2VhVmJFRlZLVEt6UFJTUUZ5dWtCODZL?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Air India reçoit son premier A350-1000 tandis qu'airBaltic réduit sa flotte d'A220",
+     "summary": "Air India a réceptionné son premier A350-1000 propulsé par les moteurs Trent XWB-97 de Rolls-Royce. À l'inverse, dans le cadre de sa restructuration sous Chapitre 11, la compagnie airBaltic a été autorisée par la justice américaine à rompre les contrats de location de cinq A220.",
+     "sources": [
+      {
+       "name": "Le Journal de l'Aviation",
+       "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/air-india-recoit-son-1er-airbus-a350-1000-20261210.html"
+      },
+      {
+       "name": "Le Journal de l'Aviation",
+       "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/airbaltic-autorisee-a-denoncer-les-contrats-de-location-de-cinq-airbus-a220-20261210.html"
+      }
+     ]
+    },
+    {
+     "title": "L'AESA autorise le revêtement sharkskin sur les Airbus A330",
+     "summary": "L'Agence européenne de la sécurité aérienne a validé la pose de la pellicule aérodynamique développée par Lufthansa Technik, calquée sur la peau de requin, permettant de réduire la traînée et la consommation de carburant de l'A330.",
+     "sources": [
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/easa-approves-aeroshark-film-airbus-a330"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "CRITIQUE",
+   "title": "Exploitation massive de NemesIIS (ASP.NET / IIS)",
+   "body": "La vulnérabilité CVE-2026-142748 permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur les serveurs exécutant ASP.NET sur Microsoft IIS. Plusieurs milliers d'hôtes sont déjà scannés et compromis ; l'application du correctif hors cycle de Microsoft et de la directive CISA est prioritaire absolue.",
+   "refs": [
+    "CVE-2026-142748",
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+   ]
+  },
+  {
+   "level": "CRITIQUE",
+   "title": "Zéro-day Cisco Secure Email Gateway sous exploitation active",
+   "body": "La faille CVE-2026-131530 affectant le système d'exploitation AsyncOS des boîtiers Secure Email Gateway permet d'obtenir un accès root à distance sans authentification. Le CERT-FR a émis une alerte formelle appelant au déploiement sans délai des mises à jour fournies par Cisco.",
+   "refs": [
+    "CVE-2026-131530",
+    "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+    "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+   ]
+  },
+  {
+   "level": "CRITIQUE",
+   "title": "Contournement d'authentification sur Fortinet FortiManager",
+   "body": "La vulnérabilité CVE-2026-147577 (CVSS 9.6) permet l'exécution de commandes non authentifiées à distance sur FortiManager et FortiAnalyzer. Fortinet signale une exploitation active dans la nature et préconise l'application immédiate des correctifs officiels.",
+   "refs": [
+    "CVE-2026-147577",
+    "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+   ]
+  }
+ ],
+ "feedErrors": [
+  "Google DeepMind Blog",
+  "FlightGlobal"
+ ]
+}
