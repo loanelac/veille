@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-10T22:19:43.639446+00:00",
+ "updated": "2026-12-11T23:13:13.463138+00:00",
  "editions": [
+  {
+   "id": "2026-12-11-daily",
+   "date": "2026-12-11",
+   "kind": "daily",
+   "lede": "L'actualité est marquée par une crise aiguë autour de serveurs Microsoft IIS ciblés par des vulnérabilités critiques exploitées dans la nature, tandis qu'OpenAI"
+  },
   {
    "id": "2026-12-10-daily",
    "date": "2026-12-10",
