@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-11T23:13:13.463138+00:00",
+ "updated": "2026-12-12T21:57:12.439662+00:00",
  "editions": [
+  {
+   "id": "2026-12-12-daily",
+   "date": "2026-12-12",
+   "kind": "daily",
+   "lede": "Anthropic déploie son agent proactif Claude Duet à grande échelle tout en reportant son modèle de nouvelle génération faute d'outils d'évaluation fiables, tandi"
+  },
   {
    "id": "2026-12-11-daily",
    "date": "2026-12-11",

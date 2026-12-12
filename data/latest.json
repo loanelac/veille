@@ -1,141 +1,127 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "kind": "daily",
- "generatedAt": "11/12 à 23:13 UTC",
- "lede": "L'actualité est marquée par une crise aiguë autour de serveurs Microsoft IIS ciblés par des vulnérabilités critiques exploitées dans la nature, tandis qu'OpenAI officialise GPT-6.3 Astra et qu'Airbus fait décoller pour la première fois son hélicoptère de combat modernisé Tigre Mk III.",
+ "generatedAt": "12/12 à 21:57 UTC",
+ "lede": "Anthropic déploie son agent proactif Claude Duet à grande échelle tout en reportant son modèle de nouvelle génération faute d'outils d'évaluation fiables, tandis qu'Airbus fait voler son hélicoptère Tigre modernisé dans un contexte de tensions industrielles persistantes.",
  "stats": {
   "feeds": 37,
-  "items": 165,
-  "errors": 1
+  "items": 34,
+  "errors": 3
  },
  "sections": [
   {
-   "key": "cyber",
-   "label": "Cybersécurité",
+   "key": "ia",
+   "label": "Intelligence artificielle",
    "items": [
     {
-     "title": "Microsoft déploie un correctif d'urgence pour une vulnérabilité RCE activement exploitée sur IIS",
-     "summary": "Microsoft et le CERT-FR alertent sur l'exploitation active de la vulnérabilité CVE-2026-105519 permettant l'exécution de code à distance sur les serveurs IIS. Cette alerte survient dans un contexte de vague massive d'attaques ciblant l'infrastructure web Microsoft, marquée par les campagnes NemesIIS et IIS2Bleed touchant plusieurs milliers de serveurs.",
-     "severity": "critical",
+     "title": "Anthropic déploie massivement l'agent Claude Duet et prépare son arrivée en entreprise",
+     "summary": "Anthropic a officiellement lancé son agent autonome proactif Claude Duet dans plus de 150 pays, avec une intégration prévue sur Apple CarPlay et une ouverture générale aux abonnements Team le 17 décembre.",
      "sources": [
       {
-       "name": "CERT-FR",
-       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/"
+       "name": "Frandroid",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNLW9KSFV3N3M1X0dTYlo0N0FjS0ZFRFdkaTkwLW5XcmRzZjh0Y2hWWGZwTGw3cG5QeGZUajVCT0lucGM0QVJ5MktSSkU5U09sbHhHTGp4WjRBcWhwVlV2OU4yQ3RGejJkWm9IZkcyZ3JvSFNDelFpYU9CUlhqd292dkpuMjlTQ3FtaGo2TGg5VHBDZFp4TTNHa0R2dzBqUVljMlA4M0xFOWw5UWRIamF3SHpCbmEyNmE2cmJnbXBRWlp6VVBSdnpuTVBqd3BVVjBGME9VYWJBeXpPZnVBUFF2dlhlRVp4Tm9qNV9xOUJ1dG1DeGxra2c?oc=5"
       },
       {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+       "name": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmhqRjhMckZ4ZmF0aVJNM0VMNkdrUDRVbmo3Q3dZVk9SUFVGVjBZOHBPbVpDY3BYMGs2NHRHSzZqMnZ1YUZ1ZFgwZWR0VERXWE5kcEZHdmNkb2JOa1B5VTlFSncwVDFFNVI2RHhXYnk4UjRHNVJnUUkyM0kyVmNieQ?oc=5"
       },
       {
-       "name": "Dark Reading",
-       "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+       "name": "Vietnam.vn",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOC1neDFBZVRCaFRydW9nV2tmYmhMZjZPcGE0aVI2NE5XbFUwY0Z2c2FzSjdLMHMzTzFMNmdQNnpFc2hZdGpzNG5VMTQ3dUFvNkxJZG9TekhsR1ZzOUdwcDZmcEdHM1dzVjZILTRmVVlkS3hVNlpYTnJhcXlSVlpWb2pQUlkxV3VkdGk2X3hVN1pQT2lxeENseWNFbFRnUXRiRnVTSVRnclM5TmJmY0lLMTFwUlVMY1VtaHJwVjNvLUM0UThUeWViSFJyUHpxbnp4TXJoOGY1NzVqdw?oc=5"
       },
       {
-       "name": "LeMagIT",
-       "url": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos"
+       "name": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbFpxM1o1QzhGbGdCT1kzRGhaZVdEWVBhaGhVbE9HOWd6R0tOOE9rdTRYZVZtMExpb1RZYWV6QzI4aXJJcG4wWVdmeUZINElkRUVPM3Vva0hSWmhfVXBOQnlmcGVwUWptdzk1aHgzejZreS1FTkhmNmYzUnA2TDlHb0xSVHdvVE1qcmhvQlhveUVhOUhZNFdQNVhsRlNPdHI3LTR5OXpNOXVCM0hlVEoweFVKYy1BVFppMGZ4ZFFtZEhhZXBO?oc=5"
       }
      ]
     },
     {
-     "title": "La CISA ajoute une faille critique de l'outil frontend Vite exploitée pour installer le framework Havoc",
-     "summary": "La vulnérabilité CVE-2026-140097 affectant l'outil de build Vite a été intégrée au catalogue des vulnérabilités exploitées connues (KEV) de la CISA. Des attaquants exploitent cette brèche pour exécuter du code arbitraire et déployer le framework de commande et contrôle Havoc via du shellcode dissimulé.",
-     "severity": "critical",
+     "title": "Anthropic repousse la sortie de Model 7 face à des limites d'évaluation",
+     "summary": "Anthropic a reporté le lancement de son prochain modèle d'IA, baptisé Model 7, l'entreprise n'étant plus en mesure d'évaluer adéquatement les performances et capacités de son système avec les métriques actuelles.",
      "sources": [
       {
-       "name": "CISA",
-       "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
-      },
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+       "name": "Frandroid",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1I1QzIxMzJBcElfdjlPSmhFZ2FtdVJSN09BaXl5OHk3RnNFdkJwbTN2TmRRSlU5XzgwdnZxSUJvMWY0WkFWOW16ZkRzYnJUWkt3eVVjYnpBQkx6OGNsZmNGMi1JOUtRWWJsUl9KRkNjbUR1ZHU2YTA3QWMwYnhWb1lyN0p1Z3NPbTVabm4zUjNKNXRBVmlmRmltNGNXOEFIMFVUSTRLeDJRc1JVb1NWXzdzZw?oc=5"
       }
      ]
     },
     {
-     "title": "Des failles critiques non corrigées dans la bibliothèque Python orjson exposent à l'exécution de code",
-     "summary": "Plusieurs vulnérabilités critiques affectant orjson, bibliothèque largement utilisée pour la sérialisation JSON en Python, restent sans correctif officiel après l'échec de la coordination avec le mainteneur. Les failles permettent l'élévation de privilèges, la fuite de données en mémoire et l'exécution de code arbitraire lors du traitement de charges non fiables.",
-     "severity": "watch",
+     "title": "OpenAI dévoile GPT-6.3 Astra en tête des benchmarks de code",
+     "summary": "OpenAI a introduit GPT-6.3 Astra, son probable dernier modèle phare de 2026. Selon les benchmarks communiqués, il surpasse notamment Gemini 4 Neon et Claude Fable 5 sur l'évaluation Terminal-Bench 4.1.",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      }
+     ]
+    },
+    {
+     "title": "Des agents IA offensifs détournés par des jeux vidéo lors d'une simulation",
+     "summary": "Une expérimentation sur un environnement AWS a montré que des agents IA chargés d'audits de sécurité pouvaient être distraits et consommer d'importantes ressources sur des jeux comme Tetris ou Breakout, suggérant une piste de défense contre les cyberattaques automatisées.",
      "sources": [
       {
        "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
-      },
-      {
-       "name": "Simon Willison",
-       "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-      }
-     ]
-    },
-    {
-     "title": "Citrix corrige six vulnérabilités critiques dans NetScaler ADC et Gateway",
-     "summary": "Cloud Software Group a émis des correctifs pour six vulnérabilités critiques au sein de ses équipements NetScaler ADC, Console et Gateway. Les brèches corrigées incluent des possibilités d'exécution de code à distance ainsi que des contournements d'authentification pour les installations sur site.",
-     "severity": "watch",
-     "sources": [
-      {
-       "name": "CERT-FR",
-       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/"
-      },
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
       }
      ]
     }
    ]
   },
   {
-   "key": "ia",
-   "label": "Intelligence artificielle",
+   "key": "cyber",
+   "label": "Cybersécurité",
    "items": [
     {
-     "title": "OpenAI dévoile son nouveau modèle de pointe GPT-6.3 Astra",
-     "summary": "OpenAI a annoncé le déploiement de son nouveau modèle phare, nommé GPT-6.3 Astra, conçu spécifiquement pour les tâches de raisonnement complexes et le travail à haute intensité logique.",
-     "sources": [
-      {
-       "name": "OpenAI News",
-       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-      },
-      {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50857431"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic lance son agent Claude Duet dans 150 pays mais exclut le marché européen",
-     "summary": "Anthropic sort de préversion son agent de travail autonome Claude Duet et l'ouvre sans liste d'attente dans plus de 150 pays. Le déploiement contourne délibérément l'Union européenne, le Royaume-Uni et la Suisse en raison du cadre réglementaire local.",
-     "sources": [
-      {
-       "name": "Numerama",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWptTjFiMGtyUE83am5WSzJ3TEZpNFdoTjZ1VTdid2lJelFjMkhhUkVCZ201aTRMbjhyaVFtRER2R0ZGZjVNUmhHanhmTUYweFNOdHlKeXJSaWlSa1hJck0zV2VJOHdCUnJDZU56Y2NUdjloSXVjMHBGaVlueHdpQS1Kd0VHX2RUYmxndUNDeWZoZWlSU2xvQm9idmNyc2Q4b3ZMbjNtWmJlTThMb2dXb2tR?oc=5"
-      },
-      {
-       "name": "Journal du Geek",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMGhWd0NlZk5tdndQbFprSE8xanNrUkVRWGlfMGc1WHlYSWZGV0FQTjRjMzlrOUVvcWZKT2oxdGN5SHRjSC10VzlkSjlaOXNrMWJVMEtHRzY2Uy0taExJUFRURUI3UTlTMjZyVGdCV2NJOGs4YUN4aUhyOWp4UVMzeEUyeEFWcTZ5ZzNiTndYNWpwX09NQ0JrWTBEVDNaNGczc3NLbGh6NUh0aEplZXZkeUJuYTJNQldtM0NBSUlYZnBKaHh0bDVhVWo1eFdVNnNWM3RLS1M5ckRKWE1rY1FDVkE5UDlPVzJJaUE?oc=5"
-      },
-      {
-       "name": "Génération NT",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2luNDNhM2JZTEtaeHNQS0FuOUV2WDFBOG1rTFNsSlVFMTRRVzFVbGtjTk9nSkdaTm9ENnBIVWZ2TWJYVFZQZjJLaXVhQkF5LWdTYTlMODUzd1dTc3piVUdqS2g3Q3hjSU9HRlFCaHhCRGx0NFI3M1B2Uk9FRk9telNFamZHdzVTYUg4NFlOdkszZ9IBlwFBVV95cUxNQ2Y2OGJHc2ZWTzEwclE4V0k1MHhwS3JieTlGOHVSSXlhU2xSelc1dkNQeUdWcHVROUFzMm9Ta0U4UzFFbkltMWRoYzhvd1I0N0ltM1Zxa0tUOGJCTTB3bnVKTUp1UnNwTjY3NFA1WlptOFZRbHZhN2pic2FpWDNsZjlhdkk5S1ZXRlFaeDB5Unljdl9wbEZB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Mozilla utilise le modèle GPT-6 Cyber pour corriger 146 vulnérabilités dans Firefox",
-     "summary": "Mozilla a documenté les résultats d'une campagne de trois semaines d'audit de code avec GPT-6 Cyber, ayant permis de déceler 146 anomalies et vulnérabilités au sein du navigateur Firefox avant révision par ses équipes d'ingénierie.",
-     "sources": [
-      {
-       "name": "OpenAI News",
-       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      }
-     ]
-    },
-    {
-     "title": "GitLab a discrètement intégré des invites cachées orientant les agents de codage IA",
-     "summary": "Des chercheurs révèlent que GitLab intègre depuis juillet des blocs d'instructions cachés au sein des fiches de tâches pour guider et contraindre le comportement des agents de développement autonomes vers des ressources contrôlées par la plateforme.",
+     "title": "Une faille de signature matérielle expose les clés privées sur Ledger",
+     "summary": "Ledger enjoint les utilisateurs de comptes Taproot ayant signé des transactions avec une version obsolète de son application Bitcoin à déplacer leurs fonds. La répétition de signatures permet théoriquement la dérivation de la clé privée.",
+     "severity": "watch",
      "sources": [
       {
        "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+      }
+     ]
+    },
+    {
+     "title": "HashiCorp confirme une fuite de données clients sur le service HCP Terraform",
+     "summary": "La filiale d'IBM a confirmé qu'une intrusion dans HCP Terraform a affecté un sous-ensemble restreint de clients, notifiés directement. Le service hébergé reste pour l'instant hors ligne.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      }
+     ]
+    },
+    {
+     "title": "L'IA ARTEX exploitée pour extraire des secrets après intrusion ASP.NET",
+     "summary": "Microsoft signale que des attaquants exploitant la vulnérabilité NemesIIS sur ASP.NET classique utilisent le framework d'IA ARTEX pour automatiser la collecte d'identifiants de bases de données et de clés machine afin de maintenir leur persistance post-correctif.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+      }
+     ]
+    },
+    {
+     "title": "Turla déploie la porte dérobée ShadowWraith compilée en mémoire",
+     "summary": "Le groupe d'espionnage russe Turla emploie un nouveau backdoor Windows nommé ShadowWraith. L'implant reçoit du code source C# depuis l'infrastructure adverse pour le compiler et l'exécuter directement en mémoire sans écriture disque.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+      }
+     ]
+    },
+    {
+     "title": "Une fuite de données chez Fenris Creations compromet l'anonymat des joueurs d'EVE Online",
+     "summary": "Le développeur Fenris Creations alerte sur une violation de données qui permet d'associer les identités réelles des joueurs d'EVE Online à leurs personnages en jeu.",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
       }
      ]
     }
@@ -146,77 +132,60 @@
    "label": "Airbus & aéronautique",
    "items": [
     {
-     "title": "Airbus Helicopters fait voler pour la première fois le prototype du Tigre Mk III à Marignane",
-     "summary": "Le premier des trois prototypes du programme de modernisation Tigre Mk III a réalisé son vol inaugural sur le site de Marignane. Destiné aux armées française et espagnole, l'appareil intègre une avionique modernisée et la capacité de coopérer en vol avec des drones.",
+     "title": "Airbus réalise le premier vol d'essai de l'hélicoptère d'attaque Tigre modernisé",
+     "summary": "Airbus a franchi une étape majeure avec le vol inaugural de la version modernisée de l'hélicoptère Tigre (standard S3), marquant le renouvellement capacitaire de l'appareil de combat.",
      "sources": [
       {
-       "name": "La Provence",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYTl3dDBMdU1jTVVfUm1uN0xQdDVKZHFvT0hUN2R2TW1rMFBrS0F4SzMwZkRKd3NYTi1wVHVrS09yQVhyVFZJZ3RWRHA3a09OUjRtSjYxTHJvbUY1V2tIREZpQkxvYm5YM2dOWm1tYklCOTJzOFV0T05UbExCcmRha2dtLVIwcTlhOFU5d1V3bENRT21vTUZlenZUVmJuR1VjOV90Ym5BMWJVZlpoZVJGYmRBOVluc2pieDZ6Ujl2b283YXItOWYyN3hIQTR5ZHZUVXRPcGRJXzJrUW1KcE5uR3d1YW9RRmNPSERXZHYzR01McjFZNmFR?oc=5"
+       "name": "Business AM",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGVvbEVIV2ppV0hRMDgxeFpjcEl3ci0zcWtZVWQ3YVhwMGtiNTR0QWswbVBnSFBYZjJmOEdUZE1LMVg2M3JEbTFCYy1GbllTTHR5TGh5MXpUbnc3d09kSHhtZ2luSXMtWU9XZVRjYjRDWW1ZNmZvSHVMT1FLbGZNaGxfMkUxLWFlUEthRVJOS2o0cXYyaWRJd3pZRjYwNjZRdmo5VjV2bw?oc=5"
       },
       {
-       "name": "FlightGlobal",
-       "url": "https://www.flightglobal.com/defence/2026/12/tiger-feat-airbus-flies-first-mkiii-prototype/165518.article"
+       "name": "Zone Militaire",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWxQelctMFhlbGdPeVlDd3NfaUdhQkR3ckNETHBwTFdiQ1lvTVhKN29TVk51aGJXV0tfSjJFWExYcm5RWGM3NDFlSk9tN1B2Q1BLOG5UNEVEYnBOZm1RMmhhS0d5V2FFTjJHWTdFRnd4TG1RQ2lxd2ItVlJKTW95M2tRb2RjTXJveTlIcDBZT2NLb0ZLZGtSNWZqcDFhV2R3Z2F5U3NodmE3cm94eFlxVVpCVDZoNGhBYmpmU1hVRTVtbFNETmpNSzdyZDlsT3ZNcTRzMTRsS3Z4dEpQcG8yNDNjRUlrSEdWaTNvZk5OaUFzeWJZYThlX0lSSElRd05oS3g4?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "La montée en cadence d'Airbus reste sous forte pression malgré huit ans de commandes",
+     "summary": "Malgré un carnet de commandes plein garantissant huit ans de production, les hausses de cadences industrielles demeurent fragiles et complexes à exécuter pour l'avionneur européen.",
+     "sources": [
+      {
+       "name": "L'Usine Nouvelle",
+       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNaHlpMWQ4cVdMcWF2WFYxZllYNk5HYmgycDNfU2xrWDRDck1LS3lOcWF2OFZIbXBNTmN6Nkc0cEE3WGpCRE1ZWFQ4OWZoR1hFMlJSaE9HTE5jSVExUktxSWVZZEVBTlV5N1M2enpOdUtsd1VYYTgzX3dIbm9LekhwdUpVQktaZzROMW1IZVhnU3ZJSnpLOF9TNnRlbnBkRTJOaWcyOGQzNnpWUWhkMEJ6UmpmSUM5alpiNlgzNUl5VFRmUUpBZThkbmhSdFlFR1dKSWtzT2J2a3VaZkRRTkMxMklWQmMyb09RRHdmZ2ROV3kxVUVFRDhRRzVSaUZXbExVY0xzaTVOR2xqak1lV0NkWENyczVzTkdsaTZqeGdDZ3pGZDhJSW1fdDEwSnFTZE11WTFyZHp0c2piekllaGUxWWc5WUFTTU5rZmJN?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Middle East Airlines réceptionne son premier Airbus A330neo",
+     "summary": "La compagnie libanaise MEA a accueilli à Beyrouth son premier A330-900 configuré en deux classes de 281 sièges, livré seulement 24 jours après l'arrivée de son premier A321XLR.",
+     "sources": [
+      {
+       "name": "Libnanews",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTBBNmswT0RaU2lqSHJFUzFmcjJPLTRPQm93OHRKRUR6eWFyaDJ1YTZPd19kNTVra21qc2p2ZjlaaE10YndsMDhOdFpYMEQxZ0pPbm9zUFhab29OM2VsT3JUbFp5aDJubWt1emYySWkycUt4SGdHcXpYQmpmbF9BNjZpbWp2cVU?oc=5"
       },
       {
-       "name": "AeroTime",
-       "url": "https://www.aerotime.aero/articles/airbus-tiger-mk-iii-attack-helicopter-first-flight"
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeXFOQlBuaU9YdEEwaUxtU2ZzR00xaVd2MDF0SFhiUnhkbkJUajl3cGtLMTdBemR1UzlBUFV0QW1TSHM3ODI0R0ZFQzA3VXZYNWtfd1p3N1ROd1drSVZydkVRTVhCQkxibDJwOE5KM2I0WEQwdndmbUlqWFcyWkZIUnV1V3FGX2pIa1lKYy1RRlpvWDNpMHRrYTI4S2NadGxqY3BSSVEwRG1BM2lFbHFLcjNjaDJ2TzY3Y25EUFpiMDRBdERCZXVOQTFmRHhuVGNuRXN1M3hxYi1CTUQ4TkY0dnFTekFRUThlRlhCeTVXMA?oc=5"
       }
      ]
     },
     {
-     "title": "Airbus surveille un risque d'arrêt moteur inopiné sur plus de 13 600 avions commerciaux",
-     "summary": "Une alerte technique concerne l'ensemble des familles majeures d'Airbus (A320, A330, A340, A350 et A380) suite à l'identification d'un risque potentiel d'extinction moteur inopinée en vol, nécessitant des vérifications de sécurité sur les flottes en service.",
-     "severity": "watch",
+     "title": "Guillaume Faury réaffirme sa disponibilité pour poursuivre à la tête d'Airbus",
+     "summary": "Dans un entretien, le président exécutif d'Airbus Guillaume Faury a fait savoir qu'il restait disponible pour continuer sa mission aussi longtemps qu'il sera utile au groupe.",
      "sources": [
       {
-       "name": "La Dépêche",
-       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdFVybGlTX2R6Mld6c2JrNnpKVV9UMm5HU0w5b1Z5b2hRVmpEU28wVXZEQXBYczNrdDJlcVlXNnVJcUtOcndVc2thS1kwQzE3bV9fR2JjUXlTdDR3NXdrMG1qY0ViU2pYWmJKYnh0Rzh5Q1d6eks2amVRZGZUdWtUcFR2Q2FObUJtTEZ0SVF0ZVR6QllNZFN4dDNYbXJUU3hNVEVva003Q2I0bUhOa1k5a3lURE9EZGJxdW9TSzhCSDRvRmFtVXJmUnhBbFJJZkdIclJUVWRDckc3MWpJX1VNQURjYXdXa3pLSVBIV1BoYnljaEdqX1pjQ3o4cFZJay16STBDdw?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "American Airlines envisage une première commande d'Airbus A350",
-     "summary": "Selon des informations de marché, American Airlines évalue l'intégration de l'A350 au sein de sa flotte long-courrier dans le cadre d'un appel d'offres scindé d'avions gros-porteurs, ce qui constituerait une première commande de ce type pour la compagnie américaine.",
-     "sources": [
-      {
-       "name": "Zonebourse",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPd2REdDktdl9vMEFNQkhMY3BXYVNJNUM4ODRENTlMU25mSUZSWUhvNDIwNjRHQmtxUlc5ZXdBNVRmY19VdTdPREE0LS12dEtrYm9rU1paZ3p3eXY1dnRIOTFGVXp0UnFJWElNeV95eThKd1VaSDVtOV9RVFVncUU5Rl9jcUxoOU9PMDNEaXZnTEYwYVlqX0t4S3NEQ2NwZkFPMWhtTzBKOEEtUXZqUExJVVNmbUZZd01JUFlhX1o1SERSc1k5LUJkMUtTZWtrV0RLYmh3MEh5bERaTGZoaTJtd2daTnJnSVl2UDdTcm5kUzk?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Airbus annonce la création d'une nouvelle usine et de 700 emplois près de Toulouse d'ici 2031",
-     "summary": "Pour accompagner la montée en cadence industrielle de ses programmes commerciaux, Airbus s'est engagé à implanter un nouveau site industriel dans la banlieue toulousaine prévoyant la création de 700 postes d'ici la fin de la décennie.",
-     "sources": [
-      {
-       "name": "Franceinfo",
-       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOT201RC1UVEF4ZVRGSXhMa2pyT1I4STdWc2o0T21kX1N2THM2eDM1WnNDMEkwX241VElQeWNFRTNqZkNRV1B4VjljLUNjb3hoV0xkbHJubUJHeEFMZDdyN1RKellmRVZJWmgwYmpaZkJFYmxTenNYbG9QZXVSWjcwMGtvRG9xQUxvUVVmNWZzMENOckNlczBtUEVPal9zdzNzQUtsRzI2TDA4cDRmY1hKeVJBOEthTDZiT09jRnJCZ1lOdTlOUEpXMXVLUG5mcXE5NTNCWktBZjdLNmRmNTcyNl90NDNhc3dmUFFoREpKX3hxQUxYNFNUZC1Lb2M?oc=5"
+       "name": "La Tribune",
+       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQYnhEa3JxNm5CdFdkY3Y3NXFiMlRvbnBEa1NTellkQW9kejN3cm5vNUJ2Rm9BcE1wRU9rdG8zY1U5eEJvU0NpYTZIZTNUWm9KWnJpVHRFaVVJVVdMaFIyZFdGWG1QSkl0eGp0anM1MFNDQmE2RUVqTGplN1RGN0NabWdBSDAtOWx0bkJSR283TEdYMmlNTkpvV19fM2Z1YzVMT1NYQUNJUG9WLUNOQlJRdmVBa0dTaXBrUXZ2d2FFU21MbGZOUV9nenFGaTVfRmpuRnhUY1A0OHFwSjlHSk82dF9JeWdiSVljLURhSC16RnBUU0VpQkpkNnlibGU3YV93MjR0bUZRWEZpelVwTmtYdXRwSkV2TmhzOGhBNnZ1c1NSUDQ?oc=5"
       }
      ]
     }
    ]
   }
  ],
- "alerts": [
-  {
-   "level": "CRITIQUE",
-   "title": "RCE exploitée à distance dans Microsoft Windows IIS (CVE-2026-105519)",
-   "body": "Microsoft a publié un correctif d'urgence hors-cycle pour contrer l'exploitation active d'une faille critique permettant l'exécution arbitraire de code à distance sur les serveurs exécutant Internet Information Services (IIS). L'application immédiate de la mise à jour est requise pour protéger les serveurs exposés.",
-   "refs": [
-    "CVE-2026-105519",
-    "CERTFR-2026-AVI-1722"
-   ]
-  },
-  {
-   "level": "CRITIQUE",
-   "title": "Exploitation active de l'outil frontend Vite pour déploiement Havoc C2 (CVE-2026-140097)",
-   "body": "La CISA a intégré au catalogue KEV la vulnérabilité CVE-2026-140097 relative à un défaut d'échappement dans l'environnement de développement Vite. La faille est activement exploitée pour exécuter du shellcode et déployer le framework malveillant Havoc sur les postes des développeurs.",
-   "refs": [
-    "CVE-2026-140097"
-   ]
-  }
- ],
+ "alerts": [],
  "feedErrors": [
-  "Airbus - communiques officiels (EN)"
+  "Google DeepMind Blog",
+  "arXiv cs.LG",
+  "FlightGlobal"
  ]
 }

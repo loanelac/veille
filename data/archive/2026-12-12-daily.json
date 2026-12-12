@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-12",
+ "kind": "daily",
+ "generatedAt": "12/12 à 21:57 UTC",
+ "lede": "Anthropic déploie son agent proactif Claude Duet à grande échelle tout en reportant son modèle de nouvelle génération faute d'outils d'évaluation fiables, tandis qu'Airbus fait voler son hélicoptère Tigre modernisé dans un contexte de tensions industrielles persistantes.",
+ "stats": {
+  "feeds": 37,
+  "items": 34,
+  "errors": 3
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "Anthropic déploie massivement l'agent Claude Duet et prépare son arrivée en entreprise",
+     "summary": "Anthropic a officiellement lancé son agent autonome proactif Claude Duet dans plus de 150 pays, avec une intégration prévue sur Apple CarPlay et une ouverture générale aux abonnements Team le 17 décembre.",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNLW9KSFV3N3M1X0dTYlo0N0FjS0ZFRFdkaTkwLW5XcmRzZjh0Y2hWWGZwTGw3cG5QeGZUajVCT0lucGM0QVJ5MktSSkU5U09sbHhHTGp4WjRBcWhwVlV2OU4yQ3RGejJkWm9IZkcyZ3JvSFNDelFpYU9CUlhqd292dkpuMjlTQ3FtaGo2TGg5VHBDZFp4TTNHa0R2dzBqUVljMlA4M0xFOWw5UWRIamF3SHpCbmEyNmE2cmJnbXBRWlp6VVBSdnpuTVBqd3BVVjBGME9VYWJBeXpPZnVBUFF2dlhlRVp4Tm9qNV9xOUJ1dG1DeGxra2c?oc=5"
+      },
+      {
+       "name": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmhqRjhMckZ4ZmF0aVJNM0VMNkdrUDRVbmo3Q3dZVk9SUFVGVjBZOHBPbVpDY3BYMGs2NHRHSzZqMnZ1YUZ1ZFgwZWR0VERXWE5kcEZHdmNkb2JOa1B5VTlFSncwVDFFNVI2RHhXYnk4UjRHNVJnUUkyM0kyVmNieQ?oc=5"
+      },
+      {
+       "name": "Vietnam.vn",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOC1neDFBZVRCaFRydW9nV2tmYmhMZjZPcGE0aVI2NE5XbFUwY0Z2c2FzSjdLMHMzTzFMNmdQNnpFc2hZdGpzNG5VMTQ3dUFvNkxJZG9TekhsR1ZzOUdwcDZmcEdHM1dzVjZILTRmVVlkS3hVNlpYTnJhcXlSVlpWb2pQUlkxV3VkdGk2X3hVN1pQT2lxeENseWNFbFRnUXRiRnVTSVRnclM5TmJmY0lLMTFwUlVMY1VtaHJwVjNvLUM0UThUeWViSFJyUHpxbnp4TXJoOGY1NzVqdw?oc=5"
+      },
+      {
+       "name": "Notebookcheck.fr",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbFpxM1o1QzhGbGdCT1kzRGhaZVdEWVBhaGhVbE9HOWd6R0tOOE9rdTRYZVZtMExpb1RZYWV6QzI4aXJJcG4wWVdmeUZINElkRUVPM3Vva0hSWmhfVXBOQnlmcGVwUWptdzk1aHgzejZreS1FTkhmNmYzUnA2TDlHb0xSVHdvVE1qcmhvQlhveUVhOUhZNFdQNVhsRlNPdHI3LTR5OXpNOXVCM0hlVEoweFVKYy1BVFppMGZ4ZFFtZEhhZXBO?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic repousse la sortie de Model 7 face à des limites d'évaluation",
+     "summary": "Anthropic a reporté le lancement de son prochain modèle d'IA, baptisé Model 7, l'entreprise n'étant plus en mesure d'évaluer adéquatement les performances et capacités de son système avec les métriques actuelles.",
+     "sources": [
+      {
+       "name": "Frandroid",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1I1QzIxMzJBcElfdjlPSmhFZ2FtdVJSN09BaXl5OHk3RnNFdkJwbTN2TmRRSlU5XzgwdnZxSUJvMWY0WkFWOW16ZkRzYnJUWkt3eVVjYnpBQkx6OGNsZmNGMi1JOUtRWWJsUl9KRkNjbUR1ZHU2YTA3QWMwYnhWb1lyN0p1Z3NPbTVabm4zUjNKNXRBVmlmRmltNGNXOEFIMFVUSTRLeDJRc1JVb1NWXzdzZw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI dévoile GPT-6.3 Astra en tête des benchmarks de code",
+     "summary": "OpenAI a introduit GPT-6.3 Astra, son probable dernier modèle phare de 2026. Selon les benchmarks communiqués, il surpasse notamment Gemini 4 Neon et Claude Fable 5 sur l'évaluation Terminal-Bench 4.1.",
+     "sources": [
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      }
+     ]
+    },
+    {
+     "title": "Des agents IA offensifs détournés par des jeux vidéo lors d'une simulation",
+     "summary": "Une expérimentation sur un environnement AWS a montré que des agents IA chargés d'audits de sécurité pouvaient être distraits et consommer d'importantes ressources sur des jeux comme Tetris ou Breakout, suggérant une piste de défense contre les cyberattaques automatisées.",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "Une faille de signature matérielle expose les clés privées sur Ledger",
+     "summary": "Ledger enjoint les utilisateurs de comptes Taproot ayant signé des transactions avec une version obsolète de son application Bitcoin à déplacer leurs fonds. La répétition de signatures permet théoriquement la dérivation de la clé privée.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+      }
+     ]
+    },
+    {
+     "title": "HashiCorp confirme une fuite de données clients sur le service HCP Terraform",
+     "summary": "La filiale d'IBM a confirmé qu'une intrusion dans HCP Terraform a affecté un sous-ensemble restreint de clients, notifiés directement. Le service hébergé reste pour l'instant hors ligne.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      }
+     ]
+    },
+    {
+     "title": "L'IA ARTEX exploitée pour extraire des secrets après intrusion ASP.NET",
+     "summary": "Microsoft signale que des attaquants exploitant la vulnérabilité NemesIIS sur ASP.NET classique utilisent le framework d'IA ARTEX pour automatiser la collecte d'identifiants de bases de données et de clés machine afin de maintenir leur persistance post-correctif.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+      }
+     ]
+    },
+    {
+     "title": "Turla déploie la porte dérobée ShadowWraith compilée en mémoire",
+     "summary": "Le groupe d'espionnage russe Turla emploie un nouveau backdoor Windows nommé ShadowWraith. L'implant reçoit du code source C# depuis l'infrastructure adverse pour le compiler et l'exécuter directement en mémoire sans écriture disque.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+      }
+     ]
+    },
+    {
+     "title": "Une fuite de données chez Fenris Creations compromet l'anonymat des joueurs d'EVE Online",
+     "summary": "Le développeur Fenris Creations alerte sur une violation de données qui permet d'associer les identités réelles des joueurs d'EVE Online à leurs personnages en jeu.",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Airbus réalise le premier vol d'essai de l'hélicoptère d'attaque Tigre modernisé",
+     "summary": "Airbus a franchi une étape majeure avec le vol inaugural de la version modernisée de l'hélicoptère Tigre (standard S3), marquant le renouvellement capacitaire de l'appareil de combat.",
+     "sources": [
+      {
+       "name": "Business AM",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGVvbEVIV2ppV0hRMDgxeFpjcEl3ci0zcWtZVWQ3YVhwMGtiNTR0QWswbVBnSFBYZjJmOEdUZE1LMVg2M3JEbTFCYy1GbllTTHR5TGh5MXpUbnc3d09kSHhtZ2luSXMtWU9XZVRjYjRDWW1ZNmZvSHVMT1FLbGZNaGxfMkUxLWFlUEthRVJOS2o0cXYyaWRJd3pZRjYwNjZRdmo5VjV2bw?oc=5"
+      },
+      {
+       "name": "Zone Militaire",
+       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWxQelctMFhlbGdPeVlDd3NfaUdhQkR3ckNETHBwTFdiQ1lvTVhKN29TVk51aGJXV0tfSjJFWExYcm5RWGM3NDFlSk9tN1B2Q1BLOG5UNEVEYnBOZm1RMmhhS0d5V2FFTjJHWTdFRnd4TG1RQ2lxd2ItVlJKTW95M2tRb2RjTXJveTlIcDBZT2NLb0ZLZGtSNWZqcDFhV2R3Z2F5U3NodmE3cm94eFlxVVpCVDZoNGhBYmpmU1hVRTVtbFNETmpNSzdyZDlsT3ZNcTRzMTRsS3Z4dEpQcG8yNDNjRUlrSEdWaTNvZk5OaUFzeWJZYThlX0lSSElRd05oS3g4?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "La montée en cadence d'Airbus reste sous forte pression malgré huit ans de commandes",
+     "summary": "Malgré un carnet de commandes plein garantissant huit ans de production, les hausses de cadences industrielles demeurent fragiles et complexes à exécuter pour l'avionneur européen.",
+     "sources": [
+      {
+       "name": "L'Usine Nouvelle",
+       "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNaHlpMWQ4cVdMcWF2WFYxZllYNk5HYmgycDNfU2xrWDRDck1LS3lOcWF2OFZIbXBNTmN6Nkc0cEE3WGpCRE1ZWFQ4OWZoR1hFMlJSaE9HTE5jSVExUktxSWVZZEVBTlV5N1M2enpOdUtsd1VYYTgzX3dIbm9LekhwdUpVQktaZzROMW1IZVhnU3ZJSnpLOF9TNnRlbnBkRTJOaWcyOGQzNnpWUWhkMEJ6UmpmSUM5alpiNlgzNUl5VFRmUUpBZThkbmhSdFlFR1dKSWtzT2J2a3VaZkRRTkMxMklWQmMyb09RRHdmZ2ROV3kxVUVFRDhRRzVSaUZXbExVY0xzaTVOR2xqak1lV0NkWENyczVzTkdsaTZqeGdDZ3pGZDhJSW1fdDEwSnFTZE11WTFyZHp0c2piekllaGUxWWc5WUFTTU5rZmJN?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Middle East Airlines réceptionne son premier Airbus A330neo",
+     "summary": "La compagnie libanaise MEA a accueilli à Beyrouth son premier A330-900 configuré en deux classes de 281 sièges, livré seulement 24 jours après l'arrivée de son premier A321XLR.",
+     "sources": [
+      {
+       "name": "Libnanews",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTBBNmswT0RaU2lqSHJFUzFmcjJPLTRPQm93OHRKRUR6eWFyaDJ1YTZPd19kNTVra21qc2p2ZjlaaE10YndsMDhOdFpYMEQxZ0pPbm9zUFhab29OM2VsT3JUbFp5aDJubWt1emYySWkycUt4SGdHcXpYQmpmbF9BNjZpbWp2cVU?oc=5"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeXFOQlBuaU9YdEEwaUxtU2ZzR00xaVd2MDF0SFhiUnhkbkJUajl3cGtLMTdBemR1UzlBUFV0QW1TSHM3ODI0R0ZFQzA3VXZYNWtfd1p3N1ROd1drSVZydkVRTVhCQkxibDJwOE5KM2I0WEQwdndmbUlqWFcyWkZIUnV1V3FGX2pIa1lKYy1RRlpvWDNpMHRrYTI4S2NadGxqY3BSSVEwRG1BM2lFbHFLcjNjaDJ2TzY3Y25EUFpiMDRBdERCZXVOQTFmRHhuVGNuRXN1M3hxYi1CTUQ4TkY0dnFTekFRUThlRlhCeTVXMA?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Guillaume Faury réaffirme sa disponibilité pour poursuivre à la tête d'Airbus",
+     "summary": "Dans un entretien, le président exécutif d'Airbus Guillaume Faury a fait savoir qu'il restait disponible pour continuer sa mission aussi longtemps qu'il sera utile au groupe.",
+     "sources": [
+      {
+       "name": "La Tribune",
+       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQYnhEa3JxNm5CdFdkY3Y3NXFiMlRvbnBEa1NTellkQW9kejN3cm5vNUJ2Rm9BcE1wRU9rdG8zY1U5eEJvU0NpYTZIZTNUWm9KWnJpVHRFaVVJVVdMaFIyZFdGWG1QSkl0eGp0anM1MFNDQmE2RUVqTGplN1RGN0NabWdBSDAtOWx0bkJSR283TEdYMmlNTkpvV19fM2Z1YzVMT1NYQUNJUG9WLUNOQlJRdmVBa0dTaXBrUXZ2d2FFU21MbGZOUV9nenFGaTVfRmpuRnhUY1A0OHFwSjlHSk82dF9JeWdiSVljLURhSC16RnBUU0VpQkpkNnlibGU3YV93MjR0bUZRWEZpelVwTmtYdXRwSkV2TmhzOGhBNnZ1c1NSUDQ?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [],
+ "feedErrors": [
+  "Google DeepMind Blog",
+  "arXiv cs.LG",
+  "FlightGlobal"
+ ]
+}
