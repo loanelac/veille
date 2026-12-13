@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T21:57:12.439662+00:00",
+ "updated": "2026-12-13T21:15:05.691096+00:00",
  "editions": [
+  {
+   "id": "2026-12-13-weekly",
+   "date": "2026-12-13",
+   "kind": "weekly",
+   "lede": "La semaine est marquée par l'exploitation massive de vulnérabilités critiques affectant Microsoft IIS et .NET, accélérée par des frameworks d'attaque automatisé"
+  },
+  {
+   "id": "2026-12-13-daily",
+   "date": "2026-12-13",
+   "kind": "daily",
+   "lede": "Airbus démarre les essais en vol du Tigre Mk III et sécurise l'approvisionnement de moteurs Pratt & Whitney pour tenir ses objectifs annuels, tandis que Bercy s"
+  },
   {
    "id": "2026-12-12-daily",
    "date": "2026-12-12",

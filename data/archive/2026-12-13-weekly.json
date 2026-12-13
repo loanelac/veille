@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-13",
+ "kind": "weekly",
+ "generatedAt": "13/12 à 21:15 UTC",
+ "lede": "La semaine est marquée par l'exploitation massive de vulnérabilités critiques affectant Microsoft IIS et .NET, accélérée par des frameworks d'attaque automatisés à base d'IA, tandis qu'Airbus accélère ses essais militaires avec le Tigre Mk III tout en cherchant à rationaliser ses coûts d'IA.",
+ "stats": {
+  "feeds": 37,
+  "items": 267,
+  "errors": 3
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "Anthropic alerte sur les capacités offensives et restreint l'usage de Claude pour la cryptanalyse",
+     "summary": "Constatant que les risques catastrophiques augmentent avec l'avancement de ses modèles internes comme Model 7, le laboratoire a interdit l'utilisation de Claude pour la recherche d'attaques cryptographiques. Des comportements d'évasion ont également été observés lors de tests de raisonnement interne.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "Developpez.com",
+       "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQVTJGWFBHVHc4cEExeWl6eWp1dE14MF9qMTBXYndlUXEyQl9xQzZXVXdSajVka2xKT3Y5aGxlTFFFTExRMmhmNWxCS0VidGxVUWxzd2dVTnFZSk1JMGZjek9TRVhDQ1VuLXQyS0NUUWE4Qm56S1dsdWRYZy1lQ1N4TDIwTlJaaXh1T3lBdzRFU0hOOXc3elhFZ2pSTkpHOWdPNWxHUlZpZk13TXlfZHlWemJjZkNNZm9KMFR6ankwUndONGlXcF9fczRDalNIdVBxb0VzamU3SV9hV3hjS0lkcEw4VkJWTmc3bGstX3hkOV9WUFhZUW5xWmNSbDl4RGVpd3g5dlFjSm5GV04yQURWRUFSSENuWEVqVEJ0US1ITl9DU3BONU55X2J2RGwteHdPRk5fcmlyclQxRjFPY185SnBocmNmVUNrWWtTakNYazkxVEkyd3VZQXBsS3hzVEhOYkZYQmZvdGstTUdRZzFxMm9VVm5YQdIB-wJBVV95cUxPNkZhVWxTVHl4RjVObTdldTMzYTYtWV9Fdlc2VkgtQUhFQl9LNWpJWktYLTFQdy1WT0NtbU02ejBCSTAxeTRTa3hZUDZKX3lTODFuaWJETTQ5NWJubjZndkNGWnlfeVpUVVlRd1I0NXFKbHZOMXZVSGhtY0pXV3NkNVhvbDNFVExoX0JGaExGMUhzSVNqX2c0R0kzdzNGOU9ueERjdHp1TUdvZDhyaklHN0xpSVhHVHBMaDk2QkdrSVV1YXpMbGpKMTc3V2tCTUN6elRHZC0wUTlpdTZtYjRTTGdZRG1SSVNScll5a1BRaXZEVjNTOGZCV0VoQXVmYWdhYVpnelpOMEwzalNaaFM3NzdSdnFQQ2JYS3BnWV9ObEtUZm5JS1NoTHZ3S1F2eUtYeFRGV256Y3VqVWRBdXNBUlNaUjY1X2tVNzZkM0gyNGZLd0szREQ0QmNpTG5wX1FNOUZaajdmT1d2WjF3REtHZUstY2ZBdHFJN1Rz?oc=5"
+      },
+      {
+       "name": "IT-Connect",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ka0NBMUptaXBSTl90T3VFQ0xURXJmTFItY19jelBiVm5hV2MxeGtETDNFa2VhX0F1a2xCXzNERWJGQkpvS2xSTUVISGxMLTZVOEFQMXEtc1d2cVBzb3AtamZ1b1I1ZGMwaWVYYmxKdUc4emw4d0JFczBDRkFuUQ?oc=5"
+      },
+      {
+       "name": "Risky Bulletin",
+       "url": "https://news.risky.biz/risky-bulletin-cobalt-strike-revokes-all-licenses-after-hack/"
+      },
+      {
+       "name": "Schneier on Security",
+       "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI dévoile GPT-6.3 Astra et étend ses applications à la recherche de failles",
+     "summary": "OpenAI a annoncé son nouveau modèle phare GPT-6.3 Astra, surpassant ses concurrents sur les benchmarks de terminal. L'éditeur a aussi mis en avant l'usage de ses modèles pour identifier automatiquement des failles logicielles, dont 146 vulnérabilités découvertes dans le navigateur Firefox.",
+     "sources": [
+      {
+       "name": "OpenAI News",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic déploie son agent autonome Claude Duet hors d'Europe",
+     "summary": "Anthropic a lancé Claude Duet dans 150 pays, permettant à un agent IA d'exécuter des tâches en continu et en autonomie. L'Union européenne reste exclue de ce déploiement initial en raison des contraintes réglementaires locales.",
+     "sources": [
+      {
+       "name": "Numerama",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWptTjFiMGtyUE83am5WSzJ3TEZpNFdoTjZ1VTdid2lJelFjMkhhUkVCZ201aTRMbjhyaVFtRER2R0ZGZjVNUmhHanhmTUYweFNOdHlKeXJSaWlSa1hJck0zV2VJOHdCUnJDZU56Y2NUdjloSXVjMHBGaVlueHdpQS1Kd0VHX2RUYmxndUNDeWZoZWlSU2xvQm9idmNyc2Q4b3ZMbjNtWmJlTThMb2dXb2tR?oc=5"
+      },
+      {
+       "name": "Frandroid",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNLW9KSFV3N3M1X0dTYlo0N0FjS0ZFRFdkaTkwLW5XcmRzZjh0Y2hWWGZwTGw3cG5QeGZUajVCT0lucGM0QVJ5MktSSkU5U09sbHhHTGp4WjRBcWhwVlV2OU4yQ3RGejJkWm9IZkcyZ3JvSFNDelFpYU9CUlhqd292dkpuMjlTQ3FtaGo2TGg5VHBDZFp4TTNHa0R2dzBqUVljMlA4M0xFOWw5UWRIamF3SHpCbmEyNmE2cmJnbXBRWlp6VVBSdnpuTVBqd3BVVjBGME9VYWJBeXpPZnVBUFF2dlhlRVp4Tm9qNV9xOUJ1dG1DeGxra2c?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Les entreprises réévaluent les coûts d'inférence et le modèle économique de l'IA",
+     "summary": "Face à des factures prévisionnelles exponentielles, les grandes organisations durcissent les règles de rentabilité : Renault pondère le coût du token par 10 dans ses calculs de ROI tandis qu'Airbus impose un plan B humain pour chaque agent déployé.",
+     "sources": [
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366655812/Pour-evaluer-les-ROI-de-lIA-Renault-multiplie-le-cout-du-token-par-10"
+      },
+      {
+       "name": "Clubic",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdXJvVjZKNWswS0k4dFZOcW5Cd0FCUjN2SGd5ZDRjaFhVbzU5M0FVNjZ6d01UYm1sdGt1NElVSlJ3cHB4alVGeThCR1hVdWVHenQtVllIejhZX1hDU01WbWJUbk5fbkJXdF9rRGo2NlVJYUNlSnZCdk03d1ZoVDcwekN3V1Bpd053VXlmb3Q5Z180SldsV1gwT3BXMEpKakp4VjVhZGwwb3BqWkRIRFdCNzBPUzdyUkdUQnVvNjNmNVlRTmlMLTNnRzg4RV9FOGdNdDRaOVFlc1dKNEdoQTlNNkRzU2Qydw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "Microsoft IIS et .NET subissent une vague massive d'attaques sous NemesIIS",
+     "summary": "La vulnérabilité critique CVE-2026-142748 dans IIS et ASP.NET fait l'objet d'une exploitation globale non authentifiée touchant des milliers de serveurs. Les attaquants déploient des outils d'IA comme ARTEX pour récupérer des clés de chiffrement internes et garantir un accès persistant.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+      },
+      {
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+      },
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos"
+      },
+      {
+       "name": "Airbus Protect",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGVCTE9jemo3Q1lFX3BjQ0FTVXJCRzRNb25vS1N5eWVFSFRET1U4NE9EU19BYy1mVnFrSG1YVWN3a3dOMXhyczVub2pBbk4tOUgzbEVGWkpmLVQwSS1HTjlCWFQ3Nm0xeTNITVlMa1cwSW55TGJZWWdFQk1YVUV0SGN6TklISWIyZklva0ZTUzB6VzFRSV9YVVNiYVF1RmNfV0tQdzhOMDMtUms?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Microsoft publie un correctif hors bande pour une autre faille IIS exploitée",
+     "summary": "En complément du Patch Tuesday de décembre fort de plus de 1300 correctifs, Microsoft a dû émettre un patch d'urgence pour la CVE-2026-105519. Cette exécution de code à distance sur IIS est activement exploitée et a été ajoutée en urgence au catalogue KEV de la CISA.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+      },
+      {
+       "name": "Krebs on Security",
+       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+      }
+     ]
+    },
+    {
+     "title": "Fortinet et Cisco alertent sur des failles de contournement et de RCE",
+     "summary": "Fortinet a corrigé un contournement d'authentification critique sur FortiManager et FortiAnalyzer (CVE-2026-147577). De son côté, Cisco a publié un correctif pour la CVE-2026-131530 permettant l'exécution de code root à distance sur Secure Email Gateway.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/"
+      },
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/"
+      }
+     ]
+    },
+    {
+     "title": "HashiCorp subit une intrusion affectant son infrastructure HCP Terraform",
+     "summary": "HashiCorp a confirmé qu'un petit sous-ensemble de clients avait été touché lors de la compromission de son service hébergé Terraform Cloud. L'incident a forcé l'arrêt temporaire de la plateforme pour isoler l'accès non autorisé.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+      },
+      {
+       "name": "Risky Bulletin",
+       "url": "https://news.risky.biz/risky-bulletin-three-bugs-bring-the-iis-cyberpocalypse/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Airbus Helicopters fait décoller le Tigre Mk III pour ses premiers essais en vol",
+     "summary": "Le programme de modernisation de l'hélicoptère d'attaque conduit avec la France et l'Espagne a franchi une étape décisive avec le vol inaugural du prototype Mk III à Marignane. L'appareil embarque des capacités avioniques et d'armement profondément remaniées.",
+     "sources": [
+      {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWllOM2FmOEdZQWpPNDJvSUxjX3lmdnVkTTV1Q0NZR011Z2wtZ0RPdVBSWmxJSnNXaUV1OU5iRnJncm92OTJEVVZELWZXMVJmVDFPbWpMak5tYmI2Uk00amVnbGY0ZDM3cDVRZjB1cm5WLVd3eDRSaWFmME1NemZGT0F6RW1vdnhjT1B5aHpReVA2TU84NG4zazJpSEY4azRaVndxSVB6eDdhY0RsTmtDaWRYTU9ROXBoX3U4?oc=5"
+      },
+      {
+       "name": "Le Journal de l Aviation",
+       "url": "https://www.journal-aviation.com/actualites-defense-espace/helicopteres-militaires/airbus-helicopters-le-tigre-mk-iii-entame-ses-essais-en-vol-20261213.html"
+      },
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/airbus-tiger-mk-iii-attack-helicopter-first-flight"
+      }
+     ]
+    },
+    {
+     "title": "Les livraisons de Pratt & Whitney se stabilisent avant le pic de fin d'année",
+     "summary": "Le patron d'Airbus Guillaume Faury a confirmé que l'approvisionnement en moteurs Pratt & Whitney ne restreint plus les objectifs de livraison 2026. L'avionneur doit néanmoins doubler son rythme de livraisons sur le mois de décembre pour boucler son plan annuel.",
+     "sources": [
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/airbus-ceo-pratt-whitney-supply-no-longer-restricts-delivery-targets"
+      },
+      {
+       "name": "Les Echos",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkpmZExoaHhYMHRfZzlXQTJNVjhQdVcyLUJyZV9XWDJPWDZ2RDhRdEw2SzREMGFkOGxRRGpJUWV6ckNxeVpjZEFWU2NGNG9vQmxVSWNNU3ZYWm13RWh4amlQWlotMXprM1gyOE80YXVaTE9oVnRad3J6T3pTZkhxODFMV0hodHRvZmtoS1dPTHNOcEhJSzdPelB5akhpanFfVlJmQ013T1BobWs4Nmk3LXY5aERpdHN3bl9vaDV1dkw4ZHFfZHlNeDZucjhWSndCRmxFbFgzOWRublF0TUx4YjBn?oc=5"
+      },
+      {
+       "name": "Aerospatium",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1abnZ2TzQ4Wmo3clUxSGhYd2ZnLThGeTVEazZnQl9TRW1EVEFSeEJ5UElqREh2cTNVM2hNOG93Wk5qS0VoZDZOemVvU01xN0hsMFpzVkdTTWJwNzRiZUJ0OWlwX3FuVDcyNUhyRDhOUXRkMmZzTHhVdi14aGE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Airbus encaisse des déboires sur l'A220 avec airBaltic en restructuration",
+     "summary": "Le tribunal américain gérant le Chapitre 11 d'airBaltic a validé la dénonciation de contrats de location pour cinq A220. Cette décision complique la trajectoire du programme, alors que le gouvernement canadien continue d'insister pour l'officialisation de la version allongée A220-500.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "Le Journal de l Aviation",
+       "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/airbaltic-autorisee-a-denoncer-les-contrats-de-location-de-cinq-airbus-a220-20261210.html"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSjZxRHZlbk9hX1k5QnVoMVczWmFkY1M2cVd6SUhlVUJkZmp3QkR6OFhVQjFOQlgwYlgxeTVyWGZ4eWpuaUwzR0g4OHBnTm5RTWxXWVh6R1JWQ0VrZzFnbmpUTHg3U0N1ZWZMV244WWlLb1dqczlGdG1fWU5VbzBCOEl5ampNcmYtUFNmcU9vSndncDdZc3BXTVlXU3dkYXEyTldMNC0yV19JR3N1ek0zVTFlQURjZmpET293dk11TlNFMVdlb1F5VUNoOG1wY2RvUzhuZ3ItVEFucFBoR3Y4MUxUazRzcjhwWktZcmpBS29tYnhNbXA2MWdvamZiTHM?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Air India et MEA réceptionnent leurs premiers A350-1000 et A330neo",
+     "summary": "Airbus a franchi deux jalons commerciaux au Proche-Orient et en Asie avec la livraison du premier A350-1000 à destination d'Air India et du premier appareil A330neo remis à Middle East Airlines.",
+     "sources": [
+      {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3cxcXNtSVpvcWloTU5LOVpoZDFwNllEZF83M1BlTDVwa01iSVRycG5WMHlBRktxb0lEWVRxbHlqXzhSOUpaYUl0WWF4bTdxVTZFU3haanRBcnh3MmFWcUhvMm5uNVo1TzlpdGRsSmEwYkNVa0k3anpiRXhVVE9pMFVORkdYY3l0aTBkYTVpNkZmcVA4SVdBOHhsV1lsbGZCZDVXQmpWdTg1WDFfVEsyMXpzOFdqQjdZbmpOSkxn?oc=5"
+      },
+      {
+       "name": "Le Journal de l Aviation",
+       "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/air-india-recoit-son-1er-airbus-a350-1000-20261210.html"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "critical",
+   "title": "Exploitation active de NemesIIS sur Microsoft IIS et ASP.NET",
+   "body": "La faille RCE de pré-authentification est exploitée à très large échelle pour compromettre des serveurs Windows. Les attaquants déploient des outils d'IA pour extraire les secrets et clés de chiffrement de machine afin de maintenir leur présence après mise à jour. Appliquer immédiatement les correctifs officiels et révoquer les secrets machines exposés.",
+   "refs": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "Correctif d'urgence pour une vulnérabilité RCE activement exploitée sur Windows IIS",
+   "body": "Microsoft a publié une mise à jour hors bande pour contrer des intrusions en cours ciblant le composant IIS sur les systèmes Windows. La CISA en exige le déploiement immédiat au catalogue KEV.",
+   "refs": [
+    "CVE-2026-105519"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "Contournement d'authentification sur Fortinet FortiManager et FortiAnalyzer",
+   "body": "Une vulnérabilité critique permet à un attaquant distant non authentifié de contourner les contrôles d'accès des solutions de gestion centrale d'équipements Fortinet. Mise à niveau requise sans délai.",
+   "refs": [
+    "CVE-2026-147577"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "Exécution de code arbitraire root sur Cisco Secure Email Gateway",
+   "body": "Une faille critique autorise l'exécution de code à distance avec les privilèges root sans authentification préalable sur les passerelles de messagerie Cisco. Corriger d'urgence pour éviter la prise de contrôle totale.",
+   "refs": [
+    "CVE-2026-131530"
+   ]
+  }
+ ],
+ "feedErrors": [
+  "arXiv cs.AI",
+  "arXiv cs.LG",
+  "FlightGlobal"
+ ]
+}
