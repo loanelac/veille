@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-13T21:15:05.691096+00:00",
+ "updated": "2026-12-15T01:17:04.418363+00:00",
  "editions": [
+  {
+   "id": "2026-12-15-daily",
+   "date": "2026-12-15",
+   "kind": "daily",
+   "lede": "L'actualité est dominée par un coup de filet international contre le rançongiciel Akira et le revers technique du moteur GE9X retardant le Boeing 777X, sur fond"
+  },
   {
    "id": "2026-12-13-weekly",
    "date": "2026-12-13",
