@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-16",
+ "kind": "daily",
+ "generatedAt": "16/12 à 17:00 UTC",
+ "lede": "La prolifération de vers informatiques automatisés et d'attaques assistées par IA met la cybersécurité sous forte tension, tandis qu'Airbus accélère sa cadence industrielle sur le programme A350 avec l'extension majeure de son site américain de Kinston.",
+ "stats": {
+  "feeds": 37,
+  "items": 150,
+  "errors": 1
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "Google DeepMind lance Gemini Titanium pour la cyberdéfense",
+     "summary": "Google présente Gemini Titanium, un nouveau modèle de pointe spécifiquement dédié aux opérations de cyberdéfense et à la protection des infrastructures critiques.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "Google DeepMind Blog",
+       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      {
+       "name": "Google The Keyword",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI évalue l'exploitation avancée de vulnérabilités NGINX avec GPT-6 Cyber",
+     "summary": "En s'appuyant sur GPT-6 Cyber et la programmation de « weird machines », OpenAI démontre que certaines failles HTTP/2 peuvent s'avérer beaucoup plus fiables à exploiter que prévu.",
+     "sources": [
+      {
+       "name": "OpenAI News",
+       "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      }
+     ]
+    },
+    {
+     "title": "Le framework TensorFlow entre officiellement en mode maintenance",
+     "summary": "La communauté de l'intelligence artificielle prend acte de l'arrêt du développement actif de TensorFlow, actant la fin des évolutions majeures pour la bibliothèque de Google au profit d'écosystèmes concurrents.",
+     "sources": [
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic ajoute les commandes vocales à Claude Code",
+     "summary": "Anthropic introduit l'interaction vocale en version bêta pour son outil Claude Code sur ordinateur et le web, permettant aux développeurs de piloter la génération de code sans saisie clavier.",
+     "sources": [
+      {
+       "name": "lebigdata.fr",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0gwRXk4aXRBVWNTcFZsYXV6SWFqaDlfaGxQVDZWaFU0bkxyMy0zbXFxcjZvaEVSWmZpVEg0amI3Z0pwZFlmV1NFajhoZnpkdTIxaExTaHptYWdEZF9wbkNmdHRuQWtKbHdwbzBYR2VxQlhtV0d6YU9mYk5YdXB1VlppTVItTWFzeEE?oc=5"
+      },
+      {
+       "name": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmtDR3lXc19OQm82LWNuRlV3R1ItN3U4MlFxeDdhd1NKNFJ3UzhZTjdKVFRmYnBoSXMyb1BrOE5WMFFieThxaHVKcmJzR05PVG5UQWM1VVcyMEtrS2laWUM1TWR2OVFhREd2dWpLb1V2VTBvNmJydTZvUTJmMkZpT0k4N3ZlX2JUdjFzeA?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "Un ver informatique propage massivement l'exploitation de la faille critique NemesIIS",
+     "summary": "Un ver nommé AutoHunt exploite activement la vulnérabilité critique Microsoft NemesIIS pour infecter de manière autonome les serveurs web IIS vulnérables. L'éditeur Trend Micro a lui-même confirmé une intrusion sur son portail partenaires via cette faille.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/nemesiis-autohunt"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/trend-micro-nemesiis-breach"
+      },
+      {
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
+      },
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos"
+      }
+     ]
+    },
+    {
+     "title": "Déploiement du wiper UEFI RandReaper dissimulé sous un faux CHKDSK Windows",
+     "summary": "Un malware destructeur développé en Rust et nommé RandReaper a été déployé contre une entreprise israélienne liée au secteur de la défense. Le composant UEFI efface le contenu des disques durs tout en affichant une fausse analyse CHKDSK.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
+      }
+     ]
+    },
+    {
+     "title": "Compromission de comptes développeurs Redis visant les clés de signature de paquets Linux",
+     "summary": "Les comptes GitHub de deux ingénieurs de Redis ont été piratés afin d'injecter des flux d'intégration malveillants visant à siphonner des secrets et à cibler le système de signature des paquets Linux de l'éditeur.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+      }
+     ]
+    },
+    {
+     "title": "Découverte de la faille Oracle24Shell permettant l'exécution de code à distance sans authentification",
+     "summary": "Présente depuis 24 ans dans Oracle Database Server, la vulnérabilité permet à un attaquant distant d'exécuter des commandes système sur le serveur hôte sans disposer d'identifiants.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+      }
+     ]
+    },
+    {
+     "title": "Exploitation active d'une vulnérabilité CVSS 10.0 dans SAP NetWeaver",
+     "summary": "Des cyberattaquants exploitent activement la faille d'une sévérité maximale CVE-2026-120017 affectant les plateformes SAP NetWeaver AS ABAP pour compromettre des comptes à privilèges.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Airbus agrandit de 73 % son usine de Kinston pour sécuriser la cadence de l'A350",
+     "summary": "Airbus a lancé les travaux d'extension de son usine de Kinston en Caroline du Nord, reprise à Spirit AeroSystems. Cet investissement vise à porter la production à 12 appareils A350 par mois.",
+     "sources": [
+      {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTE4REVlc3pjeUtGOTVuQ05DTWtkOUpSbURQWTZ5a0REMXRIWG84OTJFUG5yLUZPQzhWNHlyUXRDNU43TWpWZHd0Sml1RVd2QTJxVnpvQV9seEYyLVZHZHZTNlRzeUpzeURLU3ZvTDRxNDZjU1p6aDNBa3d1bmtvUXpYSE9CQm5ySkxWY3Nwd2tZVW9LUHlqT3dGZ0d4T0dYRkxUMmVNSUZ1Y2FLQVZWT08wbmtya3luSUxRNGxmYw?oc=5"
+      },
+      {
+       "name": "Le Journal de l'Aviation",
+       "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/a350-airbus-mise-sur-kinston-pour-accroitre-sa-production-daerostructures-aux-etats-unis-20261216.html"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaG1QWHZJWU9VWnJ6REF2VmpxLWxUeUpXQlpzWW1aQ0pTcTBrWEpyTWs4Wk9qMFM2Mm9wRVlTcXJ0eV9EdGRQRHJaeEFxc1ZBSVVDVlg1REhtQ1ctdEV1OXQ0Qm41ZTUydHV0VnVwdkdHVWNmRmtDOVB2ektoSTR0ZzU3bGVuZ3IwQzhzbGdzUDFFR1dpR05nMzR5OVRadjhEdHNCdmhUdEoyNHgxRGJDclRLb1FNU2lRbU5feXpPY25yTm5OXzBTaU04RndaempZOHYyUjNLYUVXUTVFVlh1RzFVbWJQYkxtd2tJRlJsT2pVZXdzVS1HSWdvb2JLN1YzUnB3SXhvXzdGcjRCYkRTcXd3RFRPclUzMldsRQ?oc=5"
+      },
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/airbus-begins-us-facility-expansion-in-pursuit-of-12-per-month-a350-build-rate"
+      }
+     ]
+    },
+    {
+     "title": "Le deuxième prototype de l'Airbus A350F effectue son vol inaugural",
+     "summary": "Le second exemplaire d'essai (MSN701) de l'A350F a décollé de Toulouse-Blagnac onze semaines après le premier vol. Airbus accélère ainsi la campagne d'essais en vue de la certification EASA prévue en 2027.",
+     "sources": [
+      {
+       "name": "Le Journal de l'Aviation",
+       "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/airbus-le-deuxieme-a350f-a-decolle-20261215.html"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMFRLX0FrVjFEUTdza3B3bnVXMXQxbFpManIzcEhEV0ZhTlNYc2FVdWVBUkd5VWQxOC1iOFJKLTZHMG9zNjBMdFJRTXZTLWktd2J5NWRxLW15dTBXcG80OWpWOERNVlI3aGJjbEtDVjVWMDJ6amVRVndIYjNRYTNCWU4xanN2NGdiNDk1VjNHRm5aeEJ5ell4VEpNUjl6SS1lcUFmYlRfYzU3cnlienp3NG5oWExLMTIwNGlURHNFUFg2YWJBQ1h3Y2RYQU55WTNkYTlMSlNzbFlCR2VuM1RfQWltTHRCOTQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Premier vol de l'Eurofighter Halcón destiné à l'Espagne",
+     "summary": "Airbus a procédé au vol inaugural de l'Eurofighter du programme Halcón, version modernisée de l'avion de combat destinée à l'armée de l'air espagnole.",
+     "sources": [
+      {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkpUQjN3U2hUVWJnRjQxUnh2dXNpQnlLRk1mUlp1QjZYLV9XVWJlMVFCYkRtUDI1OE55dFdFMlZzMk04R1p0bWtnbUF4WmRzeC1kX19jaC1YcEtiWjlmQ0tnZlFBTU1ndHJnLTVwXzFqelZhSXgyam9KbjNtdUs2UTZUdkdsYkFzOGFTLVZacm9Mb1Boc2YtVDJVYm8xS05KZWZIUTQ0NVNkRmJPM0t0aFdBbGlWVW92SlN2YzhR?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Airbus Helicopters fait voler le standard rénové de l'hélicoptère Tigre",
+     "summary": "Le site d'Airbus Helicopters à Marignane a réalisé le premier vol d'essai de la version rénovée de l'hélicoptère de combat Tigre, marquant une nouvelle étape de son cycle de modernisation.",
+     "sources": [
+      {
+       "name": "Maritima",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXFOQy1KdHp2LWNFblBHMDR1UllLRmRMUkYwenM1RzZyQTBlOUdZZjZLYThaams5TDVDaFJGeGxvMmVTZDhyZ2QzczFsR3l5a0s4aUVMWW0wdGlvWEFRNTRoNjJQcjBLTVYyMmJ4cEluU2t4aVF3SWhXOFc0djJKdjNBVWs1MEl2dG1zeXVuOGJydmpoeUpJekVVVTJWMktraENteE5tdXpyWW9RS1IwVDQwRklHMGJUOU51MklUSGJXdkRRNEJ2LXIxS1UwS0dKWW5MaV9R?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "critical",
+   "title": "Propagation active du ver NemesIIS contre Microsoft IIS",
+   "body": "Un ver autonome exploite activement la vulnérabilité critique CVE-2026-142748 dans les composants .NET/IIS pour infecter des serveurs web sans intervention humaine. Plusieurs compromissions majeures ont été constatées.",
+   "refs": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "Exploitation sauvage d'une faille maximale dans SAP NetWeaver",
+   "body": "La faille CVE-2026-120017 (score CVSS 10.0) touchant SAP NetWeaver AS ABAP fait l'objet d'attaques actives visant la prise de contrôle de comptes dotés de privilèges élevés.",
+   "refs": [
+    "CVE-2026-120017"
+   ]
+  }
+ ],
+ "feedErrors": [
+  "FlightGlobal"
+ ]
+}

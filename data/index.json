@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-15T01:17:04.418363+00:00",
+ "updated": "2026-12-16T17:00:34.474801+00:00",
  "editions": [
+  {
+   "id": "2026-12-16-daily",
+   "date": "2026-12-16",
+   "kind": "daily",
+   "lede": "La prolifération de vers informatiques automatisés et d'attaques assistées par IA met la cybersécurité sous forte tension, tandis qu'Airbus accélère sa cadence "
+  },
   {
    "id": "2026-12-15-daily",
    "date": "2026-12-15",

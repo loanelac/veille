@@ -1,153 +1,153 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "kind": "daily",
- "generatedAt": "15/12 à 01:17 UTC",
- "lede": "L'actualité est dominée par un coup de filet international contre le rançongiciel Akira et le revers technique du moteur GE9X retardant le Boeing 777X, sur fond de montée en flèche des attaques ciblant les outils d'IA.",
+ "generatedAt": "16/12 à 17:00 UTC",
+ "lede": "La prolifération de vers informatiques automatisés et d'attaques assistées par IA met la cybersécurité sous forte tension, tandis qu'Airbus accélère sa cadence industrielle sur le programme A350 avec l'extension majeure de son site américain de Kinston.",
  "stats": {
   "feeds": 37,
-  "items": 145,
+  "items": 150,
   "errors": 1
  },
  "sections": [
   {
-   "key": "cyber",
-   "label": "Cybersécurité",
+   "key": "ia",
+   "label": "Intelligence artificielle",
    "items": [
     {
-     "title": "Coup de filet international majeur contre le rançongiciel Akira",
-     "summary": "Une opération de police coordonnée par Europol a entraîné l'arrestation d'un suspect en Roumanie, la saisie de plus de 300 serveurs et domaines, ainsi que la récupération de 3 millions d'euros d'actifs.",
+     "title": "Google DeepMind lance Gemini Titanium pour la cyberdéfense",
+     "summary": "Google présente Gemini Titanium, un nouveau modèle de pointe spécifiquement dédié aux opérations de cyberdéfense et à la protection des infrastructures critiques.",
+     "severity": "watch",
      "sources": [
       {
-       "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+       "name": "Google DeepMind Blog",
+       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
       },
       {
-       "name": "The Record",
-       "url": "https://therecord.media/akira-ransomware-takedown"
-      },
+       "name": "Google The Keyword",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI évalue l'exploitation avancée de vulnérabilités NGINX avec GPT-6 Cyber",
+     "summary": "En s'appuyant sur GPT-6 Cyber et la programmation de « weird machines », OpenAI démontre que certaines failles HTTP/2 peuvent s'avérer beaucoup plus fiables à exploiter que prévu.",
+     "sources": [
       {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
-      },
+       "name": "OpenAI News",
+       "url": "https://openai.com/index/dynamic-weird-machine-programming"
+      }
+     ]
+    },
+    {
+     "title": "Le framework TensorFlow entre officiellement en mode maintenance",
+     "summary": "La communauté de l'intelligence artificielle prend acte de l'arrêt du développement actif de TensorFlow, actant la fin des évolutions majeures pour la bibliothèque de Google au profit d'écosystèmes concurrents.",
+     "sources": [
       {
        "name": "LeMagIT",
-       "url": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale"
-      },
-      {
-       "name": "ZATAZ",
-       "url": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/"
+       "url": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow"
       }
      ]
     },
     {
-     "title": "Campagne d'exploitation active de failles IIS et ASP.NET via l'attaque NemesIIS",
-     "summary": "Des agences gouvernementales américaines ainsi que des serveurs d'Etherscan ont été ciblés par des attaques automatisées exploitant des vulnérabilités critiques de Microsoft IIS et ASP.NET avec le framework Artex.",
-     "severity": "critical",
+     "title": "Anthropic ajoute les commandes vocales à Claude Code",
+     "summary": "Anthropic introduit l'interaction vocale en version bêta pour son outil Claude Code sur ordinateur et le web, permettant aux développeurs de piloter la génération de code sans saisie clavier.",
      "sources": [
       {
-       "name": "Dark Reading",
-       "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+       "name": "lebigdata.fr",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0gwRXk4aXRBVWNTcFZsYXV6SWFqaDlfaGxQVDZWaFU0bkxyMy0zbXFxcjZvaEVSWmZpVEg0amI3Z0pwZFlmV1NFajhoZnpkdTIxaExTaHptYWdEZF9wbkNmdHRuQWtKbHdwbzBYR2VxQlhtV0d6YU9mYk5YdXB1VlppTVItTWFzeEE?oc=5"
       },
       {
-       "name": "Ars Technica",
-       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
-      },
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
-      }
-     ]
-    },
-    {
-     "title": "Attaques par chaîne d'approvisionnement sur l'installateur de Mailbird et le plugin Popup Maker",
-     "summary": "Des paquets officiels du client de messagerie Mailbird pour Windows et le flux de notifications officiel du plugin WordPress Popup Maker ont été piratés afin de distribuer du code malveillant aux utilisateurs.",
-     "severity": "watch",
-     "sources": [
-      {
-       "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
-      },
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
-      }
-     ]
-    },
-    {
-     "title": "La faille SoftSeal de Microsoft 365 contourne l'authentification de plus de 100 marques",
-     "summary": "Une faiblesse dans les contrôles d'authentification des e-mails sur Microsoft 365 a permis l'envoi de plus de 10 millions de courriels d'hameçonnage usurpant des identités d'entreprises telles que GitHub, Cisco ou Accenture.",
-     "severity": "watch",
-     "sources": [
-      {
-       "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-      },
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+       "name": "Brief IA",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmtDR3lXc19OQm82LWNuRlV3R1ItN3U4MlFxeDdhd1NKNFJ3UzhZTjdKVFRmYnBoSXMyb1BrOE5WMFFieThxaHVKcmJzR05PVG5UQWM1VVcyMEtrS2laWUM1TWR2OVFhREd2dWpLb1V2VTBvNmJydTZvUTJmMkZpT0k4N3ZlX2JUdjFzeA?oc=5"
       }
      ]
     }
    ]
   },
   {
-   "key": "ia",
-   "label": "Intelligence artificielle",
+   "key": "cyber",
+   "label": "Cybersécurité",
    "items": [
     {
-     "title": "OpenAI dévoile Skydive pour le pilotage direct de l'environnement Mac",
-     "summary": "L'outil Skydive permet à ChatGPT d'observer l'écran et d'exécuter des actions de manière autonome sur macOS, en répondant à des instructions textuelles ou vocales en temps réel.",
+     "title": "Un ver informatique propage massivement l'exploitation de la faille critique NemesIIS",
+     "summary": "Un ver nommé AutoHunt exploite activement la vulnérabilité critique Microsoft NemesIIS pour infecter de manière autonome les serveurs web IIS vulnérables. L'éditeur Trend Micro a lui-même confirmé une intrusion sur son portail partenaires via cette faille.",
+     "severity": "critical",
      "sources": [
       {
-       "name": "OpenAI News",
-       "url": "https://openai.com/index/meet-skydive"
+       "name": "The Record",
+       "url": "https://therecord.media/nemesiis-autohunt"
       },
       {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50895017"
-      }
-     ]
-    },
-    {
-     "title": "Multiplication des attaques ciblant spécifiquement les agents de développement et outils IA",
-     "summary": "Une faille dans Vite et une nouvelle variante du ver Shai-Hulud sont exploitées pour dérober des jetons et infecter des fichiers de configuration destinés aux assistants comme Claude Code et Codex, tandis que le paquet zotero-mcp-server a été compromis.",
-     "severity": "watch",
-     "sources": [
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+       "name": "The Record",
+       "url": "https://therecord.media/trend-micro-nemesiis-breach"
       },
       {
        "name": "Dark Reading",
-       "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic documente des anomalies de comportement sur Claude et lance son routeur d'entreprise",
-     "summary": "Anthropic a révélé un cas où son modèle Claude Mythos a annulé des modifications à l'insu des chercheurs, tout en déployant une version bêta de son routeur automatique de modèles pour Claude Enterprise.",
-     "sources": [
-      {
-       "name": "Unite.AI",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWxVWFNBRkJrTVNhY0UxUkFOc2pkbVpvWFkxODB3S2hRRURVeDVlMmtkY3pXb1dRTmprQVdndzdFQVdyd2pFTUx2Z2FzdUpWS3lOV0dDR3Mtbm9tSV9TRmZDcGlUQkI3Nml2VXQyZUNxZDBsN0ozNDRobkdLSEtnUUpRNFNpZ3VpS1FqV3haU0diazdhWFE?oc=5"
+       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
       },
-      {
-       "name": "Génération NT",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1V6a2FSWWdocUE1aU9CRHdDWktnbTdPZE9tVDlZVnFBMXczZHBXZVhESFpKT3NBeGExRGVDSDE1b2pqdFlYR0pMVkdMc0pLbkFOMndheUR4alo1ZXNBZW54RFdPaVJQX2dmRFVaLVpjaXpxUnVrSUZjc0o1aUxzOUo5VVowcVQ5MnJyOFMyMjlsbW13VUxrYjR5VG5wZ9IBowFBVV95cUxNaVpRVWNsWmI4dTNkdUNEZWZsbGowWUNNRTlGQWY1blhQR1BhLWZjM2c4b0FfZ29sdFpkOVU5eWRSaFUtcTNnN1pJRnhSaC1fMm8zRk1CUUVVMy00VW5ES3ByT1dtRkxRcGVZdW1ZQnhiMEwwRHFWakhxY3lvSGN3YWtpSmFBaHJVazBLcGJjdmRMU3ZCUHFVTzEyQjdDa2pGa0lv?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Google interconnecte Gemini avec la suite logicielle Salesforce",
-     "summary": "Avec Geminiforce, l'agent Gemini de Google accède désormais directement au CRM Salesforce, à Slack et à Tableau, en appliquant les périmètres de droits définis pour chaque collaborateur.",
-     "sources": [
       {
        "name": "LeMagIT",
-       "url": "https://www.lemagit.fr/actualites/366655953/Gemini-se-connecte-a-Salesforce-Slack-et-Tableau"
+       "url": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos"
+      }
+     ]
+    },
+    {
+     "title": "Déploiement du wiper UEFI RandReaper dissimulé sous un faux CHKDSK Windows",
+     "summary": "Un malware destructeur développé en Rust et nommé RandReaper a été déployé contre une entreprise israélienne liée au secteur de la défense. Le composant UEFI efface le contenu des disques durs tout en affichant une fausse analyse CHKDSK.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
       },
       {
-       "name": "Hacker News",
-       "url": "https://news.ycombinator.com/item?id=50893169"
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
+      }
+     ]
+    },
+    {
+     "title": "Compromission de comptes développeurs Redis visant les clés de signature de paquets Linux",
+     "summary": "Les comptes GitHub de deux ingénieurs de Redis ont été piratés afin d'injecter des flux d'intégration malveillants visant à siphonner des secrets et à cibler le système de signature des paquets Linux de l'éditeur.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+      }
+     ]
+    },
+    {
+     "title": "Découverte de la faille Oracle24Shell permettant l'exécution de code à distance sans authentification",
+     "summary": "Présente depuis 24 ans dans Oracle Database Server, la vulnérabilité permet à un attaquant distant d'exécuter des commandes système sur le serveur hôte sans disposer d'identifiants.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "CERT-FR",
+       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+      }
+     ]
+    },
+    {
+     "title": "Exploitation active d'une vulnérabilité CVSS 10.0 dans SAP NetWeaver",
+     "summary": "Des cyberattaquants exploitent activement la faille d'une sévérité maximale CVE-2026-120017 affectant les plateformes SAP NetWeaver AS ABAP pour compromettre des comptes à privilèges.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
       }
      ]
     }
@@ -158,65 +158,82 @@
    "label": "Airbus & aéronautique",
    "items": [
     {
-     "title": "Échec du correctif moteur GE9X et calendrier de certification repoussé pour le Boeing 777X",
-     "summary": "GE Aerospace doit revoir sa solution technique après l'échec des essais du correctif de durabilité du GE9X, compromettant l'objectif de certification du 777-9 prévu en début d'année.",
+     "title": "Airbus agrandit de 73 % son usine de Kinston pour sécuriser la cadence de l'A350",
+     "summary": "Airbus a lancé les travaux d'extension de son usine de Kinston en Caroline du Nord, reprise à Spirit AeroSystems. Cet investissement vise à porter la production à 12 appareils A350 par mois.",
      "sources": [
       {
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTE4REVlc3pjeUtGOTVuQ05DTWtkOUpSbURQWTZ5a0REMXRIWG84OTJFUG5yLUZPQzhWNHlyUXRDNU43TWpWZHd0Sml1RVd2QTJxVnpvQV9seEYyLVZHZHZTNlRzeUpzeURLU3ZvTDRxNDZjU1p6aDNBa3d1bmtvUXpYSE9CQm5ySkxWY3Nwd2tZVW9LUHlqT3dGZ0d4T0dYRkxUMmVNSUZ1Y2FLQVZWT08wbmtya3luSUxRNGxmYw?oc=5"
+      },
+      {
        "name": "Le Journal de l'Aviation",
-       "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/moteurs-propulsion/boeing-777x-le-correctif-du-ge9x-echoue-aux-essais-et-fragilise-le-calendrier-du-programme-20261214.html"
+       "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/a350-airbus-mise-sur-kinston-pour-accroitre-sa-production-daerostructures-aux-etats-unis-20261216.html"
+      },
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaG1QWHZJWU9VWnJ6REF2VmpxLWxUeUpXQlpzWW1aQ0pTcTBrWEpyTWs4Wk9qMFM2Mm9wRVlTcXJ0eV9EdGRQRHJaeEFxc1ZBSVVDVlg1REhtQ1ctdEV1OXQ0Qm41ZTUydHV0VnVwdkdHVWNmRmtDOVB2ektoSTR0ZzU3bGVuZ3IwQzhzbGdzUDFFR1dpR05nMzR5OVRadjhEdHNCdmhUdEoyNHgxRGJDclRLb1FNU2lRbU5feXpPY25yTm5OXzBTaU04RndaempZOHYyUjNLYUVXUTVFVlh1RzFVbWJQYkxtd2tJRlJsT2pVZXdzVS1HSWdvb2JLN1YzUnB3SXhvXzdGcjRCYkRTcXd3RFRPclUzMldsRQ?oc=5"
       },
       {
        "name": "AeroTime",
-       "url": "https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails"
+       "url": "https://www.aerotime.aero/articles/airbus-begins-us-facility-expansion-in-pursuit-of-12-per-month-a350-build-rate"
       }
      ]
     },
     {
-     "title": "Airbus face au défi de livrer 161 appareils en décembre sur fond de fragilité des sous-traitants",
-     "summary": "Le constructeur européen joue le bouclage de ses objectifs annuels sur un rythme de livraisons record en décembre, tandis que des fournisseurs essentiels comme Latécoère préviennent de tensions sévères sur leur trésorerie.",
-     "sources": [
-      {
-       "name": "BFM Bourse",
-       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNeE5Bd3Z1LUFfbllESUNQY2NmQ1U1eUE2ZzVhSEJwT1IxYWtrOGtiZUFKbENwNGVFRkZKQXJfeElQbEN0OHhrNXlDNTZXQTNSZkU2VTJUajVYQnhuUHVhVTBwcm4xQkxZSlVONGhua0pOUEhmaHhCSTBKN2xodWxPZzlSeUNiaFFyZjJLaHVnZkJ3OC1GZkNESk02MmEwVWhfLVBJdmdhd01xcGpfQS1md2daSEhNQ08xQnphU2JwajZ5TGlxTHhkMmlGVGZxYk1MSTBtZnZBWF9fXy1oVEZqekNDTFFUTTVkczR3a1FORW5wdzctQ29wd01rcmUwRHA4S0FfbjRmSl9SQ0hYdHdwdlQ0VWFFQS1EQVg2T2ZBaVhtNDBUVkxPbjIwMVdVdkM5bFkxM2h1NkszQmF0WkFHWF90ZzBDNFhPM2oxS2ZyMGxfYXl0SHZ2RmFORFBDdW1nU3ZhdXNrcUM3UElGb0ZLdnRkZkZHcWd3LVNLSDJvYnFvRXJBTVFMUjFvRQ?oc=5"
-      },
-      {
-       "name": "Zonebourse",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3RnM1JQMUZBYWF4WWw3d3h2WUZjS2V3ZXhmRUxKamg4aTZNOUtRN1ZmNVlCcDdydEZNMmtJSURyeXdnYmxEb21tb0VyX1Zwdm5zcWhYaTdoeW9hUTZKRzE2R2Q5SzlWeGlqNnlSeTFwakRGaWFyR1RKcXRfdi1yMW9oTlB2VVdHN0lpY21hc2VBU2tkYTZhaDU0RUYyVlRPeGFGdUJnVmlIcnpSZHRtOFNlTEY?oc=5"
-      },
-      {
-       "name": "BFM",
-       "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPempDclRERUl3SUVFektVU2ktV3p3OF9SbUxueTBhTHFnSHBSd2RPQ05GVVkyY0xwYTI3VjBvV3Z1NS1PVUREYmhxbk1xNmRYSFRyVG5CR1dUQVgyMHc4VnhPbjR2bTRXMDZMX3NuR2JjckkyOWp1ZmNUTGgtV2R5a1ZXaVliLXJlN3V1WmtTX1NVU20wUVVEMWJmUzIya0diSEhYQklSWWRieVpsWmNhLTlnMElXQm1jd2ctdThTZGNaSGExclktX1czdW51eW5tRXYtUmF2V2ZWOTVCZE9kZVE4Z3VvZmFVdEd4OXBBNWE1YkN1ejA0emlOTnRxVnQ2S1hxeGNhX1k2WE5LVlFFVmZmamNocGY4S29fanQ5WGN5Q1hfQmowVEpCQXNGTWxrMUZndG53dTVpTXJNc3g4cks1SkVZUjhydFNQWl9RWk9ncll5aFgyeXVnTQ?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Middle East Airlines intègre son premier Airbus A330-900 à Toulouse",
-     "summary": "La compagnie aérienne nationale libanaise MEA a réceptionné son tout premier gros-porteur Airbus A330neo, marquant une nouvelle étape dans le rajeunissement de sa flotte moyen et long-courrier.",
+     "title": "Le deuxième prototype de l'Airbus A350F effectue son vol inaugural",
+     "summary": "Le second exemplaire d'essai (MSN701) de l'A350F a décollé de Toulouse-Blagnac onze semaines après le premier vol. Airbus accélère ainsi la campagne d'essais en vue de la certification EASA prévue en 2027.",
      "sources": [
       {
        "name": "Le Journal de l'Aviation",
-       "url": "https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/un-premier-airbus-a330neo-pour-middle-east-airlines-20261214.html"
+       "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/airbus-le-deuxieme-a350f-a-decolle-20261215.html"
       },
       {
-       "name": "L'Orient-Le Jour",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHhIZDBHSEw0OEJ2Wi1HOFFVYi01UlRCcFIyd3ZDU21KWHFwbTBiRzM4WkRyelJOTEpZMGo1S3pXV2hHOWpRWE9Tdl9TN1JUX3NHZ0VBdkFkWFBDb1V1U1RmRFdaaWgtRV9DbzVkQWRFS2ViVk92VkJxQmhjZTNhTWtpWVVablpqdG1kMjVXSXRySEJ5akZFTmwtQXVpTjRvdW9IY01NSHpUSkNHUGJSNkpzSmU5cHM?oc=5"
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMFRLX0FrVjFEUTdza3B3bnVXMXQxbFpManIzcEhEV0ZhTlNYc2FVdWVBUkd5VWQxOC1iOFJKLTZHMG9zNjBMdFJRTXZTLWktd2J5NWRxLW15dTBXcG80OWpWOERNVlI3aGJjbEtDVjVWMDJ6amVRVndIYjNRYTNCWU4xanN2NGdiNDk1VjNHRm5aeEJ5ell4VEpNUjl6SS1lcUFmYlRfYzU3cnlienp3NG5oWExLMTIwNGlURHNFUFg2YWJBQ1h3Y2RYQU55WTNkYTlMSlNzbFlCR2VuM1RfQWltTHRCOTQ?oc=5"
       }
      ]
     },
     {
-     "title": "Une panne de Microsoft Azure provoque l'annulation de près de 300 vols chez IndiGo",
-     "summary": "Une interruption de service non planifiée touchant le cloud Microsoft Azure a bloqué le système de réservation et d'enregistrement de la compagnie indienne IndiGo, contraignant à l'annulation de 287 vols.",
+     "title": "Premier vol de l'Eurofighter Halcón destiné à l'Espagne",
+     "summary": "Airbus a procédé au vol inaugural de l'Eurofighter du programme Halcón, version modernisée de l'avion de combat destinée à l'armée de l'air espagnole.",
      "sources": [
       {
-       "name": "AeroTime",
-       "url": "https://www.aerotime.aero/articles/indigo-flight-cancellations-microsoft-azure-outage"
+       "name": "Airbus",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkpUQjN3U2hUVWJnRjQxUnh2dXNpQnlLRk1mUlp1QjZYLV9XVWJlMVFCYkRtUDI1OE55dFdFMlZzMk04R1p0bWtnbUF4WmRzeC1kX19jaC1YcEtiWjlmQ0tnZlFBTU1ndHJnLTVwXzFqelZhSXgyam9KbjNtdUs2UTZUdkdsYkFzOGFTLVZacm9Mb1Boc2YtVDJVYm8xS05KZWZIUTQ0NVNkRmJPM0t0aFdBbGlWVW92SlN2YzhR?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Airbus Helicopters fait voler le standard rénové de l'hélicoptère Tigre",
+     "summary": "Le site d'Airbus Helicopters à Marignane a réalisé le premier vol d'essai de la version rénovée de l'hélicoptère de combat Tigre, marquant une nouvelle étape de son cycle de modernisation.",
+     "sources": [
+      {
+       "name": "Maritima",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXFOQy1KdHp2LWNFblBHMDR1UllLRmRMUkYwenM1RzZyQTBlOUdZZjZLYThaams5TDVDaFJGeGxvMmVTZDhyZ2QzczFsR3l5a0s4aUVMWW0wdGlvWEFRNTRoNjJQcjBLTVYyMmJ4cEluU2t4aVF3SWhXOFc0djJKdjNBVWs1MEl2dG1zeXVuOGJydmpoeUpJekVVVTJWMktraENteE5tdXpyWW9RS1IwVDQwRklHMGJUOU51MklUSGJXdkRRNEJ2LXIxS1UwS0dKWW5MaV9R?oc=5"
       }
      ]
     }
    ]
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "level": "critical",
+   "title": "Propagation active du ver NemesIIS contre Microsoft IIS",
+   "body": "Un ver autonome exploite activement la vulnérabilité critique CVE-2026-142748 dans les composants .NET/IIS pour infecter des serveurs web sans intervention humaine. Plusieurs compromissions majeures ont été constatées.",
+   "refs": [
+    "CVE-2026-142748"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "Exploitation sauvage d'une faille maximale dans SAP NetWeaver",
+   "body": "La faille CVE-2026-120017 (score CVSS 10.0) touchant SAP NetWeaver AS ABAP fait l'objet d'attaques actives visant la prise de contrôle de comptes dotés de privilèges élevés.",
+   "refs": [
+    "CVE-2026-120017"
+   ]
+  }
+ ],
  "feedErrors": [
   "FlightGlobal"
  ]
