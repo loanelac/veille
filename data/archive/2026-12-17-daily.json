@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-17",
+ "kind": "daily",
+ "generatedAt": "17/12 à 12:49 UTC",
+ "lede": "L'actualité est marquée par l'exploitation active de vulnérabilités critiques sur les équipements Cisco et Fortinet, tandis qu'Airbus accélère ses investissements industriels aux États-Unis pour sécuriser les cadences de l'A350.",
+ "stats": {
+  "feeds": 37,
+  "items": 143,
+  "errors": 1
+ },
+ "sections": [
+  {
+   "key": "ia",
+   "label": "Intelligence artificielle",
+   "items": [
+    {
+     "title": "OpenAI, Anthropic et Meta démantèlent une filière russe de recrutement militaire par IA",
+     "summary": "Les trois leaders de l'intelligence artificielle ont coordonné le blocage d'un réseau lié à une entreprise russe, qui exploitait leurs modèles de langage pour cibler et enrôler des combattants étrangers sur le front ukrainien.",
+     "sources": [
+      {
+       "name": "Le Monde Informatique",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOERYdnFjcHc4MVk3QkREZHQ5dDZxWWZCOUdDWmdrYkp0bXpYUmtNZmxScDlOODFDMTU0X3l1MjFDdHJZN2NBdlZCR21WR3NmSmhrNlhWczRWWnd0MzhKdVg3azk4YU5KUjFuanR0MXJXcWJxZWZESEttZWhnUlJWOUtRZ0dZLTlmNWFISGJvbGJ2Sm4tc1JtNkZYYWdXbTU0RVZTdUZfdk5OaXJCVmdXRFBCZGJYaWJSSzNRdEhtQnhWcnI1OHdYOGJmdEtPYjF0MHhZX2hOMTllRUZDZ2M4VEpZVXBPYTJsalBuWnpR?oc=5"
+      },
+      {
+       "name": "Le Figaro",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPemJPN3p3Mzh5Q3dLcmItX2FGbVJIUDEwdGpFWXlmZWZjTUdqUnpnWEt0ZEhfVEkzaGk2UkdMZGhNSmZKLU84ZzZ5emJ6QjY0S3VrekJ5QmtlNUF0UG11VDlVRC1veDFvSFpvODJGaE4zbEtMRzFGS21fQlJSc1pxNW5qanprOUdYZGRqRVBSbkJtd25tT2NZUVk5SXBndWtZZ2VWbEJnLU4wV001Y2d6dkdpUmlGVlBvdWVsQUl1U3VVYk9xX01ZYXFUc3hYdHhUVkZKYzFwX0tvajhOdWY1MUJDRFMzR0ExZ1dCcGhxMkhMUkNnckhUaHFXanVVaVZoSEs2Qi1n?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Google DeepMind lance Gemini Titanium pour la cyberdéfense",
+     "summary": "Google renforce son catalogue spécialisé en présentant Gemini Titanium, un modèle dédié à l'analyse et à la réponse aux incidents de sécurité, parallèlement au lancement de Gemini Live Duplex 1 pour la voix bidirectionnelle.",
+     "sources": [
+      {
+       "name": "Google DeepMind Blog",
+       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      {
+       "name": "Google - The Keyword",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic optimise l'infrastructure de Claude et élargit son écosystème logiciel",
+     "summary": "Anthropic a réécrit son API Messages en Rust, générant un gain de 70 % d'utilisation processeur. L'éditeur déploie également l'authentification tierce 'Sign in with Claude' et son intégration pour Microsoft Outlook.",
+     "sources": [
+      {
+       "name": "Pasquale Pillitteri",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWmhPTkwydVBrbXZTazlXT2Z4Rk5pMnJzQkVuWlNSd05tbDNSTlRYSzZVUGd0OS1KZExSbkNMeVJ1SGVGT0tTcU1RdDJqQ2lLNjkxdWRiNUxyaUQxX1dUR2liOFdpaWlQRzZVZGsxZFhjcFY1RGFCeGZDUkU4SDRZVmVoNUtuQ3dkTE1vQ1lNTQ?oc=5"
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenRTdk5WVjgzd0x0M2FIXzVfZ0x4eUttNVN4UjRnS0hRNzNMYnBBa25pX2dTeVhGeDJCRFNSZWY1emJ1TVhsemZhRXRRQk1WWHI2YUVJNjZFVFZ3UVItZ0owSTBqLXVyODJYaXVOZUEycFdhYjdUVUVRNXZuRnJhNHlnck1TanplUmpWZ3pxM250Rk0?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "La startup française Vsora prépare une puce d'inférence pour rivaliser avec Nvidia",
+     "summary": "La société parisienne Vsora prépare la commercialisation pour 2027 du Jotunn8, un composant d'inférence destiné aux hébergeurs cloud comme OVHcloud pour concurrencer les futurs processeurs graphiques de Nvidia et AMD.",
+     "sources": [
+      {
+       "name": "LeMagIT",
+       "url": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cyber",
+   "label": "Cybersécurité",
+   "items": [
+    {
+     "title": "Cisco colmate une faille CVSS 10.0 activement exploitée sur ASA et FTD",
+     "summary": "Une vulnérabilité critique d'exécution de code à distance sans authentification affecte les pare-feux Cisco Secure Firewall ASA et FTD. La faille est activement ciblée en production, permettant la prise de contrôle totale des équipements.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      }
+     ]
+    },
+    {
+     "title": "Fortinet FortiWeb ciblé par des attaques exploitant une faille d'authentification",
+     "summary": "La faille CVE-2026-142383 est exploitée pour contourner l'authentification dans l'interface d'administration de FortiWeb. Les attaquants y installent des portes dérobées administrateur qui persistent même après application du correctif.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+      }
+     ]
+    },
+    {
+     "title": "La faille NemesIIS compromet le système d'alerte du ministère américain de la Justice",
+     "summary": "Le département de la Justice des États-Unis confirme l'intrusion dans son réseau d'alerte d'urgence via la vulnérabilité NemesIIS. Les autorités alertent sur la rapidité de déploiement des rançongiciels couplés à des outils d'automatisation IA.",
+     "severity": "critical",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      },
+      {
+       "name": "The Record",
+       "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+      }
+     ]
+    },
+    {
+     "title": "La faille Linux 'Dirty Wrap' permet une élévation de privilèges root",
+     "summary": "Une vulnérabilité affectant les noyaux Linux depuis la version 4.20 permet à un utilisateur local non privilégié d'obtenir les droits root et d'échapper à l'isolation des conteneurs Docker.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+      },
+      {
+       "name": "Hacker News",
+       "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      }
+     ]
+    },
+    {
+     "title": "Une vulnérabilité vieille de 24 ans menace les bases Oracle Database",
+     "summary": "Baptisée Oracle24Shell, cette vulnérabilité pré-authentification présente dans la configuration par défaut d'Oracle Database permet l'exécution de code à distance avec les privilèges système.",
+     "severity": "watch",
+     "sources": [
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "aero",
+   "label": "Airbus & aéronautique",
+   "items": [
+    {
+     "title": "Airbus injecte 203 millions de dollars dans l'usine de Kinston pour l'A350",
+     "summary": "Airbus a posé la première pierre de l'extension de l'ex-site de Spirit AeroSystems en Caroline du Nord. La surface de l'usine augmente de plus de 50 % avec 300 embauches programmées pour soutenir la montée à 12 A350 par mois.",
+     "sources": [
+      {
+       "name": "Air Journal",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaG1QWHZJWU9VWnJ6REF2VmpxLWxUeUpXQlpzWW1aQ0pTcTBrWEpyTWs4Wk9qMFM2Mm9wRVlTcXJ0eV9EdGRQRHJaeEFxc1ZBSVVDVlg1REhtQ1ctdEV1OXQ0Qm41ZTUydHV0VnVwdkdHVWNmRmtDOVB2ektoSTR0ZzU3bGVuZ3IwQzhzbGdzUDFFR1dpR05nMzR5OVRadjhEdHNCdmhUdEoyNHgxRGJDclRLb1FNU2lRbU5feXpPY25yTm5OXzBTaU04RndaempZOHYyUjNLYUVXUTVFVlh1RzFVbWJQYkxtd2tJRlJsT2pVZXdzVS1HSWdvb2JLN1YzUnB3SXhvXzdGcjRCYkRTcXd3RFRPclUzMldsRQ?oc=5"
+      },
+      {
+       "name": "France 3 Régions",
+       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUl9GQWJGWk1IQkdEV013SW1tYjRRcDdrNXZxSEZCOGJhcG85Tl9JS3VISFZtYWVfclFuTGZUOXZ3aWJnVzlzempQZ2ZjZ2dtOEVSUU5KRzNvOTJldVV4bUR2T2dpNVFyeXJqbncyQ0dGS0pQb0k1YXktZXRHbGJlaVBPU0w5TC05VFVDYVZuWTA3ckloVEpFWXFvdHpoWVE1dzlXb0JINm16eUpFVjdaV3IyVW5CeFd6NFZ2X1lSVnM2dWFFYUJlTGtfVEdBSEZhTUNBUTVYc1BrWXkxQ21ydl9pRFUwWVJTS3hOM1ZWeG80b3UwVW5KMkpTazNuUWJEVWNEeEVZX0pPMm5NWXBDWkVRdlctSWozTmhhVEZwQmdXdw?oc=5"
+      },
+      {
+       "name": "Mediaterranee",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWZUMjRWd05YNmFWdmRPekZoVzdjZ1UxSU10SHRGcnhQUDFNZHRUMTVrQ3FRalRkazkzWTM4SjZjYk5WclJ6WE5DbUtNWnJnelNZOVliT2VaYmM3OWJsRWwtQzhZSkg2a1JmbHFTVHNfZnNpaUVwX2w1U0tDLXBZU1E2ZmdCN05tbEJKbHd6OW1jekFUZWkteTdoUDhkaVhZSWFOQ080VExQUE41WDRFcHVkSQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Airbus Defence and Space réalise le premier vol de l'A330 MRTT+",
+     "summary": "Le premier exemplaire de la version modernisée du ravitailleur A330 MRTT+ a effectué son vol inaugural, validant le développement de cette déclinaison aux capacités de ravitaillement et d'avionique étendues.",
+     "sources": [
+      {
+       "name": "AeroWeb-fr.net",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUjNxRWJVSEVqVHZfUElITVV2QzlTRW1yUjg2bUFyMmVKbTd6WHNLSEZHd1QwcXl2aHJUMWtPdzBHeWRTVmw2enBmc0kwWm9mX1hEODdET2hSMVlOa0d6VjdaTUdOT0NiRDFEV2tJNVFMMVJSNENWeEg3N0dFcnVBVEp5YlpSWGQtaDBUSm01Ulo?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "EFW accroît de 25 % le rayon d'action de l'Airbus A321P2F",
+     "summary": "Elbe Flugzeugwerke, coentreprise entre ST Engineering et Airbus, a reçu l'approbation réglementaire permettant d'augmenter significativement le rayon d'action de ses conversions cargo de l'A321.",
+     "sources": [
+      {
+       "name": "Le Journal de l’Aviation",
+       "url": "https://www.journal-aviation.com/actualites-mro-support/modification-et-conversion/efw-augmente-potentiellement-de-plus-de-25-le-rayon-daction-de-ses-airbus-a321p2f-20261217.html"
+      }
+     ]
+    },
+    {
+     "title": "Le Bureau de la sécurité des transports alerte sur une faille de certification de l'A220",
+     "summary": "L'autorité canadienne TSB pointe une lacune dans les normes de certification ayant empêché d'anticiper l'extinction simultanée des deux moteurs Pratt & Whitney PW1500G survenue sur un A220 en 2021 à l'atterrissage.",
+     "sources": [
+      {
+       "name": "FlightGlobal",
+       "url": "https://www.flightglobal.com/ops-safety/2026/12/tsb-warns-certification-gaps-missed-a220-dual-engine-shutdown-flaw/2026/12/"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "level": "critical",
+   "title": "Cisco ASA et FTD : Exécution de code à distance non authentifiée",
+   "body": "Une faille CVSS 10.0 est activement exploitée sur les pare-feux Cisco Secure Firewall ASA et FTD. Appliquez immédiatement les correctifs fournis par l'éditeur et inspectez les journaux pour détecter d'éventuelles compromissions.",
+   "refs": [
+    "CVE-2026-131524"
+   ]
+  },
+  {
+   "level": "critical",
+   "title": "Fortinet FortiWeb : Création de portes dérobées persistantes",
+   "body": "Une faille de contournement d'authentification (CVSS 9.8) sur l'interface graphique de FortiWeb fait l'objet d'exploitations en production. Vérifiez sans délai la liste des comptes administrateurs et installez la mise à jour officielle.",
+   "refs": [
+    "CVE-2026-142383"
+   ]
+  }
+ ],
+ "feedErrors": [
+  "arXiv cs.LG"
+ ]
+}

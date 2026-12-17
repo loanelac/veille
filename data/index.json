@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-16T17:00:34.474801+00:00",
+ "updated": "2026-12-17T12:49:34.914056+00:00",
  "editions": [
+  {
+   "id": "2026-12-17-daily",
+   "date": "2026-12-17",
+   "kind": "daily",
+   "lede": "L'actualité est marquée par l'exploitation active de vulnérabilités critiques sur les équipements Cisco et Fortinet, tandis qu'Airbus accélère ses investissemen"
+  },
   {
    "id": "2026-12-16-daily",
    "date": "2026-12-16",
