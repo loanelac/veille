@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-17T12:49:34.914056+00:00",
+ "updated": "2026-12-18T12:29:26.402918+00:00",
  "editions": [
+  {
+   "id": "2026-12-18-daily",
+   "date": "2026-12-18",
+   "kind": "daily",
+   "lede": "Une vague d'exploitations actives cible des équipements réseau et d'entreprise critiques (Barracuda, SonicWall, ServiceNow), tandis qu'Airbus signe un succès st"
+  },
   {
    "id": "2026-12-17-daily",
    "date": "2026-12-17",
