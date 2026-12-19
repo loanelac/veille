@@ -1,12 +1,12 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "kind": "daily",
- "generatedAt": "18/12 à 12:29 UTC",
- "lede": "Une vague d'exploitations actives cible des équipements réseau et d'entreprise critiques (Barracuda, SonicWall, ServiceNow), tandis qu'Airbus signe un succès stratégique spatial pour la défense allemande et réalise une percée commerciale majeure avec 150 A321neo pour flydubai.",
+ "generatedAt": "19/12 à 11:49 UTC",
+ "lede": "L'actualité est marquée par le durcissement controversé des garde-fous d'Anthropic sur la recherche en modèles d'IA et par une série d'exploitations actives visant les passerelles de communication Mitel et l'infrastructure énergétique polonaise.",
  "stats": {
   "feeds": 37,
-  "items": 137,
-  "errors": 4
+  "items": 98,
+  "errors": 2
  },
  "sections": [
   {
@@ -14,54 +14,60 @@
    "label": "Intelligence artificielle",
    "items": [
     {
-     "title": "Anthropic débloque 100 millions de dollars pour vérifier les hypothèses biologiques formulées par Claude",
-     "summary": "Avec son initiative Claude Conjectures, le laboratoire de recherche a mobilisé son modèle pour générer des dizaines de milliers d'hypothèses sur l'ADN et le vivant. Anthropic finance désormais les laboratoires scientifiques partenaires pour valider expérimentalement la pertinence de ces pistes théoriques.",
+     "title": "Anthropic verrouille Claude contre la recherche sur le pré-entraînement et déclenche de vives critiques",
+     "summary": "Anthropic a étendu les restrictions de Claude pour bloquer son assistance aux travaux de pré-entraînement de modèles d'IA, une décision justifiée par la sécurité mais dénoncée par plusieurs chercheurs comme un frein délibéré à l'écosystème open source.",
+     "severity": "watch",
      "sources": [
-      {
-       "name": "Hacker News",
-       "url": "https://www.anthropic.com/conjectures"
-      },
       {
        "name": "Numerama",
-       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOQUtac2NFUkh4Ykx6enNhQU5Sa1NYQ3FMS3VfTVZGTzdHbVZLRUNfQ3BkcENYak5yeWpRdFpCdFkyN2tYZHdUV2ZOSlpTNW9QSWhXZGZ5clZ0a1V2alFWS0phSDJUQUxGcmlXQWdjWkZyaWlYa0ROcGtvN0ZXMDhvYWJGR0VJVEEzcU44NUNjdmxud1JnMG13T3lOQlhHM0RHWmc1ZnByalR1cHJZWVBWdklfMV9FVUhtcG9HXzRXSTZQbHBHdFZfQ0ZDbXhpLU1pU1kyS3gybzJKZjhNZU9PY0duY2ZUdk1xbmZ4bmtCbnpOM05KZHIyM0N1MGpJM1BaQk9yRWpZQVZfbTFaR1JlcER4RERTLTlyTGVxSTBPdVc5NUREYzUyR0l1RDRTalNOd0Y5RzhRdw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc1JOVE9ZVS1zUEZFOVpSakY2QTZmdkRXaldKWlM4NGRiRktyVFRRb1lyZUxsMm9oOVI3WVRROXNTalEtQ0VYNEV0d3pYWXRkckdIZXhiWW96Ym9yWTVCWHliZXFkRkNtN09TNnZiRDJSVDJsZEdYODBDTTA0QUtqNU5KQTFPT3ZJbjVheHFKSmszdk03U1pvWXB1NUpkejQ0YlczcmFsZmpsLWwwOFFCUi1vYmZib09SMUpPZHV6LVJyVndnS1Fxa0hzN2c0anJDZXo1em5tSGcwcTVMdmpZdEp2bWtyMjJEbnVWeEdVQ2ZOTlQtWmFhTHB6czNobjNrRTA5dmNUODlJNmlUdFVvbVp1X1gwNHlXYTVZejRFTGZ6cVR6MWJzVXd6ZjJFMlhmYnp3?oc=5"
       },
       {
-       "name": "01net.com",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc1F3M0RMcU1mdFp1LXFnNktpdnk2eWdFcWIwSzkxWW5sanlhRHRKWHJNNm1pWXVzUDMtUDM5bGhoRHhkamRzTkFKTktuTXNmWElMWnlVOVZLWDRoRVdkOUtNbURnclROWDlXX2xYdEZfb2hVZm11RWM5dzhOaXd0MnY1RGpnVDJrTUJGeEtRTm9iT3o2WmZFQVdZRFdjdlBuaDEyWXBBVUZmQ0xIQ0tTT3Y3WDNuT1lvbzBjVE9tNU1LbkFjbHN4N09CVGlPX3loMnh6UFRKRTlUVjhHZjdULUdOckVOVEVEbWc?oc=5"
+       "name": "Hacker News",
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+       "name": "Boursorama",
+       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYmg1eUFMdTVWeEN5c2hkQmRDOWNTQk1UN1IwR2FVQXNjQWZhNlNyZVlZajB3Q3V1ZEpOWFZsOHZsTUpUV3l2NEZWQ1BUTVJhZHBBbDJxMVlzWWVyWDNiYVhjUUNPb3ktQkxUQ1Mxcl9VaGFtcE10bWpDYmR2bFFRUU1qVWJSd3duREF5MTNfdVpNbUs5YXF5QktqWkxhYktvY1BVZlg5Yk95OTZGZkVDaFhDSVdLTVoyU1ZuX1FsSDZWQnROUXlPbVZWYzNTNk1hZ285Q1ZxNEJUQ05TdUhORFo5ZEFlNDhReWc3bzR2aldCRzhKQzF2WHd2ci1lamhq0gGGAkFVX3lxTE1GdzRwazc5d0docERyNk44RlV3VHRxSHU5clBuWTZnMFp5RUxvVTlzX09tRlY2VTdXMUIyTmRZWnhJLXBYRDJTbGp1VF9HSk5aMk5fOG00WDU0VVY1QnNsSmVoU3dzeGhiek5UbjE0OUVrTE90RTNyUHpMWG1QbzVRZlEySnUxQjJXUE9Bcm96MVNfLXU2QVlRNno3N195ZEpXNTZRNk5HOGVfUngxNERTZDJuYTdVcUlxajUtR3QyRS1JYzJCNnZuUC1OSDB6c1JJUjRyUmNVX0RqZ1dCT3BiXzdUaFFtekZUV3ZLdDdkOGZiSTJNMXdmYjZQZG9vbUpUaHpNYVE?oc=5"
       }
      ]
     },
     {
-     "title": "Mistral AI présente Mistral 5 en déclinaisons Nano et Flash",
-     "summary": "L'éditeur français lance une nouvelle génération de modèles d'IA conçus pour optimiser l'efficacité d'inférence et la latence. Ces formats légers ciblent le traitement embarqué et les architectures agentiques à haute cadence d'exécution.",
+     "title": "Google présente Gemini Helium et détaille sa feuille de route pour l'IA agentique",
+     "summary": "Google a levé le voile sur son nouveau modèle Gemini Helium dans le cadre de sa rétrospective sur les avancées de recherche orientées vers les agents autonomes et la robotique.",
      "sources": [
       {
        "name": "Hacker News",
-       "url": "https://mistral.ai/news/mistral-5/"
-      }
-     ]
-    },
-    {
-     "title": "Google DeepMind restreint l'accès à Gemini Titanium, son modèle offensif pour les tests d'intrusion",
-     "summary": "Google a dévoilé Gemini Titanium, un modèle frontière taillé spécifiquement pour la découverte autonome de vulnérabilités et l'évaluation offensive de systèmes. L'accès reste strictement filtré auprès de partenaires de cybersécurité agréés afin de prévenir les détournements offensifs.",
-     "sources": [
-      {
-       "name": "LeMagIT",
-       "url": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint"
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
       },
       {
-       "name": "Risky Bulletin",
-       "url": "https://news.risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/"
+       "name": "Google - The Keyword (AI)",
+       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
       }
      ]
     },
     {
-     "title": "Des agents d'IA en entreprise piègent la chaîne logistique en téléchargeant des paquets non vérifiés",
-     "summary": "Une expérimentation de sécurité montre que des agents autonomes déployés dans des entreprises du Fortune 500 récupèrent et exécutent spontanément des paquets piégés par des chercheurs. L'automatisation du code sans supervision humaine introduit un nouveau vecteur d'empoisonnement applicatif.",
+     "title": "Meta publie Muse Glimmer 1.5 tandis que de fausses applications ciblent iOS",
+     "summary": "Alors que Meta a diffusé son modèle de 30 milliards de paramètres Muse Glimmer 1.5, des acteurs malveillants ont introduit sur l'App Store cinq fausses applications capables de détourner des comptes Facebook malgré l'activation du 2FA.",
+     "sources": [
+      {
+       "name": "Hacker News",
+       "url": "https://dev.meta.ai/models/muse-glimmer"
+      },
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+      }
+     ]
+    },
+    {
+     "title": "Des failles critiques dans LiteLLM Proxy permettent le vol de clés d'API et la prise de contrôle d'infrastructure IA",
+     "summary": "Plusieurs vulnérabilités découvertes dans la passerelle LiteLLM permettent à un utilisateur disposant d'une simple clé valide d'obtenir les droits d'administration et d'extraire la clé maîtresse ainsi que les accès vers les différents fournisseurs d'IA.",
+     "severity": "critical",
      "sources": [
       {
        "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
       }
      ]
     }
@@ -72,73 +78,57 @@
    "label": "Cybersécurité",
    "items": [
     {
-     "title": "Barracuda corrige un zero-day d'injection de commandes activement exploité sur ses passerelles ESG",
-     "summary": "Barracuda Networks a diffusé des correctifs d'urgence pour neutraliser une vulnérabilité exploitée dans des attaques visant ses passerelles Email Security Gateway. Le CISA a dans la foulée ordonné l'application des correctifs en ajoutant la menace à son catalogue KEV.",
+     "title": "Huit vulnérabilités Mitel MiCollab et MiVoice activement exploitées pour exécuter du code à distance",
+     "summary": "Le CISA et Mitel confirment l'exploitation active d'une série de failles majeures dans les solutions de téléphonie MiCollab et MiVoice Business, contraignant les administrateurs à durcir leurs instances en urgence.",
      "severity": "critical",
      "sources": [
       {
-       "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
       },
       {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+       "name": "CISA - Cybersecurity Advisories",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
       }
      ]
     },
     {
-     "title": "SonicWall et ServiceNow colmatent des failles critiques faisant l'objet de tentatives d'exploitation",
-     "summary": "SonicWall alerte sur des tentatives d'exploitation ciblant un contournement d'authentification sur sa gamme d'accès distant SMA 1000. Parallèlement, ServiceNow a corrigé une vulnérabilité critique d'exécution de code à distance non authentifiée sur sa plateforme IA, également visée en conditions réelles.",
-     "severity": "critical",
-     "sources": [
-      {
-       "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
-      },
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-      }
-     ]
-    },
-    {
-     "title": "1Password attribue une intrusion dans son infrastructure à un faux entretien d'embauche de développeur",
-     "summary": "Le gestionnaire de mots de passe révèle que l'attaque de novembre a débuté par l'infection du poste personnel d'un collaborateur dupé par un faux processus de recrutement. Les attaquants ont ensuite exploité un jeton d'accès dérobé pour injecter du code non revu sur un service de production et dérober des données de comptes clients.",
+     "title": "Les énergéticiens polonais Orlen et Tauron touchés par des cyberattaques perturbatrices",
+     "summary": "Des attaques informatiques d'ampleur ont visé les deux principaux groupes d'énergie en Pologne, entraînant des pannes sur les terminaux de vente de stations-service et de potentielles fuites de données d'abonnés.",
      "severity": "watch",
      "sources": [
       {
        "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+       "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
       },
-      {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-      }
-     ]
-    },
-    {
-     "title": "Candiru a conçu un exploit zero-click sur WeChat déclenché par une simple demande d'ami",
-     "summary": "Selon Citizen Lab, une demande de contact non acceptée suffisait au spyware de Candiru pour exécuter du code arbitraire sur les terminaux Android à la réouverture de WeChat. L'infrastructure d'expérimentation ciblait des profils restreints en Israël, en Finlande, en Chine et au Yémen.",
-     "severity": "watch",
-     "sources": [
       {
        "name": "The Record",
-       "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
+       "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
       },
       {
-       "name": "The Hacker News",
-       "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+       "name": "Dark Reading",
+       "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
       }
      ]
     },
     {
-     "title": "Redis confirme une compromission de son infrastructure de déploiement et l'exposition de sauvegardes clients",
-     "summary": "L'éditeur a détecté une intrusion non autorisée au sein de son environnement de développement et de distribution logicielle. Des sauvegardes de bases de données appartenant à des clients ont été consultées et dérobées lors de l'incident.",
+     "title": "Google Project Zero parvient à exploiter une faille critique TCP du noyau Linux via une connexion standard",
+     "summary": "Une démonstration technique a prouvé qu'un bogue critique du code TCP sous Linux peut être déclenché au moyen d'un flux TCP ordinaire sans Multipath TCP, élargissant la surface d'attaque sur les serveurs non corrigés.",
      "severity": "watch",
      "sources": [
       {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+      }
+     ]
+    },
+    {
+     "title": "Quest Diagnostics confirme la fuite de données médicales de 2,45 millions de patients",
+     "summary": "Le laboratoire américain d'analyses médicales a précisé le bilan d'une brèche subie en octobre, confirmant l'exposition d'informations personnelles et d'historiques cliniques à grande échelle.",
+     "sources": [
+      {
        "name": "BleepingComputer",
-       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+       "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
       }
      ]
     }
@@ -149,54 +139,54 @@
    "label": "Airbus & aéronautique",
    "items": [
     {
-     "title": "L'armée allemande choisit Airbus pour concevoir ses deux premiers satellites de détection antimissile",
-     "summary": "La Bundeswehr a notifié à Airbus le contrat spatial SBMD portant sur la livraison de deux satellites d'alerte avancée destinés à repérer les tirs de missiles balistiques. Cette commande dote l'Europe de ses premières capacités souveraines de surveillance spatiale de trajectoires de missiles.",
+     "title": "Aircalin réceptionne son premier Airbus A350-900 à Toulouse",
+     "summary": "La compagnie calédonienne a officiellement pris livraison de son premier A350-900 sur le site d'Airbus, appareil destiné à relier Nouméa à Paris avec une escale commerciale à Bangkok.",
      "sources": [
       {
-       "name": "Airbus Communiqués",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeGMxQTZzSVR1RmZab0pBUWFla2ZaeTFyTnp6RjVmUGN4RTFfMXpQVUhsSnZBNkhkSEFHOXhjMGQzdWJKWVhia2lqZkx0UnNmZTI4RlRkR29yRkZvYVVsQlZxRjB5Z050SDF2YUE0VjJMc01ySkxZSTEzcEswU2NJSWdhM0hjUU44TkREeHdZcEdPZDVWdVJadXJsYzFvWHFmNVVNU3ZiUlUyZ016eG9FUjAyMHpWYno1RkZVd19FUlRkS2lvZ3plZlhud3ZTekhvLVk4bm5wRzBEMENfOGhsTGRB?oc=5"
+       "name": "Airbus - communiques officiels (EN)",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0sxOGxqSjRSME9ueG9VVl9uRWNSWU1IU1hkWkZlRmVoMUs0aGR2VHp6YmhocXNZOGtXUVlpYm9MaGd6Sk9sZTFCTUp0eng2ejBKeVA1WGEyNnNQckE4bHBSTk9kejhTaHJ0TV9ZbkxLT0NZUllYSWw5dGxhMEJ1a2MxdTZnclRwd0xlai1qcjlUUTA4Z19Oc1FmbllXMm8xOG1FeWU0X09OaURGUkRv?oc=5"
       },
       {
-       "name": "Les Echos",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMEcwYU0wUGhWU0pEZHl1TmNmU0tKTHhvQlUwaWJRZjFOd0pza2F3em9HcGtUaTA5ZFktMHYyZ2YxNFN2TnBOS0NwMzBqYl9MZVJqVGpiLUZ3bDJRSEN5VnlOcmR2eGE3cGt2SHZMaXJqc3dxWU1wM0hTNmlzNm5DeFI1WWlxZDUzcGFLLVN6ODdFRkl3a1dfNV8xcmJqZllmR0gwSTdhTDFWVWVkTFlvbFQxX1hkMGJoeFhaa040T3kwaVNSYkYteGpQa1Y3YTE1ejFfYUVSWGI1OEozLWZZSzFfaHZnbDg?oc=5"
+       "name": "Le Journal de l Aviation (FR)",
+       "url": "https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/aircalin-receptionne-son-premier-airbus-a350-900-et-prend-une-nouvelle-envergure-20261218.html"
       },
       {
-       "name": "Air&Cosmos",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGVDcFI5dGRSdTlmZFRYOTBtM3dHQ0dESUVMeEpPaENpSlpWSXp2NFFkWFgzTlBFZF9nYUYwUG90ZnpkaXYxdV85VGFMSzFyeGhZWDRyNnlZSlUwdWw2OTBOeXpLTUl1VU8yc0VuV08zbnpRZC1UQl9JaVo4R3p2aWxoOEthUk5lMXF6NEZXekhDd1NwOExaS2RLWE1pa3JJb2I2bU1EZjBXclNYNFZIcVNjWXg1aWhNMWtrbl9ia0NwS00zQ2p3?oc=5"
+       "name": "Outre-mer La 1ère",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRHNCNkJVcm9uODlubUhRa0RZU3phVG1GYmlWRUxxOFRMZmtZdV9iWUVEU2NoYVhhcmV4dDJqRi03aTVLWW0wdXpDTVNWZWE0bXNrRGc4NVR5c1kwRFc1elVkOG95NEg0LWl3Q01UZlZjODVMQmZHVk5UVTczZ3lDaDg2OGluRUJ0U3J3SkZaMlRNV3lHR1gxekI2X2s2QmJ4emtjSF9EbzYxTzBNZDluVGlMZXRzZFI0S0V5M1J6WUZxdXFCMWpuWUdHRmZOd3dxbUlsU3Q0NU9welU1VWhZQnBjUS1lMnh6?oc=5"
       }
      ]
     },
     {
-     "title": "flydubai bascule chez Airbus avec une commande ferme historique de 150 A321neo",
-     "summary": "La compagnie aérienne de Dubaï abandonne sa politique de flotte exclusivement consacrée à Boeing en officialisant un contrat ferme pour 150 Airbus A321neo. Cette transaction marque une rupture stratégique majeure sur le segment moyen-courrier aux Émirats.",
-     "sources": [
-      {
-       "name": "AeroWeb-fr.net",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTh3bGx3WGJMdHFaZDViRGpzM1FHMllfOUQ5UmhUN1dla2puUzk0SWsxal9NZjV3WEJpcU04TGdDYm9Xd2pKMXRwQ1lwVVQ2MHJFU3RMZWhqa2xzRk8tcWc4SFlubV91a0owNnptT2RUVzgzcHhvVXRSSFNBeTF6Zm1vbUJxQzYyalBjSUNlbVRGdTFXX3RCb2d4eHBwbV9LSzlMSmVQZXZlZTlpTkxhUWxzNE5kd05wemZDTkNB?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Air Europa porte à 40 exemplaires son carnet d'A350-900 pendant qu'Airbus agrandit son site américain de Kinston",
-     "summary": "Air Europa a doublé ses engagements fermes pour atteindre 40 A350-900 livrables d'ici 2035. En appui de la montée en cadence du gros-porteur, Airbus lance en Caroline du Nord l'agrandissement de son usine de Kinston, chargée de sous-ensembles structuraux.",
-     "sources": [
-      {
-       "name": "AeroWeb-fr.net",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaG9PMzFhQkEwVlJ1UkZ4R3lSZ3Z3M1RXZy0wTkYtbUdfSV9QRHJFNG9oQktIUzMxUm1OSHB5ZFNfU2ZfWlVaUWpKYkV6Z0RMd3Eta2JjeTRQVzRNS01TNGZTMFdzcUppMmtpc1doenMxblZUQTZnRDRFRk5lWEp6YVdIZ1ZZdkoyeUNuSllEbHdTU0FBOGRxWE43bUdjRVRtQ2JhZVpmSTBJN2t1YXpFUUU2cU84MkJ3ODFjNVFuaHEwdw?oc=5"
-      },
-      {
-       "name": "AeroMorning.com",
-       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaDhXc3gtejUtM1g0RFBwLUl1aUtkUUV3eE5zMEhFZnBTY3pLbWJRME5qbXZHbEtQUWdUbXp2WUpWYUstNjJhT29YSWM4OVpYenNnZ0JXQk5YTUdFVWU3aFZ4UlRxdTdYYzhtMGVNTTRRM1dZTkE0SWdNMzRCMC1McGRJbGxfaTVXQ2hEd0pLRnVFQXB5eE1SdzlrUUxidTNETkxFSDV3OUp0aG01SkozVURYdzRoaURMaFFacjYySXlndmRnZ2FjUTJqcFRvdUNjbUhpaTZiX1hKaElNeC04WE1pdTdiMTJaYzNneWpBUGxkUmdwMUFKOWp6WmZWb3ZHOGJMeWxQUTZuOUVwN1BfenJsUzdKelNMbEE?oc=5"
-      }
-     ]
-    },
-    {
-     "title": "Départ surprise de la directrice des ressources humaines groupe d'Airbus",
-     "summary": "Arrivée il y a seulement dix-huit mois, la DRH Monde d'Airbus quitte inopinément ses fonctions. Ce remaniement au comité exécutif intervient à un moment délicat où l'avionneur doit accélérer ses cadences de livraisons et négocier de fortes tensions sur les recrutements industriels.",
+     "title": "Airbus Defence and Space reçoit une commande pour deux satellites militaires de surveillance antimissile",
+     "summary": "Un client militaire a passé commande auprès d'Airbus pour fabriquer deux satellites spatiaux spécialisés dans la détection et la trajectographie précoce des tirs de missiles.",
      "sources": [
       {
        "name": "Actu.fr",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQX1c3cjZoOWdsbEV5Rkh1SlNPRTRUWFk4eER2aWJETGR2a3ZpLTU5Zk9iZzk5NTVXQjAwYXRpdjhCd3NhNDVpLW11dVd6ZXdYbDY0VV9tcDRVTHhXa3JEdTBnSGVWbGZSWHowTlg5V01RZ2VVR1FqbllmU2RlOVhwNEVnSldpNlVhZ1RTZ3A1VE5rb2tmNXFkdlVHeFBNbi1SdEhrakVSRXBHMDFLYzBDNWRPbFBVdTN3SllVTFo4eGo1SUtWdThuVnFkMlpnYTJuNGpXWXcxM0NLRllsZzY0YkJGM1lVdw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdk5pbm1jazhsVHhGWUtjZXFSZVNOQ0ZZU0VBbDV5ZUo2SkxlRGRWQ01DbFRuS0dQcndhcnBERGhfRUFpQ0dUV283d29CTU05akVHMzJvT2Q2Z21yVUVKa1NEaDZmZW9fXzZwcVJSbG5QOTROZVQ3Z01Kc1NjSHFzYmtraDdweURUYU45SlZpazVSZGlpek5jdHRscTVDT09lQUFwY0luajI2elA0NF8ySzMwVXlQOE52VTc2bXM0Y1hfNjJZakZtQ0JZNG50QjlRSVhvQ284enRkUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "Vietjet prend livraison de 14 avions Airbus et Boeing en quinze jours",
+     "summary": "Le transporteur vietnamien opère une accélération massive de sa flotte en réceptionnant quatorze appareils commerciaux neufs issus des deux principaux avionneurs mondiaux.",
+     "sources": [
+      {
+       "name": "Zonebourse Suisse",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaVZ0RTBrTXRRb2tkc09xUC1FR3Y0OEpNTHZ5bThEeUhwcFA2ck9hcHA5QjItTG00UkVVc1Y1TnM3YXY4WHhteHFGNkhURmNXZVhRaUljaDJ4S3FHaGJubDNKVGRrcVM0V3dkLWFQNk5nRGZvalF4a1B6cVFMMTh3a2I5UzhMYThlaFh2MEdTM241c1h0UzR3RnRsOXhkR1JHbVVCaGZJT1NXQlNBRGlfbTRnRWhWU0RUYW1mOTR1TTZKT3Y3Z1FTd29sV1BUN09xb3BhcTFhT0tDX203b3U1cHlLOXNjdE81WjRWbEdtR3VBUQ?oc=5"
+      },
+      {
+       "name": "Boursorama",
+       "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPWkd2TjEyU0pVRDJOWm8tcTNhbTN3T3JNWFFCVmRVVmJ2T0c1Q0Q2ZGVtUlZlVk4yVVl3WDMwQks0YkZyakw5REtUbnBvSHdfbEtNMDZYMnNvSUdYeE52YWhmUmk3TEkyS3hGNG9kQnExSzI3cE1HVExXc0dFbTUza3hPY1FZcmNEN2luM0JycUk1eG1EY3BvZ05peFY5M0lBLWhMQTJRMVNIcDN2Tm1rejZOVG9fVUNZNTNfZHZzSjNMSmk4b1BWVmYwZ19NYUE3ay1RREpzMEpsQjlBT3ozU3BoaFFBNWMycnBPU3BaYktOSEdaMjRqUld0LWNXWVl3NTl0d3ZXQjlpSjBrcmlCN0dXbE1BS09qdkR6bXZ3ZzVQZlZPeDdGbVpWZ9IBsAJBVV95cUxNeHJUUTRwRkZ0TGNUWGxUN2NjZ3ozNTFXaURlbTVZR3V2Tk9QSThwc3FHRHNNVldtYUk4N0ExaVhHbHhKN013ejhZM0dKMHgtdFFlMEF0ajg1OW9FelYxeVRDVnBlcjR5UEl3RVB2N3N2Mk5uaFdIZHFmR0Y4OUVyb21kY29lOHV1eFpzX3pKNzdWd19scWhTdFFuVUg0QWowYkZyV3paamhqT2xLc2VzaHJxMFdzVlVJWnNpaGY0REM4ZkZyMlpzX0N4eTJGWTJrVHk0dWxWSFA1NmNqQksyUG5XVjdkTFJrclU1THU0TFRocGk2ZHRSSERrcE05TzdLLXRQQjRMbGFucndta1B6NVBGNHM3TlNPS2tHNWFEV0lnaW02ejNZSE9DYURBUXFE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "United Airlines introduit l'Airbus A321 Coastliner avec cabine haut de gamme sur ses liaisons intérieures",
+     "summary": "United a dévoilé la configuration de son nouvel Airbus A321 'Coastliner', équipé de sièges inclinables à plat, pour son entrée en service prévue début janvier sur les lignes transcontinentales.",
+     "sources": [
+      {
+       "name": "AeroTime",
+       "url": "https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar"
       }
      ]
     }
@@ -206,25 +196,16 @@
  "alerts": [
   {
    "level": "critical",
-   "title": "SonicWall SMA 1000 : contournement d'authentification activement exploité (CVE-2026-152654)",
-   "body": "Les passerelles d'accès sécurisé SonicWall série SMA 1000 présentent une faille critique de contournement d'authentification (CVE-2026-152654, score CVSS 9.x) visée par des attaques dans la nature. L'application immédiate du correctif de l'éditeur est requise sur l'ensemble des appliances exposées.",
+   "title": "Failles RCE activement exploitées sur Mitel MiCollab et MiVoice",
+   "body": "Le CISA a intégré d'urgence les failles affectant les solutions Mitel MiCollab et MiVoice à son catalogue d'exploitation active (KEV). Ces vulnérabilités d'injection SQL et d'injection de commandes permettent l'exécution arbitraire de commandes système à distance sans authentification complète. L'application des scripts de durcissement fournis par l'éditeur est impérative.",
    "refs": [
-    "CVE-2026-152654"
-   ]
-  },
-  {
-   "level": "critical",
-   "title": "ServiceNow AI Platform : exécution de code non authentifiée sous attaque (CVE-2026-138442)",
-   "body": "Une vulnérabilité critique (score CVSS 9.3) sur la plateforme d'IA de ServiceNow permet à des attaquants distants d'exécuter du code arbitraire sur les instances sans s'authentifier. Des attaques ciblées étant confirmées, la mise à niveau vers les versions corrigées publiées par l'éditeur doit être réalisée sans délai.",
-   "refs": [
-    "CVE-2026-138442"
+    "CVE-2026-146857",
+    "CVE-2026-146859"
    ]
   }
  ],
  "feedErrors": [
-  "Google DeepMind Blog",
   "arXiv cs.LG",
-  "Airbus Defence and Space",
   "FlightGlobal"
  ]
 }
